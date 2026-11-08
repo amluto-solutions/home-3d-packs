@@ -17,7 +17,7 @@ Home Assistant then downloads it from your repository, not from here.
   No scripts, pictures or other files, and no links in any text: Home 3D refuses them on install, and so does the
   check here.
 - **A unique id.** The pack id is `publisher.pack`, for example `jane.garden-furniture`. It must not be used by
-  another listed pack, and the publishers `amluto` and `theovencook` are ours.
+  another listed pack, and the publisher `amluto` is ours.
 - **It passes the pack check.** Run Home 3D's checker on your folder before you open the pull request:
 
   ```

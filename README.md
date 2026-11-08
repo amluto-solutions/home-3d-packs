@@ -11,7 +11,7 @@ waiting for a new Home 3D version: Home 3D checks each pack's own `release` numb
 ### Bedroom & kids
 
 - Pack id: `amluto.bedroom`
-- 77 items, release 2, licence MIT
+- 77 items, release 3, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.bedroom
 
 Beds, kids' furniture and storage for bedrooms and nurseries, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -19,7 +19,7 @@ Beds, kids' furniture and storage for bedrooms and nurseries, modelled for Home 
 ### Decor & plants
 
 - Pack id: `amluto.decor`
-- 181 items, release 4, licence MIT
+- 181 items, release 5, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.decor
 
 Decoration, frames, candles, vases, trays, cushions, throws and plants, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -27,7 +27,7 @@ Decoration, frames, candles, vases, trays, cushions, throws and plants, modelled
 ### Household & building
 
 - Pack id: `amluto.household`
-- 99 items, release 4, licence MIT
+- 99 items, release 5, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.household
 
 Household items, architecture (stairs, fireplaces and other building features) and pet gear, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -35,7 +35,7 @@ Household items, architecture (stairs, fireplaces and other building features) a
 ### IKEA UK range
 
 - Pack id: `amluto.ikea-uk`
-- 553 items, release 6, licence MIT
+- 553 items, release 7, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.ikea-uk
 
 IKEA UK bestsellers in their sizes, modelled for Home 3D from simple shapes. Search by the readable name or the IKEA name. Not made or endorsed by IKEA.
@@ -43,7 +43,7 @@ IKEA UK bestsellers in their sizes, modelled for Home 3D from simple shapes. Sea
 ### IT & network
 
 - Pack id: `amluto.it`
-- 126 items, release 3, licence MIT
+- 126 items, release 4, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.it
 
 Racks, switches, routers, NAS boxes, access points and UPSs for the cupboard under the stairs or the server room, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -51,7 +51,7 @@ Racks, switches, routers, NAS boxes, access points and UPSs for the cupboard und
 ### Kitchen & bath
 
 - Pack id: `amluto.kitchen-bath`
-- 221 items, release 4, licence MIT
+- 221 items, release 5, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.kitchen-bath
 
 Kitchen units, appliances and bathroom fittings, modelled for Home 3D from simple shapes. Appliances can be linked to a switch and a power sensor. Ships with the app and works offline.
@@ -59,7 +59,7 @@ Kitchen units, appliances and bathroom fittings, modelled for Home 3D from simpl
 ### Makers
 
 - Pack id: `amluto.makers`
-- 143 items, release 3, licence MIT
+- 143 items, release 4, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.makers
 
 3D printers (FDM and resin), wash and cure stations and workshop kit for makers, modelled for Home 3D from simple shapes. Printers show their progress, chamber light and camera when linked to a printer entity. Ships with the app and works offline.
@@ -67,7 +67,7 @@ Kitchen units, appliances and bathroom fittings, modelled for Home 3D from simpl
 ### Garden & outdoor
 
 - Pack id: `amluto.outdoor`
-- 346 items, release 8, licence MIT
+- 346 items, release 9, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor
 
 Garden furniture, outdoor items, sport kit and vehicles, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -75,7 +75,7 @@ Garden furniture, outdoor items, sport kit and vehicles, modelled for Home 3D fr
 ### Garden hardscape & street
 
 - Pack id: `amluto.outdoor-hardscape`
-- 262 items, release 2, licence MIT
+- 262 items, release 3, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor-hardscape
 
 Garden fences, walls and gates, kerbs, roads and pavements, driveways and street lights in sizes and colours, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -83,7 +83,7 @@ Garden fences, walls and gates, kerbs, roads and pavements, driveways and street
 ### Garden plants & ground
 
 - Pack id: `amluto.outdoor-plants`
-- 476 items, release 3, licence MIT
+- 476 items, release 4, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor-plants
 
 Grass in several lengths, soils and mulches, raised beds and 50 garden plants in sizes and colours, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -91,7 +91,7 @@ Grass in several lengths, soils and mulches, raised beds and 50 garden plants in
 ### UniFi
 
 - Pack id: `amluto.unifi`
-- 196 items, release 3, licence MIT
+- 196 items, release 4, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.unifi
 
 Ubiquiti UniFi gear: Protect cameras, doorbells and sensors, Access readers and hubs, Network access points, and the rack-mounted gateways, switches, NVRs, storage and power. Modelled for Home 3D from simple shapes. Ships with the app and works offline.

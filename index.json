@@ -820,8 +820,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 2,
-   "release_note": "Release 2: the pack's id is now amluto.bedroom (it was theovencook.bedroom); plans that name the old id still load (#424).",
+   "release": 3,
+   "release_note": "Release 3: published by Amluto Solutions as amluto.bedroom (#424).",
    "source": "official",
    "thumbnail": "bookcase_simple",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.bedroom"
@@ -1707,8 +1707,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 4,
-   "release_note": "Release 4: the pack's id is now amluto.decor (it was theovencook.decor); plans that name the old id still load (#424).",
+   "release": 5,
+   "release_note": "Release 5: published by Amluto Solutions as amluto.decor (#424).",
    "source": "official",
    "thumbnail": "basket_belly",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.decor"
@@ -2368,8 +2368,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 4,
-   "release_note": "Release 4: the pack's id is now amluto.household (it was theovencook.household); plans that name the old id still load (#424).",
+   "release": 5,
+   "release_note": "Release 5: published by Amluto Solutions as amluto.household (#424).",
    "source": "official",
    "thumbnail": "boot_tray_75",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.household"
@@ -3284,8 +3284,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 6,
-   "release_note": "Release 6: the pack's id is now amluto.ikea-uk (it was theovencook.ikea-uk); plans that name the old id still load (#424).",
+   "release": 7,
+   "release_note": "Release 7: published by Amluto Solutions as amluto.ikea-uk (#424).",
    "source": "official",
    "thumbnail": "aheim_mirror_door_50x195",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.ikea-uk"
@@ -3496,8 +3496,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 3,
-   "release_note": "Release 3: the pack's id is now amluto.it (it was theovencook.it); plans that name the old id still load (#424).",
+   "release": 4,
+   "release_note": "Release 4: published by Amluto Solutions as amluto.it (#424).",
    "source": "official",
    "thumbnail": "mini_pc_beelink",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.it"
@@ -3902,8 +3902,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 4,
-   "release_note": "Release 4: the pack's id is now amluto.kitchen-bath (it was theovencook.kitchen-bath); plans that name the old id still load (#424).",
+   "release": 5,
+   "release_note": "Release 5: published by Amluto Solutions as amluto.kitchen-bath (#424).",
    "source": "official",
    "thumbnail": "banana_stand",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.kitchen-bath"
@@ -4204,8 +4204,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 3,
-   "release_note": "Release 3: the pack's id is now amluto.makers (it was theovencook.makers); plans that name the old id still load (#424).",
+   "release": 4,
+   "release_note": "Release 4: published by Amluto Solutions as amluto.makers (#424).",
    "source": "official",
    "thumbnail": "3d_printer",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.makers"
@@ -5130,8 +5130,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 8,
-   "release_note": "Release 8: the pack's id is now amluto.outdoor (it was theovencook.outdoor); plans that name the old id still load (#424).",
+   "release": 9,
+   "release_note": "Release 9: published by Amluto Solutions as amluto.outdoor (#424).",
    "source": "official",
    "thumbnail": "audi_a1",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor"
@@ -5374,8 +5374,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 2,
-   "release_note": "Release 2: the pack's id is now amluto.outdoor-hardscape (it was theovencook.outdoor-hardscape); plans that name the old id still load (#424).",
+   "release": 3,
+   "release_note": "Release 3: published by Amluto Solutions as amluto.outdoor-hardscape (#424).",
    "source": "official",
    "thumbnail": "drain_gully_grid",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor-hardscape"
@@ -6081,8 +6081,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 3,
-   "release_note": "Release 3: the pack's id is now amluto.outdoor-plants (it was theovencook.outdoor-plants); plans that name the old id still load (#424).",
+   "release": 4,
+   "release_note": "Release 4: published by Amluto Solutions as amluto.outdoor-plants (#424).",
    "source": "official",
    "thumbnail": "agapanthus_blue_large",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor-plants"
@@ -6361,8 +6361,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 3,
-   "release_note": "Release 3: the pack's id is now amluto.unifi (it was theovencook.unifi); plans that name the old id still load (#424).",
+   "release": 4,
+   "release_note": "Release 4: published by Amluto Solutions as amluto.unifi (#424).",
    "source": "official",
    "thumbnail": "rack_unifi_eav_fiber",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.unifi"

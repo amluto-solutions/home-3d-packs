@@ -15,7 +15,7 @@ The rules (every listed pack):
   not data: only pack.json, item .json files and a README/LICENSE/CHANGELOG text may be in the folder, and no text
   in them may hold a link;
 - its licence is MIT, and an MIT licence text is in the pack folder or at the top of its repository;
-- its id is unique in the index, and a community pack does not use an amluto or theovencook id or a reserved id.
+- its id is unique in the index, and a community pack does not use an amluto id or a reserved id.
 
 Needs Python 3.11+ and the package "voluptuous". GITHUB_TOKEN, when set, is sent to the GitHub API (CI sets it).
 """
@@ -43,8 +43,8 @@ INDEX_FORMAT = "home3d-pack-index"
 INDEX_VERSION = 1
 # whole items in an entry, drawn as the pack's pictures before it is installed
 PREVIEWS = 6
-# our ids: amluto.* now, theovencook.* before the move to Amluto (both stay reserved)
-OFFICIAL_PREFIXES = {"amluto", "theovencook"}
+# our ids: amluto.*
+OFFICIAL_PREFIXES = {"amluto"}
 RESERVED_IDS = {"household.custom"}
 LICENCE = "MIT"
 MIT_TEXT = re.compile(r"MIT License|Permission is hereby granted, free of charge", re.IGNORECASE)
@@ -120,7 +120,7 @@ def check_rules(pack: dict[str, Any], source: str, has_licence_text: bool) -> li
     if not has_licence_text:
         problems.append(f"{pack['id']}: no MIT licence text (LICENSE) in the pack folder or at the top of its repository")
     if source == "community" and (pack["id"].split(".")[0] in OFFICIAL_PREFIXES or pack["id"] in RESERVED_IDS):
-        problems.append(f'{pack["id"]}: a community pack cannot use an amluto or theovencook id or a reserved id')
+        problems.append(f'{pack["id"]}: a community pack cannot use an amluto id or a reserved id')
     return problems
 
 
