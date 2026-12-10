@@ -99,7 +99,7 @@ Kitchen units, appliances and bathroom fittings, modelled for Home 3D from simpl
 ### Living
 
 - Pack id: `amluto.living`
-- 251 items, release 8, licence MIT
+- 259 items, release 9, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.living
 
 Sofas, seating, tables, lamps and media furniture for the living room, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -107,7 +107,7 @@ Sofas, seating, tables, lamps and media furniture for the living room, modelled 
 ### Makers
 
 - Pack id: `amluto.makers`
-- 143 items, release 5, licence MIT
+- 147 items, release 6, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.makers
 
 3D printers (FDM and resin), wash and cure stations and workshop kit for makers, modelled for Home 3D from simple shapes. Printers show their progress, chamber light and camera when linked to a printer entity. Ships with the app and works offline.
