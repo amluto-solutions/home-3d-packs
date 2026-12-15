@@ -43,10 +43,10 @@ Smart-home devices for Home 3D: sensors, switches, thermostats, doorbells, boile
 ### Festive & Christmas
 
 - Pack id: `amluto.festive`
-- 52 items, release 2, licence MIT
+- 148 items, release 3, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.festive
 
-Christmas trees with fairy lights, wreaths, an Advent wreath that lights its candles by the date, stockings, garlands, string and icicle lights, garden decorations, presents, poinsettias and a lit Christmas village. Own designs. Best shown from 1 December to 6 January.
+148 items for Christmas: 29 trees from slim pencil to snowy fir and a 4 m outdoor pine, baubles, stockings, wreaths, an Advent wreath that lights by the date, garlands, string lights, presents, table pieces, figures, garden and porch decorations, signs and a lit village. Lights follow a linked light or switch. Own designs.
 
 ### Halloween
 
@@ -103,14 +103,6 @@ Kitchen units, appliances and bathroom fittings, modelled for Home 3D from simpl
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.living
 
 Sofas, seating, tables, lamps and media furniture for the living room, modelled for Home 3D from simple shapes. Ships with the app and works offline.
-
-### Makers
-
-- Pack id: `amluto.makers`
-- 147 items, release 6, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.makers
-
-3D printers (FDM and resin), wash and cure stations and workshop kit for makers, modelled for Home 3D from simple shapes. Printers show their progress, chamber light and camera when linked to a printer entity. Ships with the app and works offline.
 
 ### Office & tech
 

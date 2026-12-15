@@ -7238,13 +7238,14 @@
   },
   {
    "categories": {
-    "deco": 37,
-    "outdoor": 12,
+    "cushion": 1,
+    "deco": 117,
+    "outdoor": 27,
     "plant": 3
    },
-   "description": "Christmas trees with fairy lights, wreaths, an Advent wreath that lights its candles by the date, stockings, garlands, string and icicle lights, garden decorations, presents, poinsettias and a lit Christmas village. Own designs. Best shown from 1 December to 6 January.",
+   "description": "148 items for Christmas: 29 trees from slim pencil to snowy fir and a 4 m outdoor pine, baubles, stockings, wreaths, an Advent wreath that lights by the date, garlands, string lights, presents, table pieces, figures, garden and porch decorations, signs and a lit village. Lights follow a linked light or switch. Own designs.",
    "id": "amluto.festive",
-   "items": 52,
+   "items": 148,
    "kind": "furniture",
    "licence": "MIT",
    "name": "Festive & Christmas",
@@ -7253,735 +7254,859 @@
      "electric": false,
      "group": "deco",
      "hole": false,
-     "id": "advent_wreath",
+     "id": "advent_calendar_house",
      "mount": "surface",
      "name": {
-      "en": "Advent wreath with four candles"
+      "en": "Wooden advent calendar house with 24 drawers"
      },
      "parts": [
       {
-       "color": "#1f5a32",
-       "d": 0.2564,
+       "color": "#8f1420",
+       "d": 0.8392,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.7101,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": 0.3479,
+       "shape": "box",
+       "w": 0.8597,
+       "x": 0.0,
        "y": 0.0,
-       "z": 0.0
+       "z": -0.0105
       },
       {
-       "color": "#2a6b3a",
-       "d": 0.2564,
+       "axis": "z",
+       "color": "#8f1420",
+       "d": 0.8112,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.2564,
+       "pts": [
+        [
+         -0.5,
+         -0.5
+        ],
+        [
+         0.5,
+         -0.5
+        ],
+        [
+         0.0,
+         0.5
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": 0.327,
-       "y": 0.0,
-       "z": 0.1184
+       "shape": "poly",
+       "w": 0.8597,
+       "x": 0.0,
+       "y": 0.7101,
+       "z": -0.0105
       },
       {
-       "color": "#1a4d2b",
-       "d": 0.2564,
+       "axis": "z",
+       "color": "#f4f7fa",
+       "d": 0.979,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.3376,
+       "pts": [
+        [
+         -0.5,
+         -0.394
+        ],
+        [
+         0.4471,
+         0.5
+        ],
+        [
+         0.5,
+         0.394
+        ],
+        [
+         -0.4471,
+         -0.5
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": 0.2665,
-       "y": 0.0,
-       "z": 0.2225
+       "shape": "poly",
+       "w": 0.5327,
+       "x": -0.2342,
+       "y": 0.6626,
+       "z": -0.0105
       },
       {
-       "color": "#1f5a32",
-       "d": 0.2564,
+       "axis": "z",
+       "color": "#f4f7fa",
+       "d": 0.979,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.3376,
+       "pts": [
+        [
+         0.4471,
+         -0.5
+        ],
+        [
+         -0.5,
+         0.394
+        ],
+        [
+         -0.4471,
+         0.5
+        ],
+        [
+         0.5,
+         -0.394
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": 0.174,
-       "y": 0.0,
-       "z": 0.2998
+       "shape": "poly",
+       "w": 0.5327,
+       "x": 0.2342,
+       "y": 0.6626,
+       "z": -0.0105
       },
       {
-       "color": "#2a6b3a",
-       "d": 0.2564,
+       "color": "#f3ecdc",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": 0.0604,
-       "y": 0.0,
-       "z": 0.3409
+       "shape": "box",
+       "w": 0.1403,
+       "x": -0.3213,
+       "y": 0.0355,
+       "z": 0.4231
       },
       {
-       "color": "#1a4d2b",
-       "d": 0.2564,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": -0.0604,
-       "y": 0.0,
-       "z": 0.3409
+       "shape": "box",
+       "w": 0.0204,
+       "x": -0.3213,
+       "y": 0.0848,
+       "z": 0.472
       },
       {
-       "color": "#1f5a32",
-       "d": 0.2564,
+       "color": "#d9b27c",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": -0.174,
-       "y": 0.0,
-       "z": 0.2998
+       "shape": "box",
+       "w": 0.1403,
+       "x": -0.1606,
+       "y": 0.0355,
+       "z": 0.4231
       },
       {
-       "color": "#2a6b3a",
-       "d": 0.2564,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": -0.2665,
-       "y": 0.0,
-       "z": 0.2225
+       "shape": "box",
+       "w": 0.0204,
+       "x": -0.1606,
+       "y": 0.0848,
+       "z": 0.472
       },
       {
-       "color": "#1a4d2b",
-       "d": 0.2564,
+       "color": "#1f6b3c",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": -0.327,
-       "y": 0.0,
-       "z": 0.1184
+       "shape": "box",
+       "w": 0.1403,
+       "x": 0.0,
+       "y": 0.0355,
+       "z": 0.4231
       },
       {
-       "color": "#1f5a32",
-       "d": 0.2564,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": -0.3479,
-       "y": 0.0,
-       "z": 0.0
+       "shape": "box",
+       "w": 0.0204,
+       "x": 0.0,
+       "y": 0.0848,
+       "z": 0.472
       },
       {
-       "color": "#2a6b3a",
-       "d": 0.2564,
+       "color": "#f3ecdc",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": -0.327,
-       "y": 0.0,
-       "z": -0.1184
+       "shape": "box",
+       "w": 0.1403,
+       "x": 0.1606,
+       "y": 0.0355,
+       "z": 0.4231
       },
       {
-       "color": "#1a4d2b",
-       "d": 0.2564,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": -0.2665,
-       "y": 0.0,
-       "z": -0.2225
+       "shape": "box",
+       "w": 0.0204,
+       "x": 0.1606,
+       "y": 0.0848,
+       "z": 0.472
       },
       {
-       "color": "#1f5a32",
-       "d": 0.2564,
+       "color": "#d9b27c",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": -0.174,
-       "y": 0.0,
-       "z": -0.2998
+       "shape": "box",
+       "w": 0.1403,
+       "x": 0.3213,
+       "y": 0.0355,
+       "z": 0.4231
       },
       {
-       "color": "#2a6b3a",
-       "d": 0.2564,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": -0.0604,
-       "y": 0.0,
-       "z": -0.3409
+       "shape": "box",
+       "w": 0.0204,
+       "x": 0.3213,
+       "y": 0.0848,
+       "z": 0.472
       },
       {
-       "color": "#1a4d2b",
-       "d": 0.2564,
+       "color": "#1f6b3c",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": 0.0604,
-       "y": 0.0,
-       "z": -0.3409
+       "shape": "box",
+       "w": 0.1403,
+       "x": -0.3213,
+       "y": 0.1696,
+       "z": 0.4231
       },
       {
-       "color": "#1f5a32",
-       "d": 0.2564,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": 0.174,
-       "y": 0.0,
-       "z": -0.2998
+       "shape": "box",
+       "w": 0.0204,
+       "x": -0.3213,
+       "y": 0.2189,
+       "z": 0.472
       },
       {
-       "color": "#2a6b3a",
-       "d": 0.2564,
+       "color": "#f3ecdc",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": 0.2665,
-       "y": 0.0,
-       "z": -0.2225
+       "shape": "box",
+       "w": 0.1403,
+       "x": -0.1606,
+       "y": 0.1696,
+       "z": 0.4231
       },
       {
-       "color": "#1a4d2b",
-       "d": 0.2564,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.325,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2577,
-       "x": 0.327,
-       "y": 0.0,
-       "z": -0.1184
+       "shape": "box",
+       "w": 0.0204,
+       "x": -0.1606,
+       "y": 0.2189,
+       "z": 0.472
       },
       {
-       "color": "#2f7a45",
-       "d": 0.1795,
+       "color": "#d9b27c",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.25,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.1804,
-       "x": 0.2622,
-       "y": 0.2,
-       "z": 0.0666
+       "shape": "box",
+       "w": 0.1403,
+       "x": 0.0,
+       "y": 0.1696,
+       "z": 0.4231
       },
       {
-       "color": "#256b3a",
-       "d": 0.1795,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.25,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.1804,
-       "x": 0.3042,
-       "y": 0.2,
-       "z": 0.2956
+       "shape": "box",
+       "w": 0.0204,
+       "x": 0.0,
+       "y": 0.2189,
+       "z": 0.472
       },
       {
-       "color": "#2f7a45",
-       "d": 0.1795,
+       "color": "#1f6b3c",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.25,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.1804,
-       "x": 0.0731,
-       "y": 0.2,
-       "z": 0.2592
+       "shape": "box",
+       "w": 0.1403,
+       "x": 0.1606,
+       "y": 0.1696,
+       "z": 0.4231
       },
       {
-       "color": "#256b3a",
-       "d": 0.1795,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.25,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.1804,
-       "x": -0.1052,
-       "y": 0.2,
-       "z": 0.4099
+       "shape": "box",
+       "w": 0.0204,
+       "x": 0.1606,
+       "y": 0.2189,
+       "z": 0.472
       },
       {
-       "color": "#2f7a45",
-       "d": 0.1795,
+       "color": "#f3ecdc",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.25,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.1804,
-       "x": -0.1891,
-       "y": 0.2,
-       "z": 0.1926
+       "shape": "box",
+       "w": 0.1403,
+       "x": 0.3213,
+       "y": 0.1696,
+       "z": 0.4231
       },
       {
-       "color": "#256b3a",
-       "d": 0.1795,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.25,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.1804,
-       "x": -0.4094,
-       "y": 0.2,
-       "z": 0.1143
+       "shape": "box",
+       "w": 0.0204,
+       "x": 0.3213,
+       "y": 0.2189,
+       "z": 0.472
       },
       {
-       "color": "#2f7a45",
-       "d": 0.1795,
+       "color": "#d9b27c",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.25,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.1804,
-       "x": -0.2622,
-       "y": 0.2,
-       "z": -0.0666
+       "shape": "box",
+       "w": 0.1403,
+       "x": -0.3213,
+       "y": 0.3037,
+       "z": 0.4231
       },
       {
-       "color": "#256b3a",
-       "d": 0.1795,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.25,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.1804,
-       "x": -0.3042,
-       "y": 0.2,
-       "z": -0.2956
+       "shape": "box",
+       "w": 0.0204,
+       "x": -0.3213,
+       "y": 0.3531,
+       "z": 0.472
       },
       {
-       "color": "#2f7a45",
-       "d": 0.1795,
+       "color": "#1f6b3c",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.25,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.1804,
-       "x": -0.0731,
-       "y": 0.2,
-       "z": -0.2592
+       "shape": "box",
+       "w": 0.1403,
+       "x": -0.1606,
+       "y": 0.3037,
+       "z": 0.4231
       },
       {
-       "color": "#256b3a",
-       "d": 0.1795,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.25,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.1804,
-       "x": 0.1052,
-       "y": 0.2,
-       "z": -0.4099
+       "shape": "box",
+       "w": 0.0204,
+       "x": -0.1606,
+       "y": 0.3531,
+       "z": 0.472
       },
       {
-       "color": "#2f7a45",
-       "d": 0.1795,
+       "color": "#f3ecdc",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.25,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.1804,
-       "x": 0.1891,
-       "y": 0.2,
-       "z": -0.1926
+       "shape": "box",
+       "w": 0.1403,
+       "x": 0.0,
+       "y": 0.3037,
+       "z": 0.4231
       },
       {
-       "color": "#256b3a",
-       "d": 0.1795,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.25,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.1804,
-       "x": 0.4094,
-       "y": 0.2,
-       "z": -0.1143
+       "shape": "box",
+       "w": 0.0204,
+       "x": 0.0,
+       "y": 0.3531,
+       "z": 0.472
       },
       {
-       "color": "#c1121f",
-       "d": 0.0462,
+       "color": "#d9b27c",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.09,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0464,
-       "x": 0.4273,
-       "y": 0.3,
-       "z": 0.1797
+       "shape": "box",
+       "w": 0.1403,
+       "x": 0.1606,
+       "y": 0.3037,
+       "z": 0.4231
       },
       {
-       "color": "#c1121f",
-       "d": 0.0462,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.09,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0464,
-       "x": 0.1744,
-       "y": 0.3,
-       "z": 0.4277
+       "shape": "box",
+       "w": 0.0204,
+       "x": 0.1606,
+       "y": 0.3531,
+       "z": 0.472
       },
       {
-       "color": "#c1121f",
-       "d": 0.0462,
+       "color": "#1f6b3c",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.09,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0464,
-       "x": -0.1807,
-       "y": 0.3,
-       "z": 0.4251
+       "shape": "box",
+       "w": 0.1403,
+       "x": 0.3213,
+       "y": 0.3037,
+       "z": 0.4231
       },
       {
-       "color": "#c1121f",
-       "d": 0.0462,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.09,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0464,
-       "x": -0.4299,
-       "y": 0.3,
-       "z": 0.1735
+       "shape": "box",
+       "w": 0.0204,
+       "x": 0.3213,
+       "y": 0.3531,
+       "z": 0.472
       },
       {
-       "color": "#c1121f",
-       "d": 0.0462,
+       "color": "#f3ecdc",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.09,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0464,
-       "x": -0.4273,
-       "y": 0.3,
-       "z": -0.1797
+       "shape": "box",
+       "w": 0.1403,
+       "x": -0.3213,
+       "y": 0.4379,
+       "z": 0.4231
       },
       {
-       "color": "#c1121f",
-       "d": 0.0462,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.09,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0464,
-       "x": -0.1744,
-       "y": 0.3,
-       "z": -0.4277
+       "shape": "box",
+       "w": 0.0204,
+       "x": -0.3213,
+       "y": 0.4872,
+       "z": 0.472
       },
       {
-       "color": "#c1121f",
-       "d": 0.0462,
+       "color": "#d9b27c",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.09,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0464,
-       "x": 0.1807,
-       "y": 0.3,
-       "z": -0.4251
+       "shape": "box",
+       "w": 0.1403,
+       "x": -0.1606,
+       "y": 0.4379,
+       "z": 0.4231
       },
       {
-       "color": "#c1121f",
-       "d": 0.0462,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.09,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0464,
-       "x": 0.4299,
-       "y": 0.3,
-       "z": -0.1735
+       "shape": "box",
+       "w": 0.0204,
+       "x": -0.1606,
+       "y": 0.4872,
+       "z": 0.472
       },
       {
-       "color": "#7d5a38",
-       "d": 0.1026,
+       "color": "#1f6b3c",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.25,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.1031,
-       "x": 0.3013,
-       "y": 0.375,
-       "z": 0.1731
+       "shape": "box",
+       "w": 0.1403,
+       "x": 0.0,
+       "y": 0.4379,
+       "z": 0.4231
       },
       {
-       "color": "#7d5a38",
-       "d": 0.1026,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.25,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.1031,
-       "x": -0.3013,
-       "y": 0.375,
-       "z": 0.1731
+       "shape": "box",
+       "w": 0.0204,
+       "x": 0.0,
+       "y": 0.4872,
+       "z": 0.472
       },
       {
-       "color": "#7d5a38",
-       "d": 0.1026,
+       "color": "#f3ecdc",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.25,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.1031,
-       "x": -0.0,
-       "y": 0.375,
-       "z": -0.3462
+       "shape": "box",
+       "w": 0.1403,
+       "x": 0.1606,
+       "y": 0.4379,
+       "z": 0.4231
       },
       {
-       "color": "#6a2c91",
-       "d": 0.0667,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.55,
+       "h": 0.0178,
        "screen": false,
-       "shape": "cyl",
-       "w": 0.067,
-       "x": 0.246,
-       "y": 0.25,
-       "z": 0.2448
+       "shape": "box",
+       "w": 0.0204,
+       "x": 0.1606,
+       "y": 0.4872,
+       "z": 0.472
       },
       {
-       "color": "#2b2b2b",
-       "d": 0.0103,
+       "color": "#d9b27c",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.06,
+       "h": 0.1144,
        "screen": false,
-       "shape": "cyl",
-       "w": 0.0103,
-       "x": 0.246,
-       "y": 0.79,
-       "z": 0.2448
+       "shape": "box",
+       "w": 0.1403,
+       "x": 0.3213,
+       "y": 0.4379,
+       "z": 0.4231
       },
       {
-       "advent": 1,
-       "color": "#ffb648",
-       "d": 0.041,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.13,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0412,
-       "x": 0.246,
-       "y": 0.84,
-       "z": 0.2448
+       "shape": "box",
+       "w": 0.0204,
+       "x": 0.3213,
+       "y": 0.4872,
+       "z": 0.472
       },
       {
-       "color": "#6a2c91",
-       "d": 0.0667,
+       "color": "#1f6b3c",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.55,
+       "h": 0.1144,
        "screen": false,
-       "shape": "cyl",
-       "w": 0.067,
-       "x": -0.246,
-       "y": 0.25,
-       "z": 0.2448
+       "shape": "box",
+       "w": 0.1403,
+       "x": -0.3213,
+       "y": 0.572,
+       "z": 0.4231
       },
       {
-       "color": "#2b2b2b",
-       "d": 0.0103,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.06,
+       "h": 0.0178,
        "screen": false,
-       "shape": "cyl",
-       "w": 0.0103,
-       "x": -0.246,
-       "y": 0.79,
-       "z": 0.2448
+       "shape": "box",
+       "w": 0.0204,
+       "x": -0.3213,
+       "y": 0.6213,
+       "z": 0.472
       },
       {
-       "advent": 2,
-       "color": "#ffb648",
-       "d": 0.041,
+       "color": "#f3ecdc",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.13,
+       "h": 0.1144,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0412,
-       "x": -0.246,
-       "y": 0.84,
-       "z": 0.2448
+       "shape": "box",
+       "w": 0.1403,
+       "x": -0.1606,
+       "y": 0.572,
+       "z": 0.4231
       },
       {
-       "color": "#d88aa8",
-       "d": 0.0667,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.55,
+       "h": 0.0178,
        "screen": false,
-       "shape": "cyl",
-       "w": 0.067,
-       "x": -0.246,
-       "y": 0.25,
-       "z": -0.2448
+       "shape": "box",
+       "w": 0.0204,
+       "x": -0.1606,
+       "y": 0.6213,
+       "z": 0.472
       },
       {
-       "color": "#2b2b2b",
-       "d": 0.0103,
+       "color": "#1f6b3c",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.06,
+       "h": 0.1144,
        "screen": false,
-       "shape": "cyl",
-       "w": 0.0103,
-       "x": -0.246,
-       "y": 0.79,
-       "z": -0.2448
+       "shape": "box",
+       "w": 0.1403,
+       "x": 0.1606,
+       "y": 0.572,
+       "z": 0.4231
       },
       {
-       "advent": 3,
-       "color": "#ffb648",
-       "d": 0.041,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.13,
+       "h": 0.0178,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0412,
-       "x": -0.246,
-       "y": 0.84,
-       "z": -0.2448
+       "shape": "box",
+       "w": 0.0204,
+       "x": 0.1606,
+       "y": 0.6213,
+       "z": 0.472
       },
       {
-       "color": "#6a2c91",
-       "d": 0.0667,
+       "color": "#f3ecdc",
+       "d": 0.0839,
        "edges": false,
        "glow": false,
-       "h": 0.55,
+       "h": 0.1144,
        "screen": false,
-       "shape": "cyl",
-       "w": 0.067,
-       "x": 0.246,
-       "y": 0.25,
-       "z": -0.2448
+       "shape": "box",
+       "w": 0.1403,
+       "x": 0.3213,
+       "y": 0.572,
+       "z": 0.4231
       },
       {
-       "color": "#2b2b2b",
-       "d": 0.0103,
+       "color": "#c79a3a",
+       "d": 0.0559,
        "edges": false,
        "glow": false,
-       "h": 0.06,
+       "h": 0.0178,
        "screen": false,
-       "shape": "cyl",
-       "w": 0.0103,
-       "x": 0.246,
-       "y": 0.79,
-       "z": -0.2448
+       "shape": "box",
+       "w": 0.0204,
+       "x": 0.3213,
+       "y": 0.6213,
+       "z": 0.472
       },
       {
-       "advent": 4,
-       "color": "#ffb648",
-       "d": 0.041,
+       "color": "#4a2f1c",
+       "d": 0.0979,
        "edges": false,
        "glow": false,
-       "h": 0.13,
+       "h": 0.1282,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0412,
-       "x": 0.246,
-       "y": 0.84,
-       "z": -0.2448
+       "shape": "box",
+       "w": 0.1403,
+       "x": 0.0,
+       "y": 0.572,
+       "z": 0.4231
+      },
+      {
+       "axis": "z",
+       "color": "#d4a72c",
+       "d": 0.0979,
+       "edges": false,
+       "glow": false,
+       "h": 0.1427,
+       "pts": [
+        [
+         0.0,
+         0.5
+        ],
+        [
+         -0.1313,
+         0.1373
+        ],
+        [
+         -0.5,
+         0.118
+        ],
+        [
+         -0.2125,
+         -0.1254
+        ],
+        [
+         -0.309,
+         -0.5
+        ],
+        [
+         -0.0,
+         -0.2877
+        ],
+        [
+         0.309,
+         -0.5
+        ],
+        [
+         0.2125,
+         -0.1254
+        ],
+        [
+         0.5,
+         0.118
+        ],
+        [
+         0.1313,
+         0.1373
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.1721,
+       "x": 0.0,
+       "y": 0.7449,
+       "z": 0.4091
+      },
+      {
+       "color": "#6b4a2e",
+       "d": 0.3497,
+       "edges": false,
+       "glow": false,
+       "h": 0.1775,
+       "screen": false,
+       "shape": "box",
+       "w": 0.0905,
+       "x": 0.2489,
+       "y": 0.789,
+       "z": -0.0804
+      },
+      {
+       "color": "#f4f7fa",
+       "d": 0.4056,
+       "edges": false,
+       "glow": false,
+       "h": 0.0276,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1086,
+       "x": 0.2489,
+       "y": 0.9566,
+       "z": -0.0804
       }
      ],
      "room": [
       "living",
-      "dining",
+      "kids",
+      "hall",
       "kitchen",
-      "hall"
+      "dining"
      ],
      "size": [
-      0.388,
-      0.39,
-      0.2
+      0.442,
+      0.143,
+      0.507
      ],
      "surface": false,
-     "symbol": [
-      {
-       "r": 0.5,
-       "shape": "circle",
-       "x": 0.0,
-       "z": 0.0
-      }
-     ],
      "tags": [
       "christmas",
       "xmas",
       "festive",
-      "advent wreath",
-      "advent candles",
-      "candles",
-      "wreath",
-      "centrepiece",
+      "advent calendar",
+      "advent house",
+      "24 drawers",
+      "countdown",
+      "wooden house",
       "seasonal 1 Dec - 6 Jan"
      ],
      "vehicle": false,
@@ -7989,503 +8114,1590 @@
     },
     {
      "electric": true,
-     "family": "icicle_lights",
      "group": "outdoor",
      "hole": false,
-     "id": "icicle_lights_cool",
+     "id": "bulb_string_outdoor_500",
      "mount": "wall",
      "name": {
-      "en": "Icicle lights for eaves, 3 m, cool white"
+      "en": "Outdoor string of large coloured bulbs, 5 m"
      },
      "parts": [
       {
-       "color": "#e8ecef",
-       "d": 0.5,
+       "axis": "z",
+       "color": "#1f3a28",
+       "d": 0.2,
        "edges": false,
        "glow": false,
-       "h": 0.0171,
+       "h": 0.6338,
+       "pts": [
+        [
+         -0.5,
+         0.5
+        ],
+        [
+         -0.4,
+         0.16
+        ],
+        [
+         -0.3,
+         -0.1044
+        ],
+        [
+         -0.2,
+         -0.2933
+        ],
+        [
+         -0.1,
+         -0.4067
+        ],
+        [
+         0.0,
+         -0.4444
+        ],
+        [
+         0.1,
+         -0.4067
+        ],
+        [
+         0.2,
+         -0.2933
+        ],
+        [
+         0.3,
+         -0.1044
+        ],
+        [
+         0.4,
+         0.16
+        ],
+        [
+         0.5,
+         0.5
+        ],
+        [
+         0.5,
+         0.4444
+        ],
+        [
+         0.4,
+         0.1044
+        ],
+        [
+         0.3,
+         -0.16
+        ],
+        [
+         0.2,
+         -0.3489
+        ],
+        [
+         0.1,
+         -0.4622
+        ],
+        [
+         0.0,
+         -0.5
+        ],
+        [
+         -0.1,
+         -0.4622
+        ],
+        [
+         -0.2,
+         -0.3489
+        ],
+        [
+         -0.3,
+         -0.16
+        ],
+        [
+         -0.4,
+         0.1044
+        ],
+        [
+         -0.5,
+         0.4444
+        ]
+       ],
        "screen": false,
-       "shape": "box",
-       "w": 1.0,
-       "x": 0.0,
-       "y": 0.9714,
-       "z": 0.0
-      },
-      {
-       "color": "#e8ecef",
-       "d": 0.15,
-       "edges": false,
-       "glow": false,
-       "h": 0.7857,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0013,
-       "x": -0.4667,
-       "y": 0.1857,
-       "z": 0.0
-      },
-      {
-       "bind": {
-        "amount": 5.0,
-        "kind": "glow",
-        "slot": "lights"
-       },
-       "color": "#e3f3ff",
-       "d": 1.0,
-       "edges": false,
-       "glow": false,
-       "h": 0.08,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.0133,
-       "x": -0.4667,
-       "y": 0.1457,
-       "z": 0.0
-      },
-      {
-       "color": "#e8ecef",
-       "d": 0.15,
-       "edges": false,
-       "glow": false,
-       "h": 0.4286,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0013,
-       "x": -0.4,
-       "y": 0.5429,
-       "z": 0.0
-      },
-      {
-       "bind": {
-        "amount": 5.0,
-        "kind": "glow",
-        "slot": "lights"
-       },
-       "color": "#e3f3ff",
-       "d": 1.0,
-       "edges": false,
-       "glow": false,
-       "h": 0.08,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.0133,
-       "x": -0.4,
-       "y": 0.5029,
-       "z": 0.0
-      },
-      {
-       "color": "#e8ecef",
-       "d": 0.15,
-       "edges": false,
-       "glow": false,
-       "h": 0.6429,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0013,
+       "shape": "poly",
+       "w": 0.3333,
        "x": -0.3333,
-       "y": 0.3286,
+       "y": 0.3486,
+       "z": 0.0
+      },
+      {
+       "color": "#1f3a28",
+       "d": 0.52,
+       "edges": false,
+       "glow": false,
+       "h": 0.1268,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": -0.4762,
+       "y": 0.6863,
        "z": 0.0
       },
       {
        "bind": {
-        "amount": 5.0,
+        "amount": 10.0,
         "kind": "glow",
         "slot": "lights"
        },
-       "color": "#e3f3ff",
+       "color": "#ff3b30",
        "d": 1.0,
        "edges": false,
        "glow": false,
-       "h": 0.08,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0133,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": -0.4762,
+       "y": 0.4398,
+       "z": 0.0
+      },
+      {
+       "color": "#1f3a28",
+       "d": 0.52,
+       "edges": false,
+       "glow": false,
+       "h": 0.1268,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": -0.4286,
+       "y": 0.4419,
+       "z": 0.0
+      },
+      {
+       "bind": {
+        "amount": 20.0,
+        "kind": "glow",
+        "slot": "lights"
+       },
+       "color": "#34d058",
+       "d": 1.0,
+       "edges": false,
+       "glow": false,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
+       "screen": false,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": -0.4286,
+       "y": 0.1955,
+       "z": 0.0
+      },
+      {
+       "color": "#1f3a28",
+       "d": 0.52,
+       "edges": false,
+       "glow": false,
+       "h": 0.1268,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": -0.381,
+       "y": 0.2953,
+       "z": 0.0
+      },
+      {
+       "bind": {
+        "amount": 40.0,
+        "kind": "glow",
+        "slot": "lights"
+       },
+       "color": "#ffe14d",
+       "d": 1.0,
+       "edges": false,
+       "glow": false,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
+       "screen": false,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": -0.381,
+       "y": 0.0489,
+       "z": 0.0
+      },
+      {
+       "color": "#1f3a28",
+       "d": 0.52,
+       "edges": false,
+       "glow": false,
+       "h": 0.1268,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0052,
        "x": -0.3333,
-       "y": 0.2886,
-       "z": 0.0
-      },
-      {
-       "color": "#e8ecef",
-       "d": 0.15,
-       "edges": false,
-       "glow": false,
-       "h": 0.2571,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0013,
-       "x": -0.2667,
-       "y": 0.7143,
+       "y": 0.2465,
        "z": 0.0
       },
       {
        "bind": {
-        "amount": 5.0,
+        "amount": 30.0,
         "kind": "glow",
         "slot": "lights"
        },
-       "color": "#e3f3ff",
+       "color": "#3d7bff",
        "d": 1.0,
        "edges": false,
        "glow": false,
-       "h": 0.08,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0133,
-       "x": -0.2667,
-       "y": 0.6743,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": -0.3333,
+       "y": 0.0,
        "z": 0.0
       },
       {
-       "color": "#e8ecef",
-       "d": 0.15,
+       "color": "#1f3a28",
+       "d": 0.52,
        "edges": false,
        "glow": false,
-       "h": 0.7143,
+       "h": 0.1268,
        "screen": false,
-       "shape": "box",
-       "w": 0.0013,
-       "x": -0.2,
-       "y": 0.2571,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": -0.2857,
+       "y": 0.2953,
        "z": 0.0
       },
       {
        "bind": {
-        "amount": 5.0,
+        "amount": 60.0,
         "kind": "glow",
         "slot": "lights"
        },
-       "color": "#e3f3ff",
+       "color": "#ff9d3a",
        "d": 1.0,
        "edges": false,
        "glow": false,
-       "h": 0.08,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0133,
-       "x": -0.2,
-       "y": 0.2171,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": -0.2857,
+       "y": 0.0489,
        "z": 0.0
       },
       {
-       "color": "#e8ecef",
-       "d": 0.15,
+       "color": "#1f3a28",
+       "d": 0.52,
        "edges": false,
        "glow": false,
-       "h": 0.3714,
+       "h": 0.1268,
        "screen": false,
-       "shape": "box",
-       "w": 0.0013,
-       "x": -0.1333,
-       "y": 0.6,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": -0.2381,
+       "y": 0.4419,
        "z": 0.0
       },
       {
        "bind": {
-        "amount": 5.0,
+        "amount": 10.0,
         "kind": "glow",
         "slot": "lights"
        },
-       "color": "#e3f3ff",
+       "color": "#ff3b30",
        "d": 1.0,
        "edges": false,
        "glow": false,
-       "h": 0.08,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0133,
-       "x": -0.1333,
-       "y": 0.56,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": -0.2381,
+       "y": 0.1955,
        "z": 0.0
       },
       {
-       "color": "#e8ecef",
-       "d": 0.15,
+       "color": "#1f3a28",
+       "d": 0.52,
        "edges": false,
        "glow": false,
-       "h": 0.5714,
+       "h": 0.1268,
        "screen": false,
-       "shape": "box",
-       "w": 0.0013,
-       "x": -0.0667,
-       "y": 0.4,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": -0.1905,
+       "y": 0.6863,
        "z": 0.0
       },
       {
        "bind": {
-        "amount": 5.0,
+        "amount": 20.0,
         "kind": "glow",
         "slot": "lights"
        },
-       "color": "#e3f3ff",
+       "color": "#34d058",
        "d": 1.0,
        "edges": false,
        "glow": false,
-       "h": 0.08,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0133,
-       "x": -0.0667,
-       "y": 0.36,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": -0.1905,
+       "y": 0.4398,
        "z": 0.0
       },
       {
-       "color": "#e8ecef",
-       "d": 0.15,
+       "axis": "z",
+       "color": "#1f3a28",
+       "d": 0.2,
        "edges": false,
        "glow": false,
-       "h": 0.7857,
+       "h": 0.6338,
+       "pts": [
+        [
+         -0.5,
+         0.5
+        ],
+        [
+         -0.4,
+         0.16
+        ],
+        [
+         -0.3,
+         -0.1044
+        ],
+        [
+         -0.2,
+         -0.2933
+        ],
+        [
+         -0.1,
+         -0.4067
+        ],
+        [
+         0.0,
+         -0.4444
+        ],
+        [
+         0.1,
+         -0.4067
+        ],
+        [
+         0.2,
+         -0.2933
+        ],
+        [
+         0.3,
+         -0.1044
+        ],
+        [
+         0.4,
+         0.16
+        ],
+        [
+         0.5,
+         0.5
+        ],
+        [
+         0.5,
+         0.4444
+        ],
+        [
+         0.4,
+         0.1044
+        ],
+        [
+         0.3,
+         -0.16
+        ],
+        [
+         0.2,
+         -0.3489
+        ],
+        [
+         0.1,
+         -0.4622
+        ],
+        [
+         0.0,
+         -0.5
+        ],
+        [
+         -0.1,
+         -0.4622
+        ],
+        [
+         -0.2,
+         -0.3489
+        ],
+        [
+         -0.3,
+         -0.16
+        ],
+        [
+         -0.4,
+         0.1044
+        ],
+        [
+         -0.5,
+         0.4444
+        ]
+       ],
        "screen": false,
-       "shape": "box",
-       "w": 0.0013,
+       "shape": "poly",
+       "w": 0.3333,
        "x": 0.0,
-       "y": 0.1857,
+       "y": 0.3486,
+       "z": 0.0
+      },
+      {
+       "color": "#1f3a28",
+       "d": 0.52,
+       "edges": false,
+       "glow": false,
+       "h": 0.1268,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": -0.1429,
+       "y": 0.6863,
        "z": 0.0
       },
       {
        "bind": {
-        "amount": 5.0,
+        "amount": 40.0,
         "kind": "glow",
         "slot": "lights"
        },
-       "color": "#e3f3ff",
+       "color": "#ffe14d",
        "d": 1.0,
        "edges": false,
        "glow": false,
-       "h": 0.08,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0133,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": -0.1429,
+       "y": 0.4398,
+       "z": 0.0
+      },
+      {
+       "color": "#1f3a28",
+       "d": 0.52,
+       "edges": false,
+       "glow": false,
+       "h": 0.1268,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": -0.0952,
+       "y": 0.4419,
+       "z": 0.0
+      },
+      {
+       "bind": {
+        "amount": 30.0,
+        "kind": "glow",
+        "slot": "lights"
+       },
+       "color": "#3d7bff",
+       "d": 1.0,
+       "edges": false,
+       "glow": false,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
+       "screen": false,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": -0.0952,
+       "y": 0.1955,
+       "z": 0.0
+      },
+      {
+       "color": "#1f3a28",
+       "d": 0.52,
+       "edges": false,
+       "glow": false,
+       "h": 0.1268,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": -0.0476,
+       "y": 0.2953,
+       "z": 0.0
+      },
+      {
+       "bind": {
+        "amount": 60.0,
+        "kind": "glow",
+        "slot": "lights"
+       },
+       "color": "#ff9d3a",
+       "d": 1.0,
+       "edges": false,
+       "glow": false,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
+       "screen": false,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": -0.0476,
+       "y": 0.0489,
+       "z": 0.0
+      },
+      {
+       "color": "#1f3a28",
+       "d": 0.52,
+       "edges": false,
+       "glow": false,
+       "h": 0.1268,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0052,
        "x": 0.0,
-       "y": 0.1457,
-       "z": 0.0
-      },
-      {
-       "color": "#e8ecef",
-       "d": 0.15,
-       "edges": false,
-       "glow": false,
-       "h": 0.4286,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0013,
-       "x": 0.0667,
-       "y": 0.5429,
+       "y": 0.2465,
        "z": 0.0
       },
       {
        "bind": {
-        "amount": 5.0,
+        "amount": 10.0,
         "kind": "glow",
         "slot": "lights"
        },
-       "color": "#e3f3ff",
+       "color": "#ff3b30",
        "d": 1.0,
        "edges": false,
        "glow": false,
-       "h": 0.08,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0133,
-       "x": 0.0667,
-       "y": 0.5029,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": 0.0,
+       "y": 0.0,
        "z": 0.0
       },
       {
-       "color": "#e8ecef",
-       "d": 0.15,
+       "color": "#1f3a28",
+       "d": 0.52,
        "edges": false,
        "glow": false,
-       "h": 0.6429,
+       "h": 0.1268,
        "screen": false,
-       "shape": "box",
-       "w": 0.0013,
-       "x": 0.1333,
-       "y": 0.3286,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": 0.0476,
+       "y": 0.2953,
        "z": 0.0
       },
       {
        "bind": {
-        "amount": 5.0,
+        "amount": 20.0,
         "kind": "glow",
         "slot": "lights"
        },
-       "color": "#e3f3ff",
+       "color": "#34d058",
        "d": 1.0,
        "edges": false,
        "glow": false,
-       "h": 0.08,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0133,
-       "x": 0.1333,
-       "y": 0.2886,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": 0.0476,
+       "y": 0.0489,
        "z": 0.0
       },
       {
-       "color": "#e8ecef",
-       "d": 0.15,
+       "color": "#1f3a28",
+       "d": 0.52,
        "edges": false,
        "glow": false,
-       "h": 0.2571,
+       "h": 0.1268,
        "screen": false,
-       "shape": "box",
-       "w": 0.0013,
-       "x": 0.2,
-       "y": 0.7143,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": 0.0952,
+       "y": 0.4419,
        "z": 0.0
       },
       {
        "bind": {
-        "amount": 5.0,
+        "amount": 40.0,
         "kind": "glow",
         "slot": "lights"
        },
-       "color": "#e3f3ff",
+       "color": "#ffe14d",
        "d": 1.0,
        "edges": false,
        "glow": false,
-       "h": 0.08,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0133,
-       "x": 0.2,
-       "y": 0.6743,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": 0.0952,
+       "y": 0.1955,
        "z": 0.0
       },
       {
-       "color": "#e8ecef",
-       "d": 0.15,
+       "color": "#1f3a28",
+       "d": 0.52,
        "edges": false,
        "glow": false,
-       "h": 0.7143,
+       "h": 0.1268,
        "screen": false,
-       "shape": "box",
-       "w": 0.0013,
-       "x": 0.2667,
-       "y": 0.2571,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": 0.1429,
+       "y": 0.6863,
        "z": 0.0
       },
       {
        "bind": {
-        "amount": 5.0,
+        "amount": 30.0,
         "kind": "glow",
         "slot": "lights"
        },
-       "color": "#e3f3ff",
+       "color": "#3d7bff",
        "d": 1.0,
        "edges": false,
        "glow": false,
-       "h": 0.08,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0133,
-       "x": 0.2667,
-       "y": 0.2171,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": 0.1429,
+       "y": 0.4398,
        "z": 0.0
       },
       {
-       "color": "#e8ecef",
-       "d": 0.15,
+       "axis": "z",
+       "color": "#1f3a28",
+       "d": 0.2,
        "edges": false,
        "glow": false,
-       "h": 0.3714,
+       "h": 0.6338,
+       "pts": [
+        [
+         -0.5,
+         0.5
+        ],
+        [
+         -0.4,
+         0.16
+        ],
+        [
+         -0.3,
+         -0.1044
+        ],
+        [
+         -0.2,
+         -0.2933
+        ],
+        [
+         -0.1,
+         -0.4067
+        ],
+        [
+         0.0,
+         -0.4444
+        ],
+        [
+         0.1,
+         -0.4067
+        ],
+        [
+         0.2,
+         -0.2933
+        ],
+        [
+         0.3,
+         -0.1044
+        ],
+        [
+         0.4,
+         0.16
+        ],
+        [
+         0.5,
+         0.5
+        ],
+        [
+         0.5,
+         0.4444
+        ],
+        [
+         0.4,
+         0.1044
+        ],
+        [
+         0.3,
+         -0.16
+        ],
+        [
+         0.2,
+         -0.3489
+        ],
+        [
+         0.1,
+         -0.4622
+        ],
+        [
+         0.0,
+         -0.5
+        ],
+        [
+         -0.1,
+         -0.4622
+        ],
+        [
+         -0.2,
+         -0.3489
+        ],
+        [
+         -0.3,
+         -0.16
+        ],
+        [
+         -0.4,
+         0.1044
+        ],
+        [
+         -0.5,
+         0.4444
+        ]
+       ],
        "screen": false,
-       "shape": "box",
-       "w": 0.0013,
+       "shape": "poly",
+       "w": 0.3333,
        "x": 0.3333,
-       "y": 0.6,
+       "y": 0.3486,
+       "z": 0.0
+      },
+      {
+       "color": "#1f3a28",
+       "d": 0.52,
+       "edges": false,
+       "glow": false,
+       "h": 0.1268,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": 0.1905,
+       "y": 0.6863,
        "z": 0.0
       },
       {
        "bind": {
-        "amount": 5.0,
+        "amount": 60.0,
         "kind": "glow",
         "slot": "lights"
        },
-       "color": "#e3f3ff",
+       "color": "#ff9d3a",
        "d": 1.0,
        "edges": false,
        "glow": false,
-       "h": 0.08,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0133,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": 0.1905,
+       "y": 0.4398,
+       "z": 0.0
+      },
+      {
+       "color": "#1f3a28",
+       "d": 0.52,
+       "edges": false,
+       "glow": false,
+       "h": 0.1268,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": 0.2381,
+       "y": 0.4419,
+       "z": 0.0
+      },
+      {
+       "bind": {
+        "amount": 10.0,
+        "kind": "glow",
+        "slot": "lights"
+       },
+       "color": "#ff3b30",
+       "d": 1.0,
+       "edges": false,
+       "glow": false,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
+       "screen": false,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": 0.2381,
+       "y": 0.1955,
+       "z": 0.0
+      },
+      {
+       "color": "#1f3a28",
+       "d": 0.52,
+       "edges": false,
+       "glow": false,
+       "h": 0.1268,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": 0.2857,
+       "y": 0.2953,
+       "z": 0.0
+      },
+      {
+       "bind": {
+        "amount": 20.0,
+        "kind": "glow",
+        "slot": "lights"
+       },
+       "color": "#34d058",
+       "d": 1.0,
+       "edges": false,
+       "glow": false,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
+       "screen": false,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": 0.2857,
+       "y": 0.0489,
+       "z": 0.0
+      },
+      {
+       "color": "#1f3a28",
+       "d": 0.52,
+       "edges": false,
+       "glow": false,
+       "h": 0.1268,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0052,
        "x": 0.3333,
-       "y": 0.56,
-       "z": 0.0
-      },
-      {
-       "color": "#e8ecef",
-       "d": 0.15,
-       "edges": false,
-       "glow": false,
-       "h": 0.5714,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0013,
-       "x": 0.4,
-       "y": 0.4,
+       "y": 0.2465,
        "z": 0.0
       },
       {
        "bind": {
-        "amount": 5.0,
+        "amount": 40.0,
         "kind": "glow",
         "slot": "lights"
        },
-       "color": "#e3f3ff",
+       "color": "#ffe14d",
        "d": 1.0,
        "edges": false,
        "glow": false,
-       "h": 0.08,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0133,
-       "x": 0.4,
-       "y": 0.36,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": 0.3333,
+       "y": 0.0,
        "z": 0.0
       },
       {
-       "color": "#e8ecef",
-       "d": 0.15,
+       "color": "#1f3a28",
+       "d": 0.52,
        "edges": false,
        "glow": false,
-       "h": 0.7857,
+       "h": 0.1268,
        "screen": false,
-       "shape": "box",
-       "w": 0.0013,
-       "x": 0.4667,
-       "y": 0.1857,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": 0.381,
+       "y": 0.2953,
        "z": 0.0
       },
       {
        "bind": {
-        "amount": 5.0,
+        "amount": 30.0,
         "kind": "glow",
         "slot": "lights"
        },
-       "color": "#e3f3ff",
+       "color": "#3d7bff",
        "d": 1.0,
        "edges": false,
        "glow": false,
-       "h": 0.08,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
        "screen": false,
-       "shape": "sphere",
-       "w": 0.0133,
-       "x": 0.4667,
-       "y": 0.1457,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": 0.381,
+       "y": 0.0489,
+       "z": 0.0
+      },
+      {
+       "color": "#1f3a28",
+       "d": 0.52,
+       "edges": false,
+       "glow": false,
+       "h": 0.1268,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": 0.4286,
+       "y": 0.4419,
+       "z": 0.0
+      },
+      {
+       "bind": {
+        "amount": 60.0,
+        "kind": "glow",
+        "slot": "lights"
+       },
+       "color": "#ff9d3a",
+       "d": 1.0,
+       "edges": false,
+       "glow": false,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
+       "screen": false,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": 0.4286,
+       "y": 0.1955,
+       "z": 0.0
+      },
+      {
+       "color": "#1f3a28",
+       "d": 0.52,
+       "edges": false,
+       "glow": false,
+       "h": 0.1268,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0052,
+       "x": 0.4762,
+       "y": 0.6863,
+       "z": 0.0
+      },
+      {
+       "bind": {
+        "amount": 10.0,
+        "kind": "glow",
+        "slot": "lights"
+       },
+       "color": "#ff3b30",
+       "d": 1.0,
+       "edges": false,
+       "glow": false,
+       "h": 0.2606,
+       "profile": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.45,
+         0.1
+        ],
+        [
+         0.85,
+         0.38
+        ],
+        [
+         1.0,
+         0.64
+        ],
+        [
+         0.6,
+         1.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ],
+       "screen": false,
+       "shape": "lathe",
+       "w": 0.01,
+       "x": 0.4762,
+       "y": 0.4398,
+       "z": 0.0
+      },
+      {
+       "axis": "z",
+       "color": "#8b9298",
+       "d": 0.6,
+       "edges": false,
+       "glow": false,
+       "h": 0.0704,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.004,
+       "x": -0.498,
+       "y": 0.9296,
+       "z": 0.0
+      },
+      {
+       "axis": "z",
+       "color": "#8b9298",
+       "d": 0.6,
+       "edges": false,
+       "glow": false,
+       "h": 0.0704,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.004,
+       "x": -0.166,
+       "y": 0.9296,
+       "z": 0.0
+      },
+      {
+       "axis": "z",
+       "color": "#8b9298",
+       "d": 0.6,
+       "edges": false,
+       "glow": false,
+       "h": 0.0704,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.004,
+       "x": 0.166,
+       "y": 0.9296,
+       "z": 0.0
+      },
+      {
+       "axis": "z",
+       "color": "#8b9298",
+       "d": 0.6,
+       "edges": false,
+       "glow": false,
+       "h": 0.0704,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.004,
+       "x": 0.498,
+       "y": 0.9296,
        "z": 0.0
       }
      ],
      "room": [
       "garden",
       "porch",
-      "terrace"
+      "terrace",
+      "balcony"
      ],
      "size": [
-      3.0,
-      0.04,
-      0.7
+      5.0,
+      0.05,
+      0.284
      ],
      "slots": [
       {
@@ -8501,18 +9713,15 @@
       "christmas",
       "xmas",
       "festive",
-      "icicle lights",
-      "eaves lights",
-      "fascia lights",
       "outdoor lights",
+      "bulb string",
       "christmas lights",
+      "eaves lights",
+      "colourful lights",
       "seasonal 1 Dec - 6 Jan"
      ],
-     "variant": {
-      "en": "Cool white"
-     },
      "vehicle": false,
-     "wall_y": 1.75
+     "wall_y": 2.05
     },
     {
      "electric": false,
@@ -9065,13 +10274,668 @@
      ],
      "vehicle": false,
      "wall_y": 1.0
+    },
+    {
+     "electric": false,
+     "group": "cushion",
+     "hole": false,
+     "id": "christmas_cushion",
+     "mount": "surface",
+     "name": {
+      "en": "Christmas cushion with a reindeer"
+     },
+     "parts": [
+      {
+       "color": "#a8151f",
+       "d": 0.8725,
+       "edges": false,
+       "glow": false,
+       "h": 1.0,
+       "round": 0.45,
+       "screen": false,
+       "shape": "rbox",
+       "w": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "z": -0.0654
+      },
+      {
+       "color": "#f3ecdc",
+       "d": 0.2282,
+       "edges": false,
+       "glow": false,
+       "h": 0.7778,
+       "round": 0.3,
+       "screen": false,
+       "shape": "rbox",
+       "w": 0.7778,
+       "x": 0.0,
+       "y": 0.1111,
+       "z": 0.2836
+      },
+      {
+       "axis": "z",
+       "color": "#7a4a2a",
+       "d": 0.0537,
+       "edges": false,
+       "glow": false,
+       "h": 0.2222,
+       "pts": [
+        [
+         -0.35,
+         0.5
+        ],
+        [
+         -0.5,
+         0.05
+        ],
+        [
+         -0.28,
+         -0.5
+        ],
+        [
+         0.28,
+         -0.5
+        ],
+        [
+         0.5,
+         0.05
+        ],
+        [
+         0.35,
+         0.5
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.2222,
+       "x": 0.0,
+       "y": 0.2333,
+       "z": 0.4077
+      },
+      {
+       "axis": "z",
+       "color": "#7a4a2a",
+       "d": 0.0638,
+       "edges": false,
+       "glow": false,
+       "h": 0.0889,
+       "pts": [
+        [
+         0.5,
+         0.125
+        ],
+        [
+         -0.4091,
+         0.5
+        ],
+        [
+         -0.5,
+         0.0
+        ],
+        [
+         0.3182,
+         -0.5
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.1222,
+       "x": -0.1389,
+       "y": 0.3889,
+       "z": 0.4077
+      },
+      {
+       "axis": "z",
+       "color": "#5b3d22",
+       "d": 0.047,
+       "edges": false,
+       "glow": false,
+       "h": 0.2489,
+       "pts": [
+        [
+         0.5,
+         -0.5
+        ],
+        [
+         0.17,
+         -0.0089
+        ],
+        [
+         0.32,
+         0.3929
+        ],
+        [
+         0.19,
+         0.4196
+        ],
+        [
+         0.07,
+         0.1071
+        ],
+        [
+         -0.23,
+         0.5
+        ],
+        [
+         -0.36,
+         0.4375
+        ],
+        [
+         -0.08,
+         -0.0536
+        ],
+        [
+         -0.46,
+         0.0536
+        ],
+        [
+         -0.5,
+         -0.0536
+        ],
+        [
+         0.02,
+         -0.1875
+        ],
+        [
+         0.34,
+         -0.5
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.2222,
+       "x": -0.1378,
+       "y": 0.4444,
+       "z": 0.4077
+      },
+      {
+       "color": "#1f1a15",
+       "d": 0.0537,
+       "edges": false,
+       "glow": false,
+       "h": 0.0311,
+       "screen": false,
+       "shape": "sphere",
+       "w": 0.0267,
+       "x": -0.0444,
+       "y": 0.3667,
+       "z": 0.4346
+      },
+      {
+       "axis": "z",
+       "color": "#7a4a2a",
+       "d": 0.0638,
+       "edges": false,
+       "glow": false,
+       "h": 0.0889,
+       "pts": [
+        [
+         -0.5,
+         0.125
+        ],
+        [
+         0.4091,
+         0.5
+        ],
+        [
+         0.5,
+         0.0
+        ],
+        [
+         -0.3182,
+         -0.5
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.1222,
+       "x": 0.1389,
+       "y": 0.3889,
+       "z": 0.4077
+      },
+      {
+       "axis": "z",
+       "color": "#5b3d22",
+       "d": 0.047,
+       "edges": false,
+       "glow": false,
+       "h": 0.2489,
+       "pts": [
+        [
+         -0.5,
+         -0.5
+        ],
+        [
+         -0.17,
+         -0.0089
+        ],
+        [
+         -0.32,
+         0.3929
+        ],
+        [
+         -0.19,
+         0.4196
+        ],
+        [
+         -0.07,
+         0.1071
+        ],
+        [
+         0.23,
+         0.5
+        ],
+        [
+         0.36,
+         0.4375
+        ],
+        [
+         0.08,
+         -0.0536
+        ],
+        [
+         0.46,
+         0.0536
+        ],
+        [
+         0.5,
+         -0.0536
+        ],
+        [
+         -0.02,
+         -0.1875
+        ],
+        [
+         -0.34,
+         -0.5
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.2222,
+       "x": 0.1378,
+       "y": 0.4444,
+       "z": 0.4077
+      },
+      {
+       "color": "#1f1a15",
+       "d": 0.0537,
+       "edges": false,
+       "glow": false,
+       "h": 0.0311,
+       "screen": false,
+       "shape": "sphere",
+       "w": 0.0267,
+       "x": 0.0444,
+       "y": 0.3667,
+       "z": 0.4346
+      },
+      {
+       "color": "#d7263d",
+       "d": 0.1342,
+       "edges": false,
+       "glow": false,
+       "h": 0.0711,
+       "screen": false,
+       "shape": "sphere",
+       "w": 0.08,
+       "x": 0.0,
+       "y": 0.2489,
+       "z": 0.4346
+      },
+      {
+       "axis": "z",
+       "color": "#a8151f",
+       "d": 0.0336,
+       "edges": false,
+       "glow": false,
+       "h": 0.08,
+       "pts": [
+        [
+         0.0,
+         0.5
+        ],
+        [
+         -0.1123,
+         0.1684
+        ],
+        [
+         -0.5,
+         0.25
+        ],
+        [
+         -0.2245,
+         0.0
+        ],
+        [
+         -0.5,
+         -0.25
+        ],
+        [
+         -0.1123,
+         -0.1684
+        ],
+        [
+         0.0,
+         -0.5
+        ],
+        [
+         0.1123,
+         -0.1684
+        ],
+        [
+         0.5,
+         -0.25
+        ],
+        [
+         0.2245,
+         0.0
+        ],
+        [
+         0.5,
+         0.25
+        ],
+        [
+         0.1123,
+         0.1684
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.0693,
+       "x": -0.2778,
+       "y": 0.2267,
+       "z": 0.4077
+      },
+      {
+       "axis": "z",
+       "color": "#a8151f",
+       "d": 0.0336,
+       "edges": false,
+       "glow": false,
+       "h": 0.08,
+       "pts": [
+        [
+         0.0,
+         0.5
+        ],
+        [
+         -0.1123,
+         0.1684
+        ],
+        [
+         -0.5,
+         0.25
+        ],
+        [
+         -0.2245,
+         0.0
+        ],
+        [
+         -0.5,
+         -0.25
+        ],
+        [
+         -0.1123,
+         -0.1684
+        ],
+        [
+         0.0,
+         -0.5
+        ],
+        [
+         0.1123,
+         -0.1684
+        ],
+        [
+         0.5,
+         -0.25
+        ],
+        [
+         0.2245,
+         0.0
+        ],
+        [
+         0.5,
+         0.25
+        ],
+        [
+         0.1123,
+         0.1684
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.0693,
+       "x": 0.2778,
+       "y": 0.2267,
+       "z": 0.4077
+      },
+      {
+       "axis": "z",
+       "color": "#a8151f",
+       "d": 0.0336,
+       "edges": false,
+       "glow": false,
+       "h": 0.08,
+       "pts": [
+        [
+         0.0,
+         0.5
+        ],
+        [
+         -0.1123,
+         0.1684
+        ],
+        [
+         -0.5,
+         0.25
+        ],
+        [
+         -0.2245,
+         0.0
+        ],
+        [
+         -0.5,
+         -0.25
+        ],
+        [
+         -0.1123,
+         -0.1684
+        ],
+        [
+         0.0,
+         -0.5
+        ],
+        [
+         0.1123,
+         -0.1684
+        ],
+        [
+         0.5,
+         -0.25
+        ],
+        [
+         0.2245,
+         0.0
+        ],
+        [
+         0.5,
+         0.25
+        ],
+        [
+         0.1123,
+         0.1684
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.0693,
+       "x": -0.3,
+       "y": 0.4489,
+       "z": 0.4077
+      },
+      {
+       "axis": "z",
+       "color": "#a8151f",
+       "d": 0.0336,
+       "edges": false,
+       "glow": false,
+       "h": 0.08,
+       "pts": [
+        [
+         0.0,
+         0.5
+        ],
+        [
+         -0.1123,
+         0.1684
+        ],
+        [
+         -0.5,
+         0.25
+        ],
+        [
+         -0.2245,
+         0.0
+        ],
+        [
+         -0.5,
+         -0.25
+        ],
+        [
+         -0.1123,
+         -0.1684
+        ],
+        [
+         0.0,
+         -0.5
+        ],
+        [
+         0.1123,
+         -0.1684
+        ],
+        [
+         0.5,
+         -0.25
+        ],
+        [
+         0.2245,
+         0.0
+        ],
+        [
+         0.5,
+         0.25
+        ],
+        [
+         0.1123,
+         0.1684
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.0693,
+       "x": 0.3,
+       "y": 0.4489,
+       "z": 0.4077
+      },
+      {
+       "axis": "z",
+       "color": "#a8151f",
+       "d": 0.0336,
+       "edges": false,
+       "glow": false,
+       "h": 0.08,
+       "pts": [
+        [
+         0.0,
+         0.5
+        ],
+        [
+         -0.1123,
+         0.1684
+        ],
+        [
+         -0.5,
+         0.25
+        ],
+        [
+         -0.2245,
+         0.0
+        ],
+        [
+         -0.5,
+         -0.25
+        ],
+        [
+         -0.1123,
+         -0.1684
+        ],
+        [
+         -0.0,
+         -0.5
+        ],
+        [
+         0.1123,
+         -0.1684
+        ],
+        [
+         0.5,
+         -0.25
+        ],
+        [
+         0.2245,
+         0.0
+        ],
+        [
+         0.5,
+         0.25
+        ],
+        [
+         0.1123,
+         0.1684
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.0693,
+       "x": -0.0,
+       "y": 0.7267,
+       "z": 0.4077
+      }
+     ],
+     "room": [
+      "living",
+      "bedroom",
+      "kids"
+     ],
+     "size": [
+      0.45,
+      0.149,
+      0.45
+     ],
+     "surface": false,
+     "tags": [
+      "christmas",
+      "xmas",
+      "festive",
+      "cushion",
+      "throw cushion",
+      "reindeer",
+      "christmas cushion",
+      "pillow",
+      "seasonal 1 Dec - 6 Jan"
+     ],
+     "vehicle": false,
+     "wall_y": 1.0
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 2,
-   "release_note": "Visual review (#611): the 45 cm table tree drawn whole, candle flames above the candles, outdoor lights under the eaves, a real sleigh silhouette, ribbons that no longer flicker.",
+   "release": 3,
+   "release_note": "96 new items (#427): 20 more trees, baubles, stockings, wreaths, gifts, lights, figures, porch and table pieces. Fixed: floating net lights, sleigh and mantel garlands, poinsettia petals.",
    "source": "official",
-   "thumbnail": "advent_wreath",
+   "thumbnail": "advent_calendar_house",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.festive"
   },
   {
