@@ -104,6 +104,14 @@ Kitchen units, appliances and bathroom fittings, modelled for Home 3D from simpl
 
 Sofas, seating, tables, lamps and media furniture for the living room, modelled for Home 3D from simple shapes. Ships with the app and works offline.
 
+### Makers
+
+- Pack id: `amluto.makers`
+- 147 items, release 6, licence MIT
+- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.makers
+
+3D printers (FDM and resin), wash and cure stations and workshop kit for makers, modelled for Home 3D from simple shapes. Printers show their progress, chamber light and camera when linked to a printer entity. Ships with the app and works offline.
+
 ### Office & tech
 
 - Pack id: `amluto.office`
