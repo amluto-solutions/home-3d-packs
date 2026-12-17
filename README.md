@@ -107,7 +107,7 @@ Kitchen units, appliances and bathroom fittings, modelled for Home 3D from simpl
 ### Living
 
 - Pack id: `amluto.living`
-- 259 items, release 10, licence MIT
+- 259 items, release 11, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.living
 
 Sofas, seating, tables, lamps and media furniture for the living room, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -131,7 +131,7 @@ Desks, office furniture, computers, cameras and other tech, modelled for Home 3D
 ### Garden & outdoor
 
 - Pack id: `amluto.outdoor`
-- 437 items, release 13, licence MIT
+- 437 items, release 14, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor
 
 Garden furniture, outdoor items, sport kit and vehicles, modelled for Home 3D from simple shapes. Ships with the app and works offline.
