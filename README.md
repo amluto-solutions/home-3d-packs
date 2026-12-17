@@ -11,7 +11,7 @@ waiting for a new Home 3D version: Home 3D checks each pack's own `release` numb
 ### Bedroom & kids
 
 - Pack id: `amluto.bedroom`
-- 95 items, release 9, licence MIT
+- 95 items, release 10, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.bedroom
 
 Beds, kids' furniture and storage for bedrooms and nurseries, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -19,7 +19,7 @@ Beds, kids' furniture and storage for bedrooms and nurseries, modelled for Home 
 ### Celebrations & home bar
 
 - Pack id: `amluto.celebrations`
-- 46 items, release 2, licence MIT
+- 46 items, release 3, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.celebrations
 
 Easter, Bonfire Night, birthdays, Valentine's Day and New Year: an egg tree, bunting, a bonfire with flickering flames, a Guy, fire lanterns, balloon bunches and arches, number balloons, a cake with candles, roses, a heart light, champagne and a Happy New Year sign; and a home bar with a bar cart, counter, stools, back shelves, kegerator and wine fridge. Own designs.
@@ -27,7 +27,7 @@ Easter, Bonfire Night, birthdays, Valentine's Day and New Year: an egg tree, bun
 ### Decor & plants
 
 - Pack id: `amluto.decor`
-- 192 items, release 7, licence MIT
+- 192 items, release 8, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.decor
 
 Decoration, frames, candles, vases, trays, cushions, throws and plants, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -35,7 +35,7 @@ Decoration, frames, candles, vases, trays, cushions, throws and plants, modelled
 ### Smart-home devices
 
 - Pack id: `amluto.devices`
-- 238 items, release 9, licence MIT
+- 238 items, release 10, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.devices
 
 Smart-home devices for Home 3D: sensors, switches, thermostats, doorbells, boilers, meters, alarms, smart speakers and radiators, modelled from simple shapes so they can be linked to their Home Assistant entities. Ships with the app and works offline.
@@ -48,6 +48,14 @@ Smart-home devices for Home 3D: sensors, switches, thermostats, doorbells, boile
 
 148 items for Christmas: 29 trees from slim pencil to snowy fir and a 4 m outdoor pine, baubles, stockings, wreaths, an Advent wreath that lights by the date, garlands, string lights, presents, table pieces, figures, garden and porch decorations, signs and a lit village. Lights follow a linked light or switch. Own designs.
 
+### Games & sport
+
+- Pack id: `amluto.games`
+- 96 items, release 1, licence MIT
+- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.games
+
+Pool and snooker tables from 6 to 12 ft, table football, air hockey, shuffleboard, table tennis, card and casino tables, arcade machines, darts, garden games, basketball hoops, goals, nets and golf, in true sizes. Arcade machines show a media player and light up with a light or a switch. Ships with the app and works offline.
+
 ### Halloween
 
 - Pack id: `amluto.halloween`
@@ -59,7 +67,7 @@ Jack-o'-lanterns with carved faces that glow from inside, pumpkins, gourds and h
 ### Hobby & fitness
 
 - Pack id: `amluto.hobby`
-- 60 items, release 2, licence MIT
+- 104 items, release 3, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.hobby
 
 Fitness kit, saunas, music, crafts, games and hobby items in true UK sizes, modelled for Home 3D from simple shapes. Saunas and the infrared cabin take a light, a heater and a door contact; aquariums a light, a pump and a water level; the cross trainer, smart mirror and DJ laptop show a media player. Ships with the app and works offline.
@@ -67,7 +75,7 @@ Fitness kit, saunas, music, crafts, games and hobby items in true UK sizes, mode
 ### Household & building
 
 - Pack id: `amluto.household`
-- 168 items, release 9, licence MIT
+- 168 items, release 10, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.household
 
 Household items, architecture (stairs, fireplaces and other building features) and pet gear, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -75,7 +83,7 @@ Household items, architecture (stairs, fireplaces and other building features) a
 ### IKEA UK range
 
 - Pack id: `amluto.ikea-uk`
-- 553 items, release 10, licence MIT
+- 553 items, release 11, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.ikea-uk
 
 IKEA UK bestsellers in their sizes, modelled for Home 3D from simple shapes. Search by the readable name or the IKEA name. Not made or endorsed by IKEA.
@@ -91,7 +99,7 @@ Racks, switches, routers, NAS boxes, access points and UPSs for the cupboard und
 ### Kitchen & bath
 
 - Pack id: `amluto.kitchen-bath`
-- 264 items, release 8, licence MIT
+- 264 items, release 9, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.kitchen-bath
 
 Kitchen units, appliances and bathroom fittings, modelled for Home 3D from simple shapes. Appliances can be linked to a switch and a power sensor. Ships with the app and works offline.
@@ -99,7 +107,7 @@ Kitchen units, appliances and bathroom fittings, modelled for Home 3D from simpl
 ### Living
 
 - Pack id: `amluto.living`
-- 259 items, release 9, licence MIT
+- 259 items, release 10, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.living
 
 Sofas, seating, tables, lamps and media furniture for the living room, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -155,7 +163,7 @@ Ubiquiti UniFi gear: Protect cameras, doorbells and sensors, Access readers and 
 ### Garage & workshop
 
 - Pack id: `amluto.workshop`
-- 27 items, release 2, licence MIT
+- 27 items, release 3, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.workshop
 
 Workshop machines, garage storage, lockers, a two-post car lift, wheel stops, a parking traffic light, bike stands, an e-bike charging station and workshop lights at true UK sizes, modelled for Home 3D from simple shapes. Ships with the app and works offline.
