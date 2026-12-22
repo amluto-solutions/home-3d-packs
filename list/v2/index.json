@@ -1,6 +1,6 @@
 {
  "format": "home3d-pack-list",
- "made": "2026-12-22T11:27:55Z",
+ "made": "2026-12-22T13:05:41Z",
  "packs": [
   {
    "categories": {
@@ -25345,10 +25345,10 @@
     "tray": 2,
     "vase": 4
    },
-   "commit": "1c96f5b3d4f4904b240e52ff745a3e0d946743ba",
+   "commit": "3a3c76335fac1d20971fe8887be83c0c739129a9",
    "description": "IKEA UK bestsellers in their sizes, modelled for Home 3D from simple shapes. Search by the readable name or the IKEA name. Not made or endorsed by IKEA.",
    "folder": "amluto.ikea-uk",
-   "hash": "sha256:6764bc33943e108f00d22d1afa850f4a7ba5f5540344bedece31f56e778cb4dc",
+   "hash": "sha256:ce8db38ed8826f26d5eef91da404f2ac621f4a926baa18fc387a8f76b5f96d22",
    "id": "amluto.ikea-uk",
    "items": 553,
    "kind": "furniture",
@@ -26233,8 +26233,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 12,
-   "release_note": "Release 12: no more loose parts: chair stars, stools, lamps, trolleys and plants. Release 11: the FENOMEN candles and the STENFRÖ sheer curtain take colours of your own (#677).",
+   "release": 13,
+   "release_note": "Release 13: the drawer of the two ALEX desks stays in one piece when open. Release 12: no more loose parts: chair stars, stools, lamps, trolleys and plants.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "aheim_mirror_door_50x195"
   },
@@ -26243,10 +26243,10 @@
     "network": 108,
     "tech": 18
    },
-   "commit": "1c96f5b3d4f4904b240e52ff745a3e0d946743ba",
+   "commit": "3a3c76335fac1d20971fe8887be83c0c739129a9",
    "description": "Racks, switches, routers, NAS boxes, access points and UPSs for the cupboard under the stairs or the server room, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
    "folder": "amluto.it",
-   "hash": "sha256:c9272e3bdbaab8c5d60c0a1a8577ed72c0454f077133bb94b3fb27c78e8181c2",
+   "hash": "sha256:61729c51303e49300ec22553c6657deb5b70b992d354099d8524e7084b04b0a3",
    "id": "amluto.it",
    "items": 126,
    "kind": "furniture",
@@ -26447,8 +26447,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 5,
-   "release_note": "Release 5: no more loose parts: rack frames and cabinets. Release 4: published by Amluto Solutions as amluto.it (#424).",
+   "release": 6,
+   "release_note": "Release 6: the rails of the 22U open frame rack are back under the gear. Release 5: no more loose parts: rack frames and cabinets.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "mini_pc_beelink"
   },
