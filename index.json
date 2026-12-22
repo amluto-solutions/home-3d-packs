@@ -387,7 +387,7 @@
        "shape": "sphere",
        "w": 0.1087,
        "x": 0.0,
-       "y": 0.82,
+       "y": 0.8428,
        "z": 0.1562
       },
       {
@@ -400,7 +400,7 @@
        "shape": "sphere",
        "w": 0.0978,
        "x": 0.2174,
-       "y": 0.83,
+       "y": 0.8528,
        "z": 0.1562
       },
       {
@@ -413,7 +413,7 @@
        "shape": "sphere",
        "w": 0.0978,
        "x": -0.2174,
-       "y": 0.83,
+       "y": 0.8528,
        "z": 0.1562
       }
      ],
@@ -1401,8 +1401,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 10,
-   "release_note": "Release 10: the dolls' houses take colours of your own (#677). Release 9: blanket box and ottoman storage bench (#629).",
+   "release": 11,
+   "release_note": "Release 11: no more loose parts: the pram, pushchair and slide beds. Release 10: the dolls' houses take colours of your own (#677).",
    "source": "official",
    "thumbnail": "blanket_box",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.bedroom"
@@ -2191,6 +2191,118 @@
        "x": -0.4074,
        "y": 0.0687,
        "z": -0.2115
+      },
+      {
+       "axis": "z",
+       "color": "#f2f2ee",
+       "d": 0.0385,
+       "edges": false,
+       "glow": false,
+       "h": 0.8357,
+       "pts": [
+        [
+         0.491,
+         -0.5
+        ],
+        [
+         0.4822,
+         -0.2518
+        ],
+        [
+         0.4056,
+         0.098
+        ],
+        [
+         0.3325,
+         0.2584
+        ],
+        [
+         0.2288,
+         0.3973
+        ],
+        [
+         0.0839,
+         0.4912
+        ],
+        [
+         -0.0839,
+         0.4912
+        ],
+        [
+         -0.2288,
+         0.3973
+        ],
+        [
+         -0.3325,
+         0.2584
+        ],
+        [
+         -0.4056,
+         0.098
+        ],
+        [
+         -0.4822,
+         -0.2518
+        ],
+        [
+         -0.491,
+         -0.5
+        ],
+        [
+         -0.5,
+         -0.5
+        ],
+        [
+         -0.4912,
+         -0.2508
+        ],
+        [
+         -0.4141,
+         0.1011
+        ],
+        [
+         -0.3402,
+         0.2631
+        ],
+        [
+         -0.2349,
+         0.404
+        ],
+        [
+         -0.0865,
+         0.5
+        ],
+        [
+         0.0865,
+         0.5
+        ],
+        [
+         0.2349,
+         0.404
+        ],
+        [
+         0.3402,
+         0.2631
+        ],
+        [
+         0.4141,
+         0.1011
+        ],
+        [
+         0.4912,
+         -0.2508
+        ],
+        [
+         0.5,
+         -0.5
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.8222,
+       "x": 0.0,
+       "y": 0.0573,
+       "z": 0.0
       }
      ],
      "room": [
@@ -4080,9 +4192,9 @@
        "screen": false,
        "shape": "cyl",
        "w": 0.0355,
-       "x": -0.0726,
+       "x": -0.0614,
        "y": 0.8462,
-       "z": 0.1288
+       "z": 0.1204
       },
       {
        "color": "metal",
@@ -4093,9 +4205,9 @@
        "screen": false,
        "shape": "cyl",
        "w": 0.0242,
-       "x": -0.0726,
+       "x": -0.0614,
        "y": 0.8231,
-       "z": 0.1667
+       "z": 0.1583
       },
       {
        "color": "#1c1c1c",
@@ -4124,9 +4236,9 @@
        "screen": false,
        "shape": "lathe",
        "w": 0.0419,
-       "x": -0.0726,
+       "x": -0.0614,
        "y": 0.8615,
-       "z": 0.1439
+       "z": 0.1355
       },
       {
        "axis": "z",
@@ -4138,9 +4250,9 @@
        "screen": false,
        "shape": "cyl",
        "w": 0.0355,
-       "x": 0.0726,
+       "x": 0.0614,
        "y": 0.8462,
-       "z": 0.1288
+       "z": 0.1204
       },
       {
        "color": "metal",
@@ -4151,9 +4263,9 @@
        "screen": false,
        "shape": "cyl",
        "w": 0.0242,
-       "x": 0.0726,
+       "x": 0.0614,
        "y": 0.8231,
-       "z": 0.1667
+       "z": 0.1583
       },
       {
        "color": "#1c1c1c",
@@ -4182,9 +4294,9 @@
        "screen": false,
        "shape": "lathe",
        "w": 0.0419,
-       "x": 0.0726,
+       "x": 0.0614,
        "y": 0.8615,
-       "z": 0.1439
+       "z": 0.1355
       },
       {
        "bind": {
@@ -5051,8 +5163,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 3,
-   "release_note": "Release 3: the cloth of the party table takes a colour of your own (#677).",
+   "release": 4,
+   "release_note": "Release 4: no more loose parts: the balloon arch, cake candles and rose bouquet. Release 3: the cloth of the party table takes a colour of your own (#677).",
    "source": "official",
    "thumbnail": "balloon_arch_pink_white",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.celebrations"
@@ -5555,7 +5667,7 @@
        "w": 0.5,
        "x": 0.0,
        "y": 0.9025,
-       "z": -0.4
+       "z": -0.4282
       },
       {
        "axis": "z",
@@ -5567,7 +5679,7 @@
        "screen": false,
        "shape": "cyl",
        "w": 0.1333,
-       "x": 0.3917,
+       "x": 0.4242,
        "y": 0.41,
        "z": 0.0
       },
@@ -6674,8 +6786,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 9,
-   "release_note": "Release 9: a roller blind (#739). Release 8: cushions and the macrame plant recolour (#677). Release 7: more curtains (#629).",
+   "release": 10,
+   "release_note": "Release 10: no more loose parts: palms, fiddle leaf figs, vase flowers and hanging baskets. Release 9: a roller blind (#739).",
    "source": "official",
    "thumbnail": "basket_belly",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.decor"
@@ -7230,8 +7342,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 10,
-   "release_note": "Release 10: dark radiators, oil and water tanks, gas cylinders and the loft MVHR take colours of your own (#677). Release 8: boilers, heaters, tanks, sensors (#631, #629).",
+   "release": 11,
+   "release_note": "Release 11: no more loose parts: fans, oil radiators, a car charger and gas cylinders. Release 10: dark radiators, oil and water tanks, gas cylinders and the loft MVHR take colours of your own (#677).",
    "source": "official",
    "thumbnail": "air_circulator_large",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.devices"
@@ -12928,7 +13040,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 1,
+   "release": 2,
+   "release_note": "Release 2: no more loose parts: the large foil egg, the flower wheelbarrow and the light-up bunny.",
    "source": "official",
    "thumbnail": "chocolate_eggs_boxed",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.easter"
@@ -15504,9 +15617,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1748,
-       "x": 0.1917,
-       "y": 0.4633,
-       "z": 0.0589
+       "x": 0.1859,
+       "y": 0.4454,
+       "z": 0.056
       },
       {
        "color": "#2f7a45",
@@ -15517,9 +15630,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1553,
-       "x": 0.2906,
-       "y": 0.5533,
-       "z": 0.0893
+       "x": 0.2848,
+       "y": 0.5354,
+       "z": 0.0864
       },
       {
        "color": "#2f7a45",
@@ -15530,9 +15643,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1359,
-       "x": 0.3896,
-       "y": 0.6033,
-       "z": 0.1197
+       "x": 0.3838,
+       "y": 0.5854,
+       "z": 0.1168
       },
       {
        "color": "#ef6aa8",
@@ -15543,9 +15656,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1294,
-       "x": 0.4205,
-       "y": 0.6367,
-       "z": 0.1292
+       "x": 0.4147,
+       "y": 0.6188,
+       "z": 0.1263
       },
       {
        "color": "#2f7a45",
@@ -15569,9 +15682,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1748,
-       "x": 0.0732,
-       "y": 0.4633,
-       "z": 0.1856
+       "x": 0.0796,
+       "y": 0.4553,
+       "z": 0.1689
       },
       {
        "color": "#2f7a45",
@@ -15582,9 +15695,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1553,
-       "x": 0.1109,
-       "y": 0.5533,
-       "z": 0.2814
+       "x": 0.1173,
+       "y": 0.5453,
+       "z": 0.2647
       },
       {
        "color": "#2f7a45",
@@ -15595,9 +15708,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1359,
-       "x": 0.1487,
-       "y": 0.6033,
-       "z": 0.3773
+       "x": 0.1551,
+       "y": 0.5953,
+       "z": 0.3606
       },
       {
        "color": "#e0458f",
@@ -15608,9 +15721,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1294,
-       "x": 0.1605,
-       "y": 0.6367,
-       "z": 0.4072
+       "x": 0.1669,
+       "y": 0.6287,
+       "z": 0.3905
       },
       {
        "color": "#2f7a45",
@@ -15634,9 +15747,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1748,
-       "x": -0.1005,
-       "y": 0.4633,
-       "z": 0.1726
+       "x": -0.0941,
+       "y": 0.4553,
+       "z": 0.1559
       },
       {
        "color": "#2f7a45",
@@ -15647,9 +15760,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1553,
-       "x": -0.1523,
-       "y": 0.5533,
-       "z": 0.2616
+       "x": -0.1459,
+       "y": 0.5453,
+       "z": 0.2449
       },
       {
        "color": "#2f7a45",
@@ -15660,9 +15773,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1359,
-       "x": -0.2042,
-       "y": 0.6033,
-       "z": 0.3507
+       "x": -0.1978,
+       "y": 0.5953,
+       "z": 0.334
       },
       {
        "color": "#ef6aa8",
@@ -15673,9 +15786,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1294,
-       "x": -0.2204,
-       "y": 0.6367,
-       "z": 0.3785
+       "x": -0.214,
+       "y": 0.6287,
+       "z": 0.3618
       },
       {
        "color": "#2f7a45",
@@ -15699,9 +15812,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1748,
-       "x": -0.1984,
-       "y": 0.4633,
-       "z": 0.0296
+       "x": -0.1928,
+       "y": 0.4465,
+       "z": 0.0271
       },
       {
        "color": "#2f7a45",
@@ -15712,9 +15825,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1553,
-       "x": -0.3008,
-       "y": 0.5533,
-       "z": 0.0448
+       "x": -0.2952,
+       "y": 0.5365,
+       "z": 0.0423
       },
       {
        "color": "#2f7a45",
@@ -15725,9 +15838,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1359,
-       "x": -0.4033,
-       "y": 0.6033,
-       "z": 0.0601
+       "x": -0.3977,
+       "y": 0.5865,
+       "z": 0.0576
       },
       {
        "color": "#e0458f",
@@ -15738,9 +15851,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1294,
-       "x": -0.4353,
-       "y": 0.6367,
-       "z": 0.0648
+       "x": -0.4297,
+       "y": 0.6199,
+       "z": 0.0623
       },
       {
        "color": "#2f7a45",
@@ -15764,9 +15877,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1748,
-       "x": -0.147,
-       "y": 0.4633,
-       "z": -0.1357
+       "x": -0.1446,
+       "y": 0.4457,
+       "z": -0.1294
       },
       {
        "color": "#2f7a45",
@@ -15777,9 +15890,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1553,
-       "x": -0.2228,
-       "y": 0.5533,
-       "z": -0.2058
+       "x": -0.2204,
+       "y": 0.5357,
+       "z": -0.1995
       },
       {
        "color": "#2f7a45",
@@ -15790,9 +15903,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1359,
-       "x": -0.2987,
-       "y": 0.6033,
-       "z": -0.2758
+       "x": -0.2963,
+       "y": 0.5857,
+       "z": -0.2695
       },
       {
        "color": "#ef6aa8",
@@ -15803,9 +15916,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1294,
-       "x": -0.3224,
-       "y": 0.6367,
-       "z": -0.2977
+       "x": -0.32,
+       "y": 0.6191,
+       "z": -0.2914
       },
       {
        "color": "#2f7a45",
@@ -15829,9 +15942,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1748,
-       "x": 0.0152,
-       "y": 0.4633,
-       "z": -0.1988
+       "x": 0.0305,
+       "y": 0.4555,
+       "z": -0.192
       },
       {
        "color": "#2f7a45",
@@ -15842,9 +15955,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1553,
-       "x": 0.023,
-       "y": 0.5533,
-       "z": -0.3014
+       "x": 0.0383,
+       "y": 0.5455,
+       "z": -0.2946
       },
       {
        "color": "#2f7a45",
@@ -15855,9 +15968,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1359,
-       "x": 0.0308,
-       "y": 0.6033,
-       "z": -0.404
+       "x": 0.0461,
+       "y": 0.5955,
+       "z": -0.3972
       },
       {
        "color": "#e0458f",
@@ -15868,9 +15981,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1294,
-       "x": 0.0332,
-       "y": 0.6367,
-       "z": -0.436
+       "x": 0.0485,
+       "y": 0.6289,
+       "z": -0.4292
       },
       {
        "color": "#2f7a45",
@@ -15894,9 +16007,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1748,
-       "x": 0.1659,
-       "y": 0.4633,
-       "z": -0.1122
+       "x": 0.16,
+       "y": 0.4452,
+       "z": -0.1093
       },
       {
        "color": "#2f7a45",
@@ -15907,9 +16020,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1553,
-       "x": 0.2515,
-       "y": 0.5533,
-       "z": -0.1701
+       "x": 0.2456,
+       "y": 0.5352,
+       "z": -0.1672
       },
       {
        "color": "#2f7a45",
@@ -15920,9 +16033,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1359,
-       "x": 0.3371,
-       "y": 0.6033,
-       "z": -0.228
+       "x": 0.3312,
+       "y": 0.5852,
+       "z": -0.2251
       },
       {
        "color": "#ef6aa8",
@@ -15933,9 +16046,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.1294,
-       "x": 0.3639,
-       "y": 0.6367,
-       "z": -0.246
+       "x": 0.358,
+       "y": 0.6186,
+       "z": -0.2431
       }
      ],
      "room": [
@@ -16629,8 +16742,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 3,
-   "release_note": "96 new items (#427): 20 more trees, baubles, stockings, wreaths, gifts, lights, figures, porch and table pieces. Fixed: floating net lights, sleigh and mantel garlands, poinsettia petals.",
+   "release": 4,
+   "release_note": "Release 4: no more loose parts: wreaths, garlands, tree decorations and the inflatable snowman.",
    "source": "official",
    "thumbnail": "advent_calendar_house",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.festive"
@@ -17650,8 +17763,8 @@
        "shape": "box",
        "w": 0.8077,
        "x": 0.0,
-       "y": 0.2903,
-       "z": 0.0761
+       "y": 0.2883,
+       "z": 0.0627
       },
       {
        "bind": {
@@ -19912,7 +20025,7 @@
        "w": 0.96,
        "x": 0.0,
        "y": 0.1143,
-       "z": -0.2222
+       "z": -0.3501
       },
       {
        "axis": "x",
@@ -19940,7 +20053,7 @@
        "w": 0.96,
        "x": 0.0,
        "y": 0.1143,
-       "z": 0.2222
+       "z": 0.3501
       },
       {
        "axis": "x",
@@ -19967,8 +20080,8 @@
        "shape": "sphere",
        "w": 0.23,
        "x": -0.3525,
-       "y": 0.1333,
-       "z": 0.0
+       "y": 0.1181,
+       "z": -0.1321
       },
       {
        "color": "#2a5db0",
@@ -19981,8 +20094,8 @@
        "shape": "sphere",
        "w": 0.23,
        "x": -0.1175,
-       "y": 0.1333,
-       "z": 0.0
+       "y": 0.1181,
+       "z": -0.1321
       },
       {
        "color": "#f1efe8",
@@ -19994,8 +20107,8 @@
        "shape": "sphere",
        "w": 0.23,
        "x": 0.1175,
-       "y": 0.1333,
-       "z": 0.0
+       "y": 0.1181,
+       "z": -0.1321
       },
       {
        "color": "#f1efe8",
@@ -20007,8 +20120,8 @@
        "shape": "sphere",
        "w": 0.23,
        "x": 0.3525,
-       "y": 0.1333,
-       "z": 0.0
+       "y": 0.1181,
+       "z": -0.1321
       },
       {
        "axis": "x",
@@ -20022,7 +20135,7 @@
        "w": 0.96,
        "x": 0.0,
        "y": 0.4286,
-       "z": -0.2222
+       "z": -0.3501
       },
       {
        "axis": "x",
@@ -20050,7 +20163,7 @@
        "w": 0.96,
        "x": 0.0,
        "y": 0.4286,
-       "z": 0.2222
+       "z": 0.3501
       },
       {
        "axis": "x",
@@ -20076,8 +20189,8 @@
        "shape": "sphere",
        "w": 0.23,
        "x": -0.3525,
-       "y": 0.4476,
-       "z": 0.0
+       "y": 0.4324,
+       "z": -0.1321
       },
       {
        "color": "#d0652a",
@@ -20090,8 +20203,8 @@
        "shape": "sphere",
        "w": 0.23,
        "x": -0.1175,
-       "y": 0.4476,
-       "z": 0.0
+       "y": 0.4324,
+       "z": -0.1321
       },
       {
        "color": "#2a5db0",
@@ -20104,8 +20217,8 @@
        "shape": "sphere",
        "w": 0.23,
        "x": 0.1175,
-       "y": 0.4476,
-       "z": 0.0
+       "y": 0.4324,
+       "z": -0.1321
       },
       {
        "color": "#f1efe8",
@@ -20117,8 +20230,8 @@
        "shape": "sphere",
        "w": 0.23,
        "x": 0.3525,
-       "y": 0.4476,
-       "z": 0.0
+       "y": 0.4324,
+       "z": -0.1321
       },
       {
        "axis": "x",
@@ -20132,7 +20245,7 @@
        "w": 0.96,
        "x": 0.0,
        "y": 0.7429,
-       "z": -0.2222
+       "z": -0.3501
       },
       {
        "axis": "x",
@@ -20160,7 +20273,7 @@
        "w": 0.96,
        "x": 0.0,
        "y": 0.7429,
-       "z": 0.2222
+       "z": 0.3501
       },
       {
        "axis": "x",
@@ -20186,8 +20299,8 @@
        "shape": "sphere",
        "w": 0.23,
        "x": -0.3525,
-       "y": 0.7619,
-       "z": 0.0
+       "y": 0.7467,
+       "z": -0.1321
       },
       {
        "color": "#5ac86a",
@@ -20199,8 +20312,8 @@
        "shape": "sphere",
        "w": 0.23,
        "x": -0.1175,
-       "y": 0.7619,
-       "z": 0.0
+       "y": 0.7467,
+       "z": -0.1321
       },
       {
        "color": "#d0652a",
@@ -20213,8 +20326,8 @@
        "shape": "sphere",
        "w": 0.23,
        "x": 0.1175,
-       "y": 0.7619,
-       "z": 0.0
+       "y": 0.7467,
+       "z": -0.1321
       },
       {
        "color": "#2a5db0",
@@ -20227,8 +20340,8 @@
        "shape": "sphere",
        "w": 0.23,
        "x": 0.3525,
-       "y": 0.7619,
-       "z": 0.0
+       "y": 0.7467,
+       "z": -0.1321
       }
      ],
      "role_names": {
@@ -20267,7 +20380,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 1,
+   "release": 2,
+   "release_note": "Release 2: no more loose parts: table tennis tables, the golf simulator, the claw machine and hoops.",
    "source": "official",
    "thumbnail": "alley_roller",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.games"
@@ -21337,8 +21451,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 2,
-   "release_note": "Release 2: the carved faces light up bright on an unlit skin, the cobweb under a 2.5 m ceiling, the inflatable pumpkin on its base (#611).",
+   "release": 3,
+   "release_note": "Release 3: no more loose parts: the inflatable ghost has its head on its body; also the black cat, cauldron and skeletons.",
    "source": "official",
    "thumbnail": "bat_garland",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.halloween"
@@ -21420,7 +21534,7 @@
       {
        "axis": "z",
        "color": "#b9bdc2",
-       "d": 0.28,
+       "d": 0.3235,
        "edges": false,
        "glow": false,
        "h": 0.0406,
@@ -21502,7 +21616,7 @@
        "w": 0.1067,
        "x": -0.2533,
        "y": 0.8434,
-       "z": -0.41
+       "z": -0.3933
       },
       {
        "axis": "z",
@@ -21575,7 +21689,7 @@
        "w": 0.1067,
        "x": -0.2533,
        "y": 0.8434,
-       "z": 0.41
+       "z": 0.3933
       },
       {
        "color": "#2c2f33",
@@ -21624,7 +21738,7 @@
       {
        "axis": "z",
        "color": "#b9bdc2",
-       "d": 0.28,
+       "d": 0.3235,
        "edges": false,
        "glow": false,
        "h": 0.0406,
@@ -21706,7 +21820,7 @@
        "w": 0.1067,
        "x": 0.2533,
        "y": 0.8434,
-       "z": -0.41
+       "z": -0.3933
       },
       {
        "axis": "z",
@@ -21779,7 +21893,7 @@
        "w": 0.1067,
        "x": 0.2533,
        "y": 0.8434,
-       "z": 0.41
+       "z": 0.3933
       },
       {
        "color": "#2c2f33",
@@ -23502,7 +23616,7 @@
        "shape": "box",
        "w": 0.75,
        "x": 0.0,
-       "y": 0.4737,
+       "y": 0.4858,
        "z": -0.15
       },
       {
@@ -23621,8 +23735,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 3,
-   "release_note": "44 new gym, boxing and climbing items: punch bags, a boxing ring, treadmill, bikes, rowers, benches, racks and a climbing wall. Amps, drums, exercise balls, pool and card tables take your colours.",
+   "release": 4,
+   "release_note": "Release 4: no more loose parts: easels, gym machines and the keyboard stand.",
    "source": "official",
    "thumbnail": "adjustable_dumbbells_stand",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.hobby"
@@ -23660,7 +23774,7 @@
       {
        "axis": "z",
        "color": "metal",
-       "d": 0.8571,
+       "d": 0.8833,
        "edges": false,
        "glow": false,
        "h": 0.0263,
@@ -23669,7 +23783,7 @@
        "w": 0.0543,
        "x": -0.4348,
        "y": 0.4395,
-       "z": -0.0286
+       "z": -0.0155
       },
       {
        "color": "metal",
@@ -23700,7 +23814,7 @@
       {
        "axis": "z",
        "color": "metal",
-       "d": 0.8571,
+       "d": 0.8833,
        "edges": false,
        "glow": false,
        "h": 0.0263,
@@ -23709,7 +23823,7 @@
        "w": 0.0543,
        "x": 0.4348,
        "y": 0.4395,
-       "z": -0.0286
+       "z": -0.0155
       },
       {
        "color": "metal",
@@ -24156,7 +24270,7 @@
        "screen": false,
        "shape": "box",
        "w": 0.05,
-       "x": -0.475,
+       "x": -0.428,
        "y": 0.2694,
        "z": -0.4091
       },
@@ -24195,7 +24309,7 @@
        "screen": false,
        "shape": "box",
        "w": 0.05,
-       "x": 0.475,
+       "x": 0.428,
        "y": 0.2694,
        "z": -0.4091
       },
@@ -25071,7 +25185,7 @@
        "w": 0.7391,
        "x": 0.0,
        "y": 0.9,
-       "z": -0.4022
+       "z": -0.3874
       },
       {
        "color": "metal",
@@ -25084,7 +25198,7 @@
        "w": 0.0435,
        "x": -0.3043,
        "y": 0.8,
-       "z": -0.4022
+       "z": -0.3874
       },
       {
        "color": "dark",
@@ -25124,7 +25238,7 @@
        "w": 0.0435,
        "x": 0.3043,
        "y": 0.8,
-       "z": -0.4022
+       "z": -0.3874
       },
       {
        "color": "dark",
@@ -25179,8 +25293,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 11,
-   "release_note": "Release 11: wall shelf, shoe rack and an aquarium with a linkable light (#739). Release 10: pet items recolour (#677). Release 9: living aids (#629).",
+   "release": 12,
+   "release_note": "Release 12: no more loose parts: the wheelchair, step ladders, clothes airers and chicken coop. Release 11: wall shelf, shoe rack and an aquarium with a linkable light (#739).",
    "source": "official",
    "thumbnail": "bed_lever",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.household"
@@ -25717,12 +25831,12 @@
        "d": 0.9444,
        "edges": false,
        "glow": false,
-       "h": 0.9333,
+       "h": 0.9824,
        "screen": false,
        "shape": "sphere",
        "w": 0.62,
        "x": 0.08,
-       "y": 0.0667,
+       "y": 0.0176,
        "z": 0.0
       },
       {
@@ -25730,12 +25844,12 @@
        "d": 0.7778,
        "edges": false,
        "glow": false,
-       "h": 0.7333,
+       "h": 0.7719,
        "screen": false,
        "shape": "sphere",
        "w": 0.36,
        "x": 0.32,
-       "y": 0.1,
+       "y": 0.0526,
        "z": 0.0
       },
       {
@@ -25743,12 +25857,12 @@
        "d": 0.5556,
        "edges": false,
        "glow": false,
-       "h": 0.5667,
+       "h": 0.5965,
        "screen": false,
        "shape": "sphere",
        "w": 0.4,
        "x": -0.2,
-       "y": 0.1333,
+       "y": 0.0877,
        "z": 0.0
       },
       {
@@ -25756,12 +25870,12 @@
        "d": 0.7222,
        "edges": false,
        "glow": false,
-       "h": 0.3333,
+       "h": 0.3508,
        "screen": false,
        "shape": "sphere",
        "w": 0.5,
        "x": 0.09,
-       "y": 0.05,
+       "y": 0.0,
        "z": 0.0278
       },
       {
@@ -25769,7 +25883,7 @@
        "d": 0.0833,
        "edges": false,
        "glow": false,
-       "h": 0.8667,
+       "h": 0.9123,
        "screen": false,
        "shape": "loft",
        "td": 0.0556,
@@ -25778,7 +25892,7 @@
        "tz": 0.0,
        "w": 0.1,
        "x": -0.43,
-       "y": 0.0667,
+       "y": 0.0176,
        "z": 0.0
       },
       {
@@ -25786,7 +25900,7 @@
        "d": 0.0833,
        "edges": false,
        "glow": false,
-       "h": 0.3333,
+       "h": 0.3508,
        "screen": false,
        "shape": "loft",
        "td": 0.0278,
@@ -25795,7 +25909,7 @@
        "tz": 0.0,
        "w": 0.16,
        "x": 0.0,
-       "y": 0.6667,
+       "y": 0.6492,
        "z": 0.0
       },
       {
@@ -25803,34 +25917,34 @@
        "d": 0.2778,
        "edges": false,
        "glow": false,
-       "h": 0.1,
+       "h": 0.1053,
        "screen": false,
        "shape": "loft",
        "td": 0.1111,
        "tw": 0.05,
        "tx": 0.06,
-       "tz": -0.5,
+       "tz": -0.4835,
        "w": 0.14,
        "x": 0.14,
-       "y": 0.0667,
-       "z": -0.3889
+       "y": 0.0662,
+       "z": -0.3724
       },
       {
        "color": "fabric",
        "d": 0.2778,
        "edges": false,
        "glow": false,
-       "h": 0.1,
+       "h": 0.1053,
        "screen": false,
        "shape": "loft",
        "td": 0.1111,
        "tw": 0.05,
        "tx": 0.06,
-       "tz": 0.5,
+       "tz": 0.4921,
        "w": 0.14,
        "x": 0.14,
-       "y": 0.0667,
-       "z": 0.3889
+       "y": 0.0407,
+       "z": 0.381
       },
       {
        "color": "dark",
@@ -25838,12 +25952,12 @@
        "edges": false,
        "fix": "wdh",
        "glow": false,
-       "h": 0.0833,
+       "h": 0.0877,
        "screen": false,
        "shape": "sphere",
        "w": 0.025,
        "x": 0.42,
-       "y": 0.3667,
+       "y": 0.3334,
        "z": 0.2222
       },
       {
@@ -25852,12 +25966,12 @@
        "edges": false,
        "fix": "wdh",
        "glow": false,
-       "h": 0.0833,
+       "h": 0.0877,
        "screen": false,
        "shape": "sphere",
        "w": 0.025,
        "x": 0.42,
-       "y": 0.3667,
+       "y": 0.3334,
        "z": -0.2222
       }
      ],
@@ -26095,8 +26209,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 11,
-   "release_note": "Release 11: the FENOMEN candles and the STENFRÖ sheer curtain take colours of your own (#677). Release 10: desks, drawers, beds and TV bench doors move with Home Assistant (run16 last) (run16 misc).",
+   "release": 12,
+   "release_note": "Release 12: no more loose parts: chair stars, stools, lamps, trolleys and plants. Release 11: the FENOMEN candles and the STENFRÖ sheer curtain take colours of your own (#677).",
    "source": "official",
    "thumbnail": "aheim_mirror_door_50x195",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.ikea-uk"
@@ -26307,8 +26421,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 4,
-   "release_note": "Release 4: published by Amluto Solutions as amluto.it (#424).",
+   "release": 5,
+   "release_note": "Release 5: no more loose parts: rack frames and cabinets. Release 4: published by Amluto Solutions as amluto.it (#424).",
    "source": "official",
    "thumbnail": "mini_pc_beelink",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.it"
@@ -27123,8 +27237,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 9,
-   "release_note": "Release 9: the enamel bread bin takes a colour of your own (#677). Release 8: bathroom and laundry items (#631, #629).",
+   "release": 10,
+   "release_note": "Release 10: no more loose parts: basins, taps, air fryers and the wine rack. Release 9: the enamel bread bin takes a colour of your own (#677).",
    "source": "official",
    "thumbnail": "air_fryer",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.kitchen-bath"
@@ -27161,7 +27275,7 @@
        "d": 0.86,
        "edges": false,
        "glow": false,
-       "h": 0.1685,
+       "h": 0.1747,
        "screen": false,
        "shape": "box",
        "w": 1.0,
@@ -27174,12 +27288,12 @@
        "d": 0.7,
        "edges": false,
        "glow": false,
-       "h": 0.6292,
+       "h": 0.6523,
        "screen": false,
        "shape": "box",
        "w": 0.88,
        "x": 0.0,
-       "y": 0.1685,
+       "y": 0.1747,
        "z": -0.125
       },
       {
@@ -27187,12 +27301,12 @@
        "d": 0.2,
        "edges": false,
        "glow": false,
-       "h": 0.0225,
+       "h": 0.0233,
        "screen": false,
        "shape": "box",
        "w": 0.8,
        "x": 0.0,
-       "y": 0.5056,
+       "y": 0.5242,
        "z": 0.025
       },
       {
@@ -27200,12 +27314,12 @@
        "d": 0.18,
        "edges": false,
        "glow": false,
-       "h": 0.0112,
+       "h": 0.0116,
        "screen": false,
        "shape": "box",
        "w": 0.8,
        "x": 0.0,
-       "y": 0.4944,
+       "y": 0.5125,
        "z": 0.15
       },
       {
@@ -27213,12 +27327,12 @@
        "d": 0.0375,
        "edges": false,
        "glow": false,
-       "h": 0.0393,
+       "h": 0.0407,
        "screen": false,
        "shape": "cyl",
        "w": 0.0455,
        "x": -0.2727,
-       "y": 0.5169,
+       "y": 0.5359,
        "z": 0.225
       },
       {
@@ -27226,12 +27340,12 @@
        "d": 0.0625,
        "edges": false,
        "glow": false,
-       "h": 0.0281,
+       "h": 0.0291,
        "screen": false,
        "shape": "sphere",
        "w": 0.0758,
        "x": -0.2727,
-       "y": 0.5562,
+       "y": 0.5766,
        "z": 0.225
       },
       {
@@ -27239,12 +27353,12 @@
        "d": 0.0375,
        "edges": false,
        "glow": false,
-       "h": 0.0393,
+       "h": 0.0407,
        "screen": false,
        "shape": "cyl",
        "w": 0.0455,
        "x": 0.2727,
-       "y": 0.5169,
+       "y": 0.5359,
        "z": 0.225
       },
       {
@@ -27252,12 +27366,12 @@
        "d": 0.0625,
        "edges": false,
        "glow": false,
-       "h": 0.0281,
+       "h": 0.0291,
        "screen": false,
        "shape": "sphere",
        "w": 0.0758,
        "x": 0.2727,
-       "y": 0.5562,
+       "y": 0.5766,
        "z": 0.225
       },
       {
@@ -27265,12 +27379,12 @@
        "d": 0.0375,
        "edges": false,
        "glow": false,
-       "h": 0.0112,
+       "h": 0.0116,
        "screen": false,
        "shape": "cyl",
        "w": 0.0455,
        "x": 0.0909,
-       "y": 0.5169,
+       "y": 0.5359,
        "z": 0.15
       },
       {
@@ -27278,12 +27392,12 @@
        "d": 0.0375,
        "edges": false,
        "glow": false,
-       "h": 0.0112,
+       "h": 0.0116,
        "screen": false,
        "shape": "cyl",
        "w": 0.0455,
        "x": 0.1818,
-       "y": 0.5169,
+       "y": 0.5359,
        "z": 0.15
       },
       {
@@ -27291,12 +27405,12 @@
        "d": 0.0375,
        "edges": false,
        "glow": false,
-       "h": 0.0112,
+       "h": 0.0116,
        "screen": false,
        "shape": "cyl",
        "w": 0.0455,
        "x": 0.2727,
-       "y": 0.5169,
+       "y": 0.5359,
        "z": 0.15
       },
       {
@@ -27304,12 +27418,12 @@
        "d": 0.0375,
        "edges": false,
        "glow": false,
-       "h": 0.0112,
+       "h": 0.0116,
        "screen": false,
        "shape": "cyl",
        "w": 0.0455,
        "x": 0.3636,
-       "y": 0.5169,
+       "y": 0.5359,
        "z": 0.15
       },
       {
@@ -27317,12 +27431,12 @@
        "d": 0.0125,
        "edges": false,
        "glow": false,
-       "h": 0.2809,
+       "h": 0.2912,
        "screen": false,
        "shape": "box",
        "w": 0.78,
        "x": 0.0,
-       "y": 0.6067,
+       "y": 0.629,
        "z": 0.125
       },
       {
@@ -27330,25 +27444,25 @@
        "d": 0.0125,
        "edges": false,
        "glow": false,
-       "h": 0.2472,
+       "h": 0.2563,
        "screen": true,
        "shape": "box",
        "w": 0.7,
        "x": 0.0,
-       "y": 0.6292,
-       "z": 0.25
+       "y": 0.6523,
+       "z": 0.2275
       },
       {
        "color": "accent",
        "d": 0.25,
        "edges": "glow",
        "glow": false,
-       "h": 0.0899,
+       "h": 0.0932,
        "screen": false,
        "shape": "box",
        "w": 0.9,
        "x": 0.0,
-       "y": 0.9101,
+       "y": 0.9068,
        "z": 0.3125
       },
       {
@@ -27356,12 +27470,12 @@
        "d": 0.0625,
        "edges": false,
        "glow": false,
-       "h": 0.309,
+       "h": 0.3203,
        "screen": false,
        "shape": "box",
        "w": 0.9,
        "x": 0.0,
-       "y": 0.1685,
+       "y": 0.1747,
        "z": 0.0
       }
      ],
@@ -28123,8 +28237,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 12,
-   "release_note": "Release 12: a round dining table and an upright piano (#739). Release 11: rattan colours (#705). Release 9: fire surrounds, radios (#629).",
+   "release": 13,
+   "release_note": "Release 13: no more loose parts: office chairs, lamps and the piano stool. Release 12: a round dining table and an upright piano (#739).",
    "source": "official",
    "thumbnail": "arcade_cabinet",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.living"
@@ -28242,7 +28356,7 @@
        "shape": "box",
        "w": 0.84,
        "x": 0.0,
-       "y": 0.92,
+       "y": 0.9424,
        "z": 0.3
       },
       {
@@ -28253,7 +28367,7 @@
        "h": 0.03,
        "screen": false,
        "shape": "box",
-       "w": 0.9,
+       "w": 0.9256,
        "x": 0.0,
        "y": 0.8,
        "z": -0.06
@@ -28425,8 +28539,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 6,
-   "release_note": "Release 6: Bambu Lab P3C and H3C tool changers, each with its AMS on top; the other Bambu Lab printers and AMS units restyled after the official photos (run28).",
+   "release": 7,
+   "release_note": "Release 7: no more loose parts: the frames, spools and cameras of the 3D printers.",
    "source": "official",
    "thumbnail": "3d_printer",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.makers"
@@ -28888,7 +29002,7 @@
        "w": 0.2273,
        "x": -0.22,
        "y": 0.5,
-       "z": 0.35
+       "z": 0.261
       },
       {
        "color": "#4aa3ff",
@@ -28901,7 +29015,7 @@
        "w": 0.2273,
        "x": 0.22,
        "y": 0.5,
-       "z": 0.35
+       "z": 0.261
       }
      ],
      "room": [
@@ -28984,7 +29098,7 @@
       {
        "axis": "z",
        "color": "metal",
-       "d": 0.6364,
+       "d": 0.693,
        "edges": false,
        "glow": false,
        "h": 0.0444,
@@ -28993,7 +29107,7 @@
        "w": 0.1,
        "x": 0.0,
        "y": 0.8222,
-       "z": -0.0364
+       "z": -0.0081
       },
       {
        "color": "white",
@@ -29055,8 +29169,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 8,
-   "release_note": "Release 8: Inkjet and laser printers with status and ink levels, laptop open, closed and on a stand, filing cabinets with 2, 3 and 4 live drawers (#629).",
+   "release": 9,
+   "release_note": "Release 9: no more loose parts: the racing cockpit, whiteboard, monitor arms and desks.",
    "source": "official",
    "thumbnail": "corner_desk_140x120",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.office"
@@ -29529,9 +29643,9 @@
        "screen": false,
        "shape": "box",
        "w": 0.046,
-       "x": -0.477,
-       "y": 0.574,
-       "z": 0.19
+       "x": -0.4495,
+       "y": 0.5182,
+       "z": 0.1896
       },
       {
        "color": "#fff3cf",
@@ -29568,9 +29682,9 @@
        "screen": false,
        "shape": "box",
        "w": 0.046,
-       "x": 0.477,
-       "y": 0.574,
-       "z": 0.19
+       "x": 0.4495,
+       "y": 0.5182,
+       "z": 0.1896
       },
       {
        "color": "dark",
@@ -31666,8 +31780,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 15,
-   "release_note": "Release 15: flower pot, shrub, hedge and sandpit (#739). Release 14: rattan colours (#705). Release 13: garden buildings and play (#630).",
+   "release": 16,
+   "release_note": "Release 16: no more loose parts: car mirrors and roof rails, motorbikes, bikes, scooters and gym items. Release 15: flower pot, shrub, hedge and sandpit (#739).",
    "source": "official",
    "thumbnail": "audi_a1",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor"
@@ -31910,8 +32024,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 3,
-   "release_note": "Release 3: published by Amluto Solutions as amluto.outdoor-hardscape (#424).",
+   "release": 4,
+   "release_note": "Release 4: no more loose parts: signs on street lights, lantern lights, picket fences and gates. Release 3: published by Amluto Solutions as amluto.outdoor-hardscape (#424).",
    "source": "official",
    "thumbnail": "drain_gully_grid",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor-hardscape"
@@ -32617,8 +32731,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 4,
-   "release_note": "Release 4: published by Amluto Solutions as amluto.outdoor-plants (#424).",
+   "release": 5,
+   "release_note": "Release 5: no more loose parts: the flowers of buddleja, peony, pansy, geranium and climbing roses. Release 4: published by Amluto Solutions as amluto.outdoor-plants (#424).",
    "source": "official",
    "thumbnail": "agapanthus_blue_large",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor-plants"
@@ -32897,8 +33011,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 4,
-   "release_note": "Release 4: published by Amluto Solutions as amluto.unifi (#424).",
+   "release": 5,
+   "release_note": "Release 5: no more loose parts: the G6 PTZ camera, magnetic locks and the panic bar. Release 4: published by Amluto Solutions as amluto.unifi (#424).",
    "source": "official",
    "thumbnail": "rack_unifi_eav_fiber",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.unifi"
@@ -37128,9 +37242,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.0565,
-       "x": 0.1048,
+       "x": 0.0953,
        "y": 0.72,
-       "z": -0.2375
+       "z": -0.2482
       },
       {
        "axis": "z",
@@ -37395,9 +37509,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.2273,
-       "x": 0.1591,
-       "y": 0.4474,
-       "z": 0.0364
+       "x": 0.1396,
+       "y": 0.4483,
+       "z": 0.0196
       },
       {
        "color": "#c8102e",
@@ -37504,7 +37618,7 @@
        "shape": "sphere",
        "w": 0.05,
        "x": 0.3182,
-       "y": 0.1329,
+       "y": 0.1165,
        "z": 0.0
       },
       {
@@ -37520,9 +37634,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.05,
-       "x": 0.225,
-       "y": 0.1539,
-       "z": 0.225
+       "x": 0.2275,
+       "y": 0.1309,
+       "z": 0.2086
       },
       {
        "bind": {
@@ -37538,7 +37652,7 @@
        "shape": "sphere",
        "w": 0.05,
        "x": 0.0,
-       "y": 0.1329,
+       "y": 0.1165,
        "z": 0.3182
       },
       {
@@ -37555,7 +37669,7 @@
        "shape": "sphere",
        "w": 0.05,
        "x": -0.225,
-       "y": 0.1539,
+       "y": 0.1165,
        "z": 0.225
       },
       {
@@ -37572,7 +37686,7 @@
        "shape": "sphere",
        "w": 0.05,
        "x": -0.3182,
-       "y": 0.1329,
+       "y": 0.1165,
        "z": 0.0
       },
       {
@@ -37589,7 +37703,7 @@
        "shape": "sphere",
        "w": 0.05,
        "x": -0.225,
-       "y": 0.1539,
+       "y": 0.1165,
        "z": -0.225
       },
       {
@@ -37605,9 +37719,9 @@
        "screen": false,
        "shape": "sphere",
        "w": 0.05,
-       "x": -0.0,
-       "y": 0.1329,
-       "z": -0.3182
+       "x": 0.0072,
+       "y": 0.1235,
+       "z": -0.3007
       },
       {
        "bind": {
@@ -37623,7 +37737,7 @@
        "shape": "sphere",
        "w": 0.05,
        "x": 0.225,
-       "y": 0.1539,
+       "y": 0.1165,
        "z": -0.225
       },
       {
@@ -39854,7 +39968,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 1,
+   "release": 2,
+   "release_note": "Release 2: no more loose parts: the giant teddy, the heart loveseat and the rose dome.",
    "source": "official",
    "thumbnail": "chocolate_box_heart",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.valentine"
@@ -40009,7 +40124,7 @@
        "screen": false,
        "shape": "cyl",
        "w": 0.0375,
-       "x": -0.3875,
+       "x": -0.3417,
        "y": 0.6515,
        "z": 0.0
       },
@@ -40023,8 +40138,8 @@
        "screen": false,
        "shape": "cyl",
        "w": 0.1,
-       "x": 0.275,
-       "y": 0.7879,
+       "x": 0.2645,
+       "y": 0.7646,
        "z": 0.3529
       },
       {
@@ -40037,7 +40152,7 @@
        "screen": false,
        "shape": "cyl",
        "w": 0.1,
-       "x": 0.15,
+       "x": 0.1691,
        "y": 0.7879,
        "z": 0.3529
       },
@@ -40267,7 +40382,7 @@
       },
       {
        "color": "#5b646d",
-       "d": 0.2105,
+       "d": 0.2347,
        "edges": false,
        "glow": false,
        "h": 0.0194,
@@ -40276,7 +40391,7 @@
        "w": 0.0526,
        "x": 0.0,
        "y": 0.8903,
-       "z": -0.1789
+       "z": -0.1668
       },
       {
        "color": "#34383d",
@@ -40313,8 +40428,8 @@
        "h": 0.0194,
        "screen": false,
        "shape": "cyl",
-       "w": 0.1053,
-       "x": 0.1053,
+       "w": 0.1243,
+       "x": 0.0958,
        "y": 0.4032,
        "z": 0.0
       }
@@ -41260,7 +41375,7 @@
        "w": 0.92,
        "x": 0.0,
        "y": 0.0882,
-       "z": 0.1429
+       "z": 0.1005
       },
       {
        "axis": "z",
@@ -41274,7 +41389,7 @@
        "w": 0.12,
        "x": -0.24,
        "y": 0.3235,
-       "z": 0.2857
+       "z": 0.2433
       },
       {
        "axis": "z",
@@ -41288,7 +41403,7 @@
        "w": 0.08,
        "x": -0.24,
        "y": 0.3529,
-       "z": 0.4286
+       "z": 0.3862
       },
       {
        "bind": {
@@ -41305,7 +41420,7 @@
        "w": 0.056,
        "x": -0.24,
        "y": 0.7059,
-       "z": 0.2143
+       "z": 0.1719
       },
       {
        "axis": "z",
@@ -41319,7 +41434,7 @@
        "w": 0.12,
        "x": 0.24,
        "y": 0.3235,
-       "z": 0.2857
+       "z": 0.2433
       },
       {
        "axis": "z",
@@ -41333,7 +41448,7 @@
        "w": 0.08,
        "x": 0.24,
        "y": 0.3529,
-       "z": 0.4286
+       "z": 0.3862
       },
       {
        "bind": {
@@ -41350,7 +41465,7 @@
        "w": 0.056,
        "x": 0.24,
        "y": 0.7059,
-       "z": 0.2143
+       "z": 0.1719
       },
       {
        "color": "#e8edf0",
@@ -41363,7 +41478,7 @@
        "w": 0.24,
        "x": 0.0,
        "y": 0.7941,
-       "z": 0.1786
+       "z": 0.1362
       }
      ],
      "room": [
@@ -41676,8 +41791,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 3,
-   "release_note": "Release 3: the table saw takes colours of your own (#677).",
+   "release": 4,
+   "release_note": "Release 4: no more loose parts: the tyre rack, compressor, mitre saw stand and welder cart. Release 3: the table saw takes colours of your own (#677).",
    "source": "official",
    "thumbnail": "air_compressor",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.workshop"
