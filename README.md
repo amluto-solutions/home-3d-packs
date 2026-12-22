@@ -3,8 +3,8 @@
 Furniture packs for [Home 3D](https://github.com/amluto-solutions/home-3d), a floor plan and 3D room planner
 for Home Assistant. One folder per pack. All packs are MIT licensed (see `LICENSE`).
 
-Home 3D already ships with these packs and works offline. The copies here let you update a pack without
-waiting for a new Home 3D version: Home 3D checks each pack's own `release` number and offers a newer one.
+Home 3D comes with most of these packs and works offline. Here you find the others, and you can update a pack
+without waiting for a new Home 3D version: Home 3D checks each pack's own `release` number and offers a newer one.
 
 ## Packs
 
@@ -27,7 +27,7 @@ Easter, Bonfire Night, birthdays, Valentine's Day and New Year: an egg tree, bun
 ### Decor & plants
 
 - Pack id: `amluto.decor`
-- 192 items, release 8, licence MIT
+- 193 items, release 9, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.decor
 
 Decoration, frames, candles, vases, trays, cushions, throws and plants, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -39,6 +39,14 @@ Decoration, frames, candles, vases, trays, cushions, throws and plants, modelled
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.devices
 
 Smart-home devices for Home 3D: sensors, switches, thermostats, doorbells, boilers, meters, alarms, smart speakers and radiators, modelled from simple shapes so they can be linked to their Home Assistant entities. Ships with the app and works offline.
+
+### Easter
+
+- Pack id: `amluto.easter`
+- 23 items, release 1, licence MIT
+- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.easter
+
+Easter for the home and garden: a laid table, a centrepiece, hot cross buns and a simnel cake; daffodils, tulips, blossom and a mantel garland; a giant bunny and a dressed console; egg hunt baskets, chicks, a play tent and an egg painting table; a signpost, wooden bunnies, a flower wheelbarrow, large eggs and a light-up bunny. Own designs.
 
 ### Festive & Christmas
 
@@ -75,7 +83,7 @@ Fitness kit, saunas, music, crafts, games and hobby items in true UK sizes, mode
 ### Household & building
 
 - Pack id: `amluto.household`
-- 168 items, release 10, licence MIT
+- 171 items, release 11, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.household
 
 Household items, architecture (stairs, fireplaces and other building features) and pet gear, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -107,7 +115,7 @@ Kitchen units, appliances and bathroom fittings, modelled for Home 3D from simpl
 ### Living
 
 - Pack id: `amluto.living`
-- 259 items, release 11, licence MIT
+- 261 items, release 12, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.living
 
 Sofas, seating, tables, lamps and media furniture for the living room, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -131,7 +139,7 @@ Desks, office furniture, computers, cameras and other tech, modelled for Home 3D
 ### Garden & outdoor
 
 - Pack id: `amluto.outdoor`
-- 437 items, release 14, licence MIT
+- 441 items, release 15, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor
 
 Garden furniture, outdoor items, sport kit and vehicles, modelled for Home 3D from simple shapes. Ships with the app and works offline.
@@ -159,6 +167,14 @@ Grass in several lengths, soils and mulches, raised beds and 50 garden plants in
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.unifi
 
 Ubiquiti UniFi gear: Protect cameras, doorbells and sensors, Access readers and hubs, Network access points, and the rack-mounted gateways, switches, NVRs, storage and power. Modelled for Home 3D from simple shapes. Ships with the app and works offline.
+
+### Valentine's Day
+
+- Pack id: `amluto.valentine`
+- 23 items, release 1, licence MIT
+- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.valentine
+
+Valentine's Day: a table for two, breakfast in bed, desserts and chocolates; a heart-back loveseat, cushions, rug, mirror and throw, a bed laid with petals, a giant teddy and hearth candles; neon, string and LOVE letter lights; a rose under glass, roses, gifts and cards; a love swing, a picnic and a rose arch. Own designs.
 
 ### Garage & workshop
 

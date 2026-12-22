@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the list names the last commit of each pack
       - name: Check out Home 3D (its pack check is the one Home Assistant runs)
         uses: actions/checkout@v4
         with:
@@ -33,3 +35,5 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python tools/build_index.py check . --home3d .home-3d
+      - name: Check the one-file packs (dist) and the pack list
+        run: python tools/build_list.py check . --home3d .home-3d
