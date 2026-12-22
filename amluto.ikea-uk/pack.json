@@ -5,7 +5,7 @@
   "name": "IKEA UK range",
   "publisher": "Amluto Solutions",
   "licence": "MIT",
-  "release": 12,
+  "release": 13,
   "description": "IKEA UK bestsellers in their sizes, modelled for Home 3D from simple shapes. Search by the readable name or the IKEA name. Not made or endorsed by IKEA.",
-  "release_note": "Release 12: no more loose parts: chair stars, stools, lamps, trolleys and plants. Release 11: the FENOMEN candles and the STENFRÖ sheer curtain take colours of your own (#677)."
+  "release_note": "Release 13: the drawer of the two ALEX desks stays in one piece when open. Release 12: no more loose parts: chair stars, stools, lamps, trolleys and plants."
 }

@@ -91,7 +91,7 @@ Household items, architecture (stairs, fireplaces and other building features) a
 ### IKEA UK range
 
 - Pack id: `amluto.ikea-uk`
-- 553 items, release 12, licence MIT
+- 553 items, release 13, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.ikea-uk
 
 IKEA UK bestsellers in their sizes, modelled for Home 3D from simple shapes. Search by the readable name or the IKEA name. Not made or endorsed by IKEA.
@@ -99,7 +99,7 @@ IKEA UK bestsellers in their sizes, modelled for Home 3D from simple shapes. Sea
 ### IT & network
 
 - Pack id: `amluto.it`
-- 126 items, release 5, licence MIT
+- 126 items, release 6, licence MIT
 - Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.it
 
 Racks, switches, routers, NAS boxes, access points and UPSs for the cupboard under the stairs or the server room, modelled for Home 3D from simple shapes. Ships with the app and works offline.
