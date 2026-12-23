@@ -1,6 +1,6 @@
 {
  "format": "home3d-pack-list",
- "made": "2026-12-22T13:05:41Z",
+ "made": "2026-12-23T19:08:20Z",
  "packs": [
   {
    "categories": {
@@ -16771,10 +16771,10 @@
     "storage": 2,
     "table": 33
    },
-   "commit": "1c96f5b3d4f4904b240e52ff745a3e0d946743ba",
-   "description": "Pool and snooker tables from 6 to 12 ft, table football, air hockey, shuffleboard, table tennis, card and casino tables, arcade machines, darts, garden games, basketball hoops, goals, nets and golf, in true sizes. Arcade machines show a media player and light up with a light or a switch. Ships with the app and works offline.",
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Pool and snooker tables from 6 to 12 ft, table football, air hockey, shuffleboard, table tennis, card and casino tables, arcade machines, darts, garden games, basketball hoops, goals, nets and golf, in true sizes. Arcade machines show a media player and light up with a light or a switch.",
    "folder": "amluto.games",
-   "hash": "sha256:d922a0cde126bf8cea7898a473bf7e96bdeec00e454d3327f501110b08f62345",
+   "hash": "sha256:12b81548461ecf1f552ee59564ee123d4f25572cdfcfa48c49a9680d43bb08ca",
    "id": "amluto.games",
    "items": 96,
    "kind": "furniture",
@@ -20396,8 +20396,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 2,
-   "release_note": "Release 2: no more loose parts: table tennis tables, the golf simulator, the claw machine and hoops.",
+   "release": 3,
+   "release_note": "Release 3: a new description. The items did not change.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "alley_roller"
   },
@@ -21486,10 +21486,10 @@
     "storage": 1,
     "table": 10
    },
-   "commit": "1c96f5b3d4f4904b240e52ff745a3e0d946743ba",
-   "description": "Fitness kit, saunas, music, crafts, games and hobby items in true UK sizes, modelled for Home 3D from simple shapes. Saunas and the infrared cabin take a light, a heater and a door contact; aquariums a light, a pump and a water level; the cross trainer, smart mirror and DJ laptop show a media player. Ships with the app and works offline.",
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Fitness kit, saunas, music, crafts, games and hobby items in true UK sizes, modelled for Home 3D from simple shapes. Saunas and the infrared cabin take a light, a heater and a door contact; aquariums a light, a pump and a water level; the cross trainer, smart mirror and DJ laptop show a media player.",
    "folder": "amluto.hobby",
-   "hash": "sha256:a47e1125fcfe7ec26f3cbc2cd9a121ab86570d419fb29078f00245d911e22e28",
+   "hash": "sha256:898c2a950bdac9e2749e8197b5b82638d533c7e4d6f941efa220d27724e39fac",
    "id": "amluto.hobby",
    "items": 104,
    "kind": "furniture",
@@ -23755,8 +23755,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 4,
-   "release_note": "Release 4: no more loose parts: easels, gym machines and the keyboard stand.",
+   "release": 5,
+   "release_note": "Release 5: a new description. The items did not change.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "adjustable_dumbbells_stand"
   },
@@ -27271,6 +27271,312 @@
    "thumbnail": "air_fryer"
   },
   {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Čeština texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-cs",
+   "hash": "sha256:574bc4594e7072ff7fb6acc1d3e58ae77b8534255f34d343e92774fb2d15aee0",
+   "id": "amluto.lang-cs",
+   "items": 0,
+   "kind": "language",
+   "language": "cs",
+   "licence": "MIT",
+   "name": "Čeština",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Dansk texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-da",
+   "hash": "sha256:0818e43327054ccecfc406312c8394032a0d543b8f5f3f9ea15eb9b32088a957",
+   "id": "amluto.lang-da",
+   "items": 0,
+   "kind": "language",
+   "language": "da",
+   "licence": "MIT",
+   "name": "Dansk",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "German texts for Home 3D.",
+   "folder": "amluto.lang-de",
+   "hash": "sha256:aadde324fdeb3035d0c2ddc225c7199bb75ea4e9b969119f59273a112dd9e29f",
+   "id": "amluto.lang-de",
+   "items": 0,
+   "kind": "language",
+   "language": "de",
+   "licence": "MIT",
+   "name": "Deutsch",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Español texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-es",
+   "hash": "sha256:9f9435e7f67b2c34267a9da28c8e7b4dbf97f7025c5808250ebc8147494dd04e",
+   "id": "amluto.lang-es",
+   "items": 0,
+   "kind": "language",
+   "language": "es",
+   "licence": "MIT",
+   "name": "Español",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Suomi texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-fi",
+   "hash": "sha256:25a0f73650faa231f1b9d2913ca96b614dcaab6c342547d52dee5a74aa075e55",
+   "id": "amluto.lang-fi",
+   "items": 0,
+   "kind": "language",
+   "language": "fi",
+   "licence": "MIT",
+   "name": "Suomi",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Français texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-fr",
+   "hash": "sha256:adbddc79492c9991be988b9212f9b5ff8f4a5b0ecd451548103a906153c42a36",
+   "id": "amluto.lang-fr",
+   "items": 0,
+   "kind": "language",
+   "language": "fr",
+   "licence": "MIT",
+   "name": "Français",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Magyar texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-hu",
+   "hash": "sha256:9914aef63f73343f469fce5e00b3a909625a19ce59d874db055070b894646640",
+   "id": "amluto.lang-hu",
+   "items": 0,
+   "kind": "language",
+   "language": "hu",
+   "licence": "MIT",
+   "name": "Magyar",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Italiano texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-it",
+   "hash": "sha256:bf279b50dc272b26ca515ea20a88f13db1fa502c51a3d4a5dfb819726189e4b7",
+   "id": "amluto.lang-it",
+   "items": 0,
+   "kind": "language",
+   "language": "it",
+   "licence": "MIT",
+   "name": "Italiano",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Norsk bokmål texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-nb",
+   "hash": "sha256:59472ff61cd4ec2dfdfbec83875845482ee1928e524ac35a9ac3c7dcc20171c8",
+   "id": "amluto.lang-nb",
+   "items": 0,
+   "kind": "language",
+   "language": "nb",
+   "licence": "MIT",
+   "name": "Norsk bokmål",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Nederlands texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-nl",
+   "hash": "sha256:1e5023a9594745f0cada1a6f919ef6f099493f13421611a4fbe857db334280bd",
+   "id": "amluto.lang-nl",
+   "items": 0,
+   "kind": "language",
+   "language": "nl",
+   "licence": "MIT",
+   "name": "Nederlands",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Norsk nynorsk texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-nn",
+   "hash": "sha256:8c6ee88a8bb880a5a9e4c3c26ad389cfe60b3dbe1e22efff6027dc8161cec93d",
+   "id": "amluto.lang-nn",
+   "items": 0,
+   "kind": "language",
+   "language": "nn",
+   "licence": "MIT",
+   "name": "Norsk nynorsk",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Polski texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-pl",
+   "hash": "sha256:a160d2c17b745bccc2a86343937094e65e62b8df5a61cba51402377a4385c92a",
+   "id": "amluto.lang-pl",
+   "items": 0,
+   "kind": "language",
+   "language": "pl",
+   "licence": "MIT",
+   "name": "Polski",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Português texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-pt",
+   "hash": "sha256:ed1f948df1a95cf4ea4af1bb2db0b5370baed80590f85004c8e86342aeaa901c",
+   "id": "amluto.lang-pt",
+   "items": 0,
+   "kind": "language",
+   "language": "pt",
+   "licence": "MIT",
+   "name": "Português",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Română texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-ro",
+   "hash": "sha256:5f5726340b0b50e09b9bfbd9267ae12c4890c2857ceb7c61c87bcd9cf9f68077",
+   "id": "amluto.lang-ro",
+   "items": 0,
+   "kind": "language",
+   "language": "ro",
+   "licence": "MIT",
+   "name": "Română",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Slovenščina texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-sl",
+   "hash": "sha256:e96274cbe77f897d5f050067eefd7479a30cc2960ac80f84ba324f5992bd86b7",
+   "id": "amluto.lang-sl",
+   "items": 0,
+   "kind": "language",
+   "language": "sl",
+   "licence": "MIT",
+   "name": "Slovenščina",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Svenska texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-sv",
+   "hash": "sha256:5accffad050915fba97e686ef6db86fea0a1575668ce6283c4bc9081f97611ab",
+   "id": "amluto.lang-sv",
+   "items": 0,
+   "kind": "language",
+   "language": "sv",
+   "licence": "MIT",
+   "name": "Svenska",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "中文（简体） texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-zh",
+   "hash": "sha256:bf66ba691e69d8614141610ebd9132c681e186430be7b0698c0b0e1101703fec",
+   "id": "amluto.lang-zh",
+   "items": 0,
+   "kind": "language",
+   "language": "zh",
+   "licence": "MIT",
+   "name": "中文（简体）",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "中文（繁體） texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "folder": "amluto.lang-zh-hant",
+   "hash": "sha256:677975ab9d0c7cde86ff0209f81383675d7f4590b696c21c5a010875254e933c",
+   "id": "amluto.lang-zh-hant",
+   "items": 0,
+   "kind": "language",
+   "language": "zh-hant",
+   "licence": "MIT",
+   "name": "中文（繁體）",
+   "publisher": "Amluto Solutions",
+   "release": 26,
+   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "repo": "amluto-solutions/home-3d-packs",
+   "texts": 5428
+  },
+  {
    "categories": {
     "heating": 16,
     "lamp": 69,
@@ -28276,10 +28582,10 @@
    "categories": {
     "tech": 147
    },
-   "commit": "1c96f5b3d4f4904b240e52ff745a3e0d946743ba",
-   "description": "3D printers (FDM and resin), wash and cure stations and workshop kit for makers, modelled for Home 3D from simple shapes. Printers show their progress, chamber light and camera when linked to a printer entity. Ships with the app and works offline.",
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "3D printers (FDM and resin), wash and cure stations and workshop kit for makers, modelled for Home 3D from simple shapes. Printers show their progress, chamber light and camera when linked to a printer entity.",
    "folder": "amluto.makers",
-   "hash": "sha256:ae9b8a1fb330bfd516748bc08ece162fd224dc3a9268e794c557f8e4cee5aeca",
+   "hash": "sha256:d4d3b143d5b4c89dfd8a2d1f0908d41b98dfdc5b51d68b2984387dd522fc03ec",
    "id": "amluto.makers",
    "items": 147,
    "kind": "furniture",
@@ -28571,8 +28877,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 7,
-   "release_note": "Release 7: no more loose parts: the frames, spools and cameras of the 3D printers.",
+   "release": 10,
+   "release_note": "Release 10: a new description. The items did not change.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "3d_printer"
   },
@@ -31826,10 +32132,10 @@
     "lamp": 36,
     "outdoor": 226
    },
-   "commit": "1c96f5b3d4f4904b240e52ff745a3e0d946743ba",
-   "description": "Garden fences, walls and gates, kerbs, roads and pavements, driveways and street lights in sizes and colours, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Garden fences, walls and gates, kerbs, roads and pavements, driveways and street lights in sizes and colours, modelled for Home 3D from simple shapes.",
    "folder": "amluto.outdoor-hardscape",
-   "hash": "sha256:1889c03275e8464cf8c42d07e750009416d88db2b6cf4ebb8a02f6a81a005a6a",
+   "hash": "sha256:0918a59148ad4b7f7cd60b305c928fef2baede32667ec9a5a9d0823e8d68a492",
    "id": "amluto.outdoor-hardscape",
    "items": 262,
    "kind": "furniture",
@@ -32062,8 +32368,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 4,
-   "release_note": "Release 4: no more loose parts: signs on street lights, lantern lights, picket fences and gates. Release 3: published by Amluto Solutions as amluto.outdoor-hardscape (#424).",
+   "release": 5,
+   "release_note": "Release 5: a new description. The items did not change.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "drain_gully_grid"
   },
@@ -32072,10 +32378,10 @@
     "outdoor": 75,
     "plant": 401
    },
-   "commit": "1c96f5b3d4f4904b240e52ff745a3e0d946743ba",
-   "description": "Grass in several lengths, soils and mulches, raised beds and 50 garden plants in sizes and colours, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Grass in several lengths, soils and mulches, raised beds and 50 garden plants in sizes and colours, modelled for Home 3D from simple shapes.",
    "folder": "amluto.outdoor-plants",
-   "hash": "sha256:084517b5f79a84c10783271155285e760918262abf8de89184c161f5585269ac",
+   "hash": "sha256:8577cb78973db29d485459b11d4ca366e6b2bb69f021bddc59cd633eb729792a",
    "id": "amluto.outdoor-plants",
    "items": 476,
    "kind": "furniture",
@@ -32771,20 +33077,542 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 5,
-   "release_note": "Release 5: no more loose parts: the flowers of buddleja, peony, pansy, geranium and climbing roses. Release 4: published by Amluto Solutions as amluto.outdoor-plants (#424).",
+   "release": 6,
+   "release_note": "Release 6: a new description. The items did not change.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "agapanthus_blue_large"
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Three looks with natural materials: Cozy by day, Cozy evening and Winter evening with the house dimmed and the lamps aglow. They came with Home 3D before version 2.0.0 and look the same.",
+   "folder": "amluto.style-cozy",
+   "hash": "sha256:f001d58e50310fdaa450f1e1fac4300be86cc5c12a22580b8af32c22542803c5",
+   "id": "amluto.style-cozy",
+   "items": 0,
+   "kind": "style",
+   "licence": "MIT",
+   "name": "Cozy looks",
+   "previews": [
+    {
+     "ao": 0.45,
+     "base": "day",
+     "bg": [
+      "#f1efeb",
+      "#d9d5ce"
+     ],
+     "cutDark": true,
+     "dim": 0,
+     "floors": 1,
+     "id": "cozy",
+     "name": {
+      "da": "Hyggelig",
+      "de": "Wohnlich",
+      "en": "Cozy",
+      "es": "Acogedor",
+      "fr": "Cosy",
+      "it": "Accogliente",
+      "nl": "Gezellig",
+      "pl": "Przytulny",
+      "pt": "Aconchegante",
+      "sv": "Mysig"
+     },
+     "natural": true,
+     "shadows": true,
+     "signal": true,
+     "sun": 0.45
+    },
+    {
+     "ao": 0.45,
+     "base": "neon",
+     "bg": [
+      "#14161c",
+      "#272630"
+     ],
+     "cutDark": true,
+     "dim": 0.75,
+     "floors": 1,
+     "id": "evening",
+     "name": {
+      "da": "Hyggelig aften",
+      "de": "Wohnlicher Abend",
+      "en": "Cozy evening",
+      "es": "Tarde acogedora",
+      "fr": "Soirée cosy",
+      "it": "Sera accogliente",
+      "nl": "Gezellige avond",
+      "pl": "Przytulny wieczór",
+      "pt": "Noite aconchegante",
+      "sv": "Mysig kväll"
+     },
+     "natural": true,
+     "shadows": true,
+     "signal": true,
+     "sun": 0.4
+    },
+    {
+     "ao": 0.45,
+     "base": "neon",
+     "bg": [
+      "#0b1322",
+      "#1d2a40"
+     ],
+     "cutDark": true,
+     "dim": 0.8,
+     "floors": 1,
+     "id": "winter",
+     "name": {
+      "da": "Vinteraften",
+      "de": "Winterabend",
+      "en": "Winter evening",
+      "es": "Tarde de invierno",
+      "fr": "Soirée d'hiver",
+      "it": "Sera d'inverno",
+      "nl": "Winteravond",
+      "pl": "Zimowy wieczór",
+      "pt": "Noite de inverno",
+      "sv": "Vinterkväll"
+     },
+     "natural": true,
+     "shadows": true,
+     "signal": true,
+     "sun": 0.4
+    }
+   ],
+   "publisher": "Amluto Solutions",
+   "release": 1,
+   "repo": "amluto-solutions/home-3d-packs",
+   "styles": 3,
+   "thumbnail": "cozy"
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Three looks for the dark hours: Golden hour, natural materials in the last sun; Aurora, green light over a violet night; Ember, orange lines on near black, easy on the eyes in a dark bedroom. Own designs.",
+   "folder": "amluto.style-dusk",
+   "hash": "sha256:24ae40fb5d2a0ec443f8e20ef27b58599e7446ca8fd03aaed511563eb85e219e",
+   "id": "amluto.style-dusk",
+   "items": 0,
+   "kind": "style",
+   "licence": "MIT",
+   "name": "Dusk to dawn",
+   "previews": [
+    {
+     "ao": 0.4,
+     "base": "neon",
+     "bg": [
+      "#4b3a63",
+      "#f0a26a"
+     ],
+     "cutDark": false,
+     "dim": 0.4,
+     "floors": 1,
+     "id": "golden_hour",
+     "name": {
+      "da": "Den gyldne time",
+      "de": "Goldene Stunde",
+      "en": "Golden hour",
+      "es": "Hora dorada",
+      "fr": "Heure dorée",
+      "it": "Ora d'oro",
+      "nl": "Gouden uur",
+      "pl": "Złota godzina",
+      "pt": "Hora dourada",
+      "sv": "Gyllene timmen"
+     },
+     "natural": true,
+     "shadows": true,
+     "signal": true,
+     "sun": 0.5
+    },
+    {
+     "ao": 0,
+     "base": "neon",
+     "bg": [
+      "#050616",
+      "#0d4a3a"
+     ],
+     "id": "aurora",
+     "name": {
+      "da": "Nordlys",
+      "de": "Polarlicht",
+      "en": "Aurora",
+      "es": "Aurora boreal",
+      "fr": "Aurore boréale",
+      "it": "Aurora boreale",
+      "nl": "Noorderlicht",
+      "pl": "Zorza polarna",
+      "pt": "Aurora boreal",
+      "sv": "Norrsken"
+     },
+     "palette": {
+      "contrast": 2.5,
+      "dark": "#0d0728",
+      "hue": 0,
+      "lift": 0.05,
+      "light": "#4b2f96",
+      "line": "#4dff9a"
+     },
+     "shadows": false,
+     "signal": true,
+     "sun": 0.2
+    },
+    {
+     "ao": 0,
+     "base": "neon",
+     "bg": [
+      "#050202",
+      "#1f0a05"
+     ],
+     "id": "ember",
+     "name": {
+      "da": "Gløder",
+      "de": "Glut",
+      "en": "Ember",
+      "es": "Brasas",
+      "fr": "Braise",
+      "it": "Brace",
+      "nl": "Gloed",
+      "pl": "Żar",
+      "pt": "Brasa",
+      "sv": "Glöd"
+     },
+     "palette": {
+      "contrast": 2.5,
+      "dark": "#0c0605",
+      "hue": 0,
+      "lift": 0.05,
+      "light": "#4a1d10",
+      "line": "#ff7a2e"
+     },
+     "shadows": false,
+     "signal": false,
+     "sun": 0.2
+    }
+   ],
+   "publisher": "Amluto Solutions",
+   "release": 1,
+   "repo": "amluto-solutions/home-3d-packs",
+   "styles": 3,
+   "thumbnail": "golden_hour"
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Two dark looks: Focus, calm greys that let only the lit lamps stand out, and Synthwave, pink lines on deep purple. They came with Home 3D before version 2.0.0 and look the same.",
+   "folder": "amluto.style-night",
+   "hash": "sha256:27ee323b64b7eccddbaa4422c20fc5c879d8a1137e1c60c2b4b12c8a7f2b925c",
+   "id": "amluto.style-night",
+   "items": 0,
+   "kind": "style",
+   "licence": "MIT",
+   "name": "Night looks",
+   "previews": [
+    {
+     "ao": 0,
+     "base": "neon",
+     "bg": [
+      "#030407",
+      "#0b0e14"
+     ],
+     "id": "focus",
+     "name": {
+      "da": "Fokus",
+      "de": "Fokus",
+      "en": "Focus",
+      "es": "Enfoque",
+      "fr": "Focus",
+      "it": "Focus",
+      "nl": "Focus",
+      "pl": "Skupienie",
+      "pt": "Foco",
+      "sv": "Fokus"
+     },
+     "palette": {
+      "contrast": 2.5,
+      "dark": "#07090d",
+      "hue": 0,
+      "lift": 0.05,
+      "light": "#2c313a",
+      "line": "#394150"
+     },
+     "shadows": false,
+     "signal": true,
+     "sun": 0.2
+    },
+    {
+     "ao": 0,
+     "base": "neon",
+     "bg": [
+      "#08010f",
+      "#2a0838"
+     ],
+     "id": "synthwave",
+     "name": {
+      "da": "Synthwave",
+      "de": "Synthwave",
+      "en": "Synthwave",
+      "es": "Synthwave",
+      "fr": "Synthwave",
+      "it": "Synthwave",
+      "nl": "Synthwave",
+      "pl": "Synthwave",
+      "pt": "Synthwave",
+      "sv": "Synthwave"
+     },
+     "palette": {
+      "contrast": 2.5,
+      "dark": "#12051f",
+      "hue": 0.2,
+      "lift": 0.05,
+      "light": "#3a1460",
+      "line": "#ff3fd2"
+     },
+     "shadows": false,
+     "signal": true,
+     "sun": 0.2
+    }
+   ],
+   "publisher": "Amluto Solutions",
+   "release": 1,
+   "repo": "amluto-solutions/home-3d-packs",
+   "styles": 2,
+   "thumbnail": "focus"
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Three sunny looks from the south: Terracotta, a house of baked clay under a pale sky; Aegean, sea blue on warm cream; Olive grove, soft greens on warm limestone. Own designs.",
+   "folder": "amluto.style-southern",
+   "hash": "sha256:c0fffda17b98944e1cd3fc3462a81df1e871dd0e4d60668eedcc9eaa2369605b",
+   "id": "amluto.style-southern",
+   "items": 0,
+   "kind": "style",
+   "licence": "MIT",
+   "name": "Southern light",
+   "previews": [
+    {
+     "ao": 0.35,
+     "base": "day",
+     "bg": [
+      "#bfe0e6",
+      "#f3e6cf"
+     ],
+     "id": "terracotta",
+     "name": {
+      "da": "Terrakotta",
+      "de": "Terrakotta",
+      "en": "Terracotta",
+      "es": "Terracota",
+      "fr": "Terre cuite",
+      "it": "Terracotta",
+      "nl": "Terracotta",
+      "pl": "Terakota",
+      "pt": "Terracota",
+      "sv": "Terrakotta"
+     },
+     "palette": {
+      "contrast": 4,
+      "dark": "#8c2a0c",
+      "hue": 0,
+      "lift": 0.12,
+      "light": "#f8bf86",
+      "line": "#4a160b"
+     },
+     "shadows": true,
+     "signal": true,
+     "sun": 0.35
+    },
+    {
+     "ao": 0.25,
+     "base": "day",
+     "bg": [
+      "#fdf8ee",
+      "#f3e3c4"
+     ],
+     "id": "aegean",
+     "name": {
+      "da": "Ægæerhavet",
+      "de": "Ägäis",
+      "en": "Aegean",
+      "es": "Egeo",
+      "fr": "Mer Égée",
+      "it": "Egeo",
+      "nl": "Egeïsche Zee",
+      "pl": "Morze Egejskie",
+      "pt": "Egeu",
+      "sv": "Egeiska havet"
+     },
+     "palette": {
+      "contrast": 4,
+      "dark": "#0066b0",
+      "hue": 0,
+      "lift": 0.05,
+      "light": "#e0f6ff",
+      "line": "#0b2f7a"
+     },
+     "shadows": true,
+     "signal": true,
+     "sun": 0.3
+    },
+    {
+     "ao": 0.3,
+     "base": "day",
+     "bg": [
+      "#f4f1e1",
+      "#d9d3b0"
+     ],
+     "id": "olive_grove",
+     "name": {
+      "da": "Olivenlund",
+      "de": "Olivenhain",
+      "en": "Olive grove",
+      "es": "Olivar",
+      "fr": "Oliveraie",
+      "it": "Uliveto",
+      "nl": "Olijfgaard",
+      "pl": "Gaj oliwny",
+      "pt": "Olival",
+      "sv": "Olivlund"
+     },
+     "palette": {
+      "contrast": 4,
+      "dark": "#47661a",
+      "hue": 0,
+      "lift": 0.12,
+      "light": "#e8e8b2",
+      "line": "#2b3a17"
+     },
+     "shadows": true,
+     "signal": true,
+     "sun": 0.3
+    }
+   ],
+   "publisher": "Amluto Solutions",
+   "release": 1,
+   "repo": "amluto-solutions/home-3d-packs",
+   "styles": 3,
+   "thumbnail": "terracotta"
+  },
+  {
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Three bright looks from the drawing table: a white architectural model, soft pastels, and wood and paper. They came with Home 3D before version 2.0.0 and look the same.",
+   "folder": "amluto.style-studio",
+   "hash": "sha256:bb8122ca43b73838f0bc865b96ff4b7e4e61ccaf2c95e3fbd6b8f464a27d33f7",
+   "id": "amluto.style-studio",
+   "items": 0,
+   "kind": "style",
+   "licence": "MIT",
+   "name": "Studio looks",
+   "previews": [
+    {
+     "ao": 0.3,
+     "base": "day",
+     "bg": [
+      "#eeece8",
+      "#d6d2cb"
+     ],
+     "id": "model",
+     "name": {
+      "da": "Arkitektmodel",
+      "de": "Architekturmodell",
+      "en": "Architectural model",
+      "es": "Maqueta arquitectónica",
+      "fr": "Maquette d'architecte",
+      "it": "Modello architettonico",
+      "nl": "Architectuurmodel",
+      "pl": "Model architektoniczny",
+      "pt": "Maquete de arquitetura",
+      "sv": "Arkitektmodell"
+     },
+     "palette": {
+      "contrast": 3.2,
+      "dark": "#cfcac2",
+      "hue": 0.08,
+      "lift": 0.35,
+      "light": "#fbfaf7",
+      "line": "#8a8f98"
+     },
+     "shadows": true,
+     "signal": true,
+     "sun": 0.3
+    },
+    {
+     "ao": 0.2,
+     "base": "day",
+     "bg": [
+      "#f4efe8",
+      "#e3e7f2"
+     ],
+     "id": "pastel",
+     "name": {
+      "da": "Pastel",
+      "de": "Pastell",
+      "en": "Pastel",
+      "es": "Pastel",
+      "fr": "Pastel",
+      "it": "Pastello",
+      "nl": "Pastel",
+      "pl": "Pastelowy",
+      "pt": "Pastel",
+      "sv": "Pastell"
+     },
+     "palette": {
+      "contrast": 3,
+      "dark": "#b7c4e6",
+      "hue": 0.55,
+      "lift": 0.3,
+      "light": "#fff4ea",
+      "line": "#3b3f5c"
+     },
+     "shadows": true,
+     "signal": true,
+     "sun": 0.25
+    },
+    {
+     "ao": 0.3,
+     "base": "day",
+     "bg": [
+      "#f0e7d7",
+      "#d9cbb3"
+     ],
+     "id": "warm",
+     "name": {
+      "da": "Træ og papir",
+      "de": "Holz und Papier",
+      "en": "Wood and paper",
+      "es": "Madera y papel",
+      "fr": "Bois et papier",
+      "it": "Legno e carta",
+      "nl": "Hout en papier",
+      "pl": "Drewno i papier",
+      "pt": "Madeira e papel",
+      "sv": "Trä och papper"
+     },
+     "palette": {
+      "contrast": 3,
+      "dark": "#b0906c",
+      "hue": 0.15,
+      "lift": 0.3,
+      "light": "#f4ead9",
+      "line": "#5a4632"
+     },
+     "shadows": true,
+     "signal": true,
+     "sun": 0.3
+    }
+   ],
+   "publisher": "Amluto Solutions",
+   "release": 1,
+   "repo": "amluto-solutions/home-3d-packs",
+   "styles": 3,
+   "thumbnail": "model"
   },
   {
    "categories": {
     "network": 108,
     "tech": 88
    },
-   "commit": "1c96f5b3d4f4904b240e52ff745a3e0d946743ba",
-   "description": "Ubiquiti UniFi gear: Protect cameras, doorbells and sensors, Access readers and hubs, Network access points, and the rack-mounted gateways, switches, NVRs, storage and power. Modelled for Home 3D from simple shapes. Ships with the app and works offline.",
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Ubiquiti UniFi gear: Protect cameras, doorbells and sensors, Access readers and hubs, Network access points, and the rack-mounted gateways, switches, NVRs, storage and power. Modelled for Home 3D from simple shapes.",
    "folder": "amluto.unifi",
-   "hash": "sha256:6a651018590e9289dd156b7e104536b380d23fcca63f88fa8b18128675832db3",
+   "hash": "sha256:3987589c51b8fbac4b7d3d4b28ebcf111361118d762b41de9f9635a3ede8c2df",
    "id": "amluto.unifi",
    "items": 196,
    "kind": "furniture",
@@ -33053,8 +33881,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 5,
-   "release_note": "Release 5: no more loose parts: the G6 PTZ camera, magnetic locks and the panic bar. Release 4: published by Amluto Solutions as amluto.unifi (#424).",
+   "release": 6,
+   "release_note": "Release 6: a new description. The items did not change.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "rack_unifi_eav_fiber"
   },
@@ -40026,10 +40854,10 @@
     "outdoor": 1,
     "storage": 6
    },
-   "commit": "1c96f5b3d4f4904b240e52ff745a3e0d946743ba",
-   "description": "Workshop machines, garage storage, lockers, a two-post car lift, wheel stops, a parking traffic light, bike stands, an e-bike charging station and workshop lights at true UK sizes, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
+   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "description": "Workshop machines, garage storage, lockers, a two-post car lift, wheel stops, a parking traffic light, bike stands, an e-bike charging station and workshop lights at true UK sizes, modelled for Home 3D from simple shapes.",
    "folder": "amluto.workshop",
-   "hash": "sha256:9338b434440f5decb1b945bc7f08078cb13e53834d0d6b3f52f4953dff69f2ad",
+   "hash": "sha256:1bf87a7dcb0cab5f39664ba7a7a54e3ad6fa70ca296bd267be21fcefe8395475",
    "id": "amluto.workshop",
    "items": 27,
    "kind": "furniture",
@@ -41837,13 +42665,30 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 4,
-   "release_note": "Release 4: no more loose parts: the tyre rack, compressor, mitre saw stand and welder cart. Release 3: the table saw takes colours of your own (#677).",
+   "release": 5,
+   "release_note": "Release 5: a new description. The items did not change.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "air_compressor"
   }
  ],
  "sets": [
+  {
+   "id": "styles",
+   "name": {
+    "de": "Stile",
+    "en": "Styles",
+    "es": "Estilos",
+    "fr": "Styles",
+    "nl": "Stijlen"
+   },
+   "packs": [
+    "amluto.style-cozy",
+    "amluto.style-studio",
+    "amluto.style-night",
+    "amluto.style-southern",
+    "amluto.style-dusk"
+   ]
+  },
   {
    "id": "garden",
    "name": {
