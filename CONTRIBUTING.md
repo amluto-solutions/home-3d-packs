@@ -2,12 +2,19 @@
 
 ## Share your own pack
 
-Share it on the packs site: **[packs.home3d.amluto.com](https://packs.home3d.amluto.com)**. There people can see every
-item, install the pack with one button and rate it. This repository takes no packs by pull request.
+Share it on the packs site: **[packs.home3d.amluto.com](https://packs.home3d.amluto.com)**. There people can see what is
+in it, install it with one button and rate it. This repository takes no packs by pull request.
 
-1. **Make the pack.** A pack is a folder with a `pack.json` and one JSON file for each item.
-   [Make a pack](https://packs.home3d.amluto.com/help/authors) shows each step, with an example. Every field is
-   described in Home 3D's [`docs/packs.md`](https://github.com/amluto-solutions/home-3d/blob/main/docs/packs.md).
+1. **Make the pack.** A pack is a folder with a `pack.json` and the files of one kind:
+
+   | Kind | In `pack.json` | Next to it | Guide |
+   |---|---|---|---|
+   | Furniture | nothing extra | one JSON file for each item | [Packs](https://github.com/amluto-solutions/home-3d/blob/main/docs/packs.md) |
+   | Styles | `"kind": "style"` | `styles.json` with 1 to 40 styles | [Style packs](https://github.com/amluto-solutions/home-3d/blob/main/docs/packs.md#style-packs) |
+   | Language | `"kind": "language"` and `"language": "it"` | `strings.json` with the texts | [Languages](https://github.com/amluto-solutions/home-3d/blob/main/docs/languages.md) |
+
+   The quickest start is a copy of one of our folders, for example [`amluto.style-cozy`](amluto.style-cozy) or
+   [`amluto.lang-it`](amluto.lang-it). Change the `id`, `name` and `publisher`: ids that start with `amluto.` are ours.
 2. **Check it.** Run the same check as Home 3D:
 
    ```
@@ -22,6 +29,9 @@ item, install the pack with one button and rate it. This repository takes no pac
 We look at the first pack of every author ourselves, usually within 3 days. For a new version, raise `release` in
 `pack.json` and push. The site finds it by itself. What the site checks is on
 [How safety works](https://packs.home3d.amluto.com/safety).
+
+Two rules catch people out. A style cannot have the name of one of Home 3D's own styles, such as Neon or Cozy. In a
+language pack, Home 3D leaves out the texts for locks, alarms, warnings and installing, and shows its own.
 
 ## Change one of our packs
 
