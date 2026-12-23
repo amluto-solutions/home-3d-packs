@@ -1,4 +1,5 @@
-"""Build and check index.json, the list of packs Home 3D's Library offers under "Browse packs".
+"""Build and check index.json, the list of packs Home 3D's Library offers under "Browse packs": furniture, styles and
+languages. A Home 3D before 2.0.0 leaves out the style packs, whose kind it does not know, and reads the others.
 
     python tools/build_index.py build . --home3d ../home-3d [--fetch]
         Writes index.json from the pack folders in this repository and the community packs in community.json.
@@ -12,8 +13,8 @@
 The rules (every listed pack):
 - it passes Home 3D's own pack check (custom_components/home_3d/packs.py from the Home 3D checkout named by
   --home3d): the same schema and limits Home Assistant applies on install. That check also refuses anything that is
-  not data: only pack.json, item .json files and a README/LICENSE/CHANGELOG text may be in the folder, and no text
-  in them may hold a link;
+  not data: only pack.json, the .json files of its kind (items, styles.json or strings.json) and a
+  README/LICENSE/CHANGELOG text may be in the folder, and no text in them may hold a link;
 - its licence is MIT, and an MIT licence text is in the pack folder or at the top of its repository;
 - its id is unique in the index, and a community pack does not use an amluto id or a reserved id.
 
@@ -41,7 +42,7 @@ INDEX_FILE = "index.json"
 COMMUNITY_FILE = "community.json"
 INDEX_FORMAT = "home3d-pack-index"
 INDEX_VERSION = 1
-# whole items in an entry, drawn as the pack's pictures before it is installed
+# whole items or styles in an entry, drawn as the pack's pictures before it is installed
 PREVIEWS = 6
 # our ids: amluto.*
 OFFICIAL_PREFIXES = {"amluto"}
@@ -91,6 +92,14 @@ def entry_of(pack: dict[str, Any], url: str, source: str, thumbnail: str | None 
     }
     if pack.get("kind") == "language":
         return {**entry, "kind": "language", "language": pack["language"], "texts": len(pack["strings"]), "items": 0}
+    if pack.get("kind") == "style":
+        # its first styles, in the order of the pack, the chosen thumbnail first
+        styles = pack["styles"]
+        if thumbnail and thumbnail not in {style["id"] for style in styles}:
+            raise PackIndexError(f'{pack["id"]}: the thumbnail "{thumbnail}" is not a style of the pack')
+        shown = sorted(styles, key=lambda style: style["id"] != thumbnail)[:PREVIEWS]
+        entry.update(kind="style", styles=len(styles), items=0, thumbnail=shown[0]["id"], previews=shown)
+        return entry
     items = pack["items"]
     groups = Counter(item.get("group") or "other" for item in items)
     entry.update(kind="furniture", items=len(items), categories=dict(sorted(groups.items(), key=lambda g: (-g[1], g[0]))))
@@ -209,7 +218,7 @@ def fetch_community(url: str, packs: ModuleType) -> tuple[dict[str, Any], bool]:
 
 
 def read_community(root: Path) -> list[dict[str, Any]]:
-    """The hand-edited community list: {"packs": [{"url": ..., "thumbnail"?: item id}]}."""
+    """The hand-edited community list: {"packs": [{"url": ..., "thumbnail"?: item or style id}]}."""
     path = root / COMMUNITY_FILE
     if not path.exists():
         return []
