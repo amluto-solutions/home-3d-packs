@@ -1,213 +1,77 @@
 # Home 3D packs
 
-Furniture packs for [Home 3D](https://github.com/amluto-solutions/home-3d), a floor plan and 3D room planner
-for Home Assistant. One folder per pack. All packs are MIT licensed (see `LICENSE`).
+4,028 free items in 22 packs for
+[Home 3D](https://github.com/amluto-solutions/home-3d), the 3D plan of your house in Home Assistant.
 
-Home 3D comes with most of these packs and works offline. Here you find the others, and you can update a pack
-without waiting for a new Home 3D version: Home 3D checks each pack's own `release` number and offers a newer one.
+**[See every item and install packs on packs.home3d.amluto.com](https://packs.home3d.amluto.com)**
 
-## Packs
+| [Games & sport](https://packs.home3d.amluto.com/packs/amluto.games) | [Hobby & fitness](https://packs.home3d.amluto.com/packs/amluto.hobby) | [Festive & Christmas](https://packs.home3d.amluto.com/packs/amluto.festive) |
+|:---:|:---:|:---:|
+| [![A games room with a pool table, air hockey and arcade machines](https://raw.githubusercontent.com/amluto-solutions/home-3d/main/docs/images/readme-games.jpg)](https://packs.home3d.amluto.com/packs/amluto.games) | [![A home gym with a rower, a treadmill and a climbing wall](https://raw.githubusercontent.com/amluto-solutions/home-3d/main/docs/images/readme-gym.jpg)](https://packs.home3d.amluto.com/packs/amluto.hobby) | [![A lounge with three Christmas trees, presents and a Santa Claus](https://raw.githubusercontent.com/amluto-solutions/home-3d/main/docs/images/release-1170-christmas.jpg)](https://packs.home3d.amluto.com/packs/amluto.festive) |
 
-### Bedroom & kids
-
-- Pack id: `amluto.bedroom`
-- 95 items, release 11, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.bedroom
-
-Beds, kids' furniture and storage for bedrooms and nurseries, modelled for Home 3D from simple shapes. Ships with the app and works offline.
-
-### Celebrations & home bar
-
-- Pack id: `amluto.celebrations`
-- 46 items, release 4, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.celebrations
-
-Easter, Bonfire Night, birthdays, Valentine's Day and New Year: an egg tree, bunting, a bonfire with flickering flames, a Guy, fire lanterns, balloon bunches and arches, number balloons, a cake with candles, roses, a heart light, champagne and a Happy New Year sign; and a home bar with a bar cart, counter, stools, back shelves, kegerator and wine fridge. Own designs.
-
-### Decor & plants
-
-- Pack id: `amluto.decor`
-- 193 items, release 10, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.decor
-
-Decoration, frames, candles, vases, trays, cushions, throws and plants, modelled for Home 3D from simple shapes. Ships with the app and works offline.
-
-### Smart-home devices
-
-- Pack id: `amluto.devices`
-- 238 items, release 11, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.devices
-
-Smart-home devices for Home 3D: sensors, switches, thermostats, doorbells, boilers, meters, alarms, smart speakers and radiators, modelled from simple shapes so they can be linked to their Home Assistant entities. Ships with the app and works offline.
-
-### Easter
-
-- Pack id: `amluto.easter`
-- 23 items, release 2, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.easter
-
-Easter for the home and garden: a laid table, a centrepiece, hot cross buns and a simnel cake; daffodils, tulips, blossom and a mantel garland; a giant bunny and a dressed console; egg hunt baskets, chicks, a play tent and an egg painting table; a signpost, wooden bunnies, a flower wheelbarrow, large eggs and a light-up bunny. Own designs.
-
-### Festive & Christmas
-
-- Pack id: `amluto.festive`
-- 148 items, release 4, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.festive
-
-148 items for Christmas: 29 trees from slim pencil to snowy fir and a 4 m outdoor pine, baubles, stockings, wreaths, an Advent wreath that lights by the date, garlands, string lights, presents, table pieces, figures, garden and porch decorations, signs and a lit village. Lights follow a linked light or switch. Own designs.
-
-### Games & sport
-
-- Pack id: `amluto.games`
-- 96 items, release 2, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.games
-
-Pool and snooker tables from 6 to 12 ft, table football, air hockey, shuffleboard, table tennis, card and casino tables, arcade machines, darts, garden games, basketball hoops, goals, nets and golf, in true sizes. Arcade machines show a media player and light up with a light or a switch. Ships with the app and works offline.
-
-### Halloween
-
-- Pack id: `amluto.halloween`
-- 29 items, release 3, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.halloween
-
-Jack-o'-lanterns with carved faces that glow from inside, pumpkins, gourds and hay, spooky string lights, bat garland, cobwebs, a hanging ghost, gravestones, skeletons, a glowing cauldron, inflatables, a wreath, lanterns, window silhouettes and a witch's hat. Own designs. Best shown in October.
-
-### Hobby & fitness
-
-- Pack id: `amluto.hobby`
-- 104 items, release 4, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.hobby
-
-Fitness kit, saunas, music, crafts, games and hobby items in true UK sizes, modelled for Home 3D from simple shapes. Saunas and the infrared cabin take a light, a heater and a door contact; aquariums a light, a pump and a water level; the cross trainer, smart mirror and DJ laptop show a media player. Ships with the app and works offline.
-
-### Household & building
-
-- Pack id: `amluto.household`
-- 171 items, release 12, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.household
-
-Household items, architecture (stairs, fireplaces and other building features) and pet gear, modelled for Home 3D from simple shapes. Ships with the app and works offline.
-
-### IKEA UK range
-
-- Pack id: `amluto.ikea-uk`
-- 553 items, release 13, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.ikea-uk
-
-IKEA UK bestsellers in their sizes, modelled for Home 3D from simple shapes. Search by the readable name or the IKEA name. Not made or endorsed by IKEA.
-
-### IT & network
-
-- Pack id: `amluto.it`
-- 126 items, release 6, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.it
-
-Racks, switches, routers, NAS boxes, access points and UPSs for the cupboard under the stairs or the server room, modelled for Home 3D from simple shapes. Ships with the app and works offline.
-
-### Kitchen & bath
-
-- Pack id: `amluto.kitchen-bath`
-- 264 items, release 10, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.kitchen-bath
-
-Kitchen units, appliances and bathroom fittings, modelled for Home 3D from simple shapes. Appliances can be linked to a switch and a power sensor. Ships with the app and works offline.
-
-### Living
-
-- Pack id: `amluto.living`
-- 261 items, release 13, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.living
-
-Sofas, seating, tables, lamps and media furniture for the living room, modelled for Home 3D from simple shapes. Ships with the app and works offline.
-
-### Makers
-
-- Pack id: `amluto.makers`
-- 147 items, release 7, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.makers
-
-3D printers (FDM and resin), wash and cure stations and workshop kit for makers, modelled for Home 3D from simple shapes. Printers show their progress, chamber light and camera when linked to a printer entity. Ships with the app and works offline.
-
-### Office & tech
-
-- Pack id: `amluto.office`
-- 109 items, release 9, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.office
-
-Desks, office furniture, computers, cameras and other tech, modelled for Home 3D from simple shapes. Ships with the app and works offline.
-
-### Garden & outdoor
-
-- Pack id: `amluto.outdoor`
-- 441 items, release 16, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor
-
-Garden furniture, outdoor items, sport kit and vehicles, modelled for Home 3D from simple shapes. Ships with the app and works offline.
-
-### Garden hardscape & street
-
-- Pack id: `amluto.outdoor-hardscape`
-- 262 items, release 4, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor-hardscape
-
-Garden fences, walls and gates, kerbs, roads and pavements, driveways and street lights in sizes and colours, modelled for Home 3D from simple shapes. Ships with the app and works offline.
-
-### Garden plants & ground
-
-- Pack id: `amluto.outdoor-plants`
-- 476 items, release 5, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor-plants
-
-Grass in several lengths, soils and mulches, raised beds and 50 garden plants in sizes and colours, modelled for Home 3D from simple shapes. Ships with the app and works offline.
-
-### UniFi
-
-- Pack id: `amluto.unifi`
-- 196 items, release 5, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.unifi
-
-Ubiquiti UniFi gear: Protect cameras, doorbells and sensors, Access readers and hubs, Network access points, and the rack-mounted gateways, switches, NVRs, storage and power. Modelled for Home 3D from simple shapes. Ships with the app and works offline.
-
-### Valentine's Day
-
-- Pack id: `amluto.valentine`
-- 23 items, release 2, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.valentine
-
-Valentine's Day: a table for two, breakfast in bed, desserts and chocolates; a heart-back loveseat, cushions, rug, mirror and throw, a bed laid with petals, a giant teddy and hearth candles; neon, string and LOVE letter lights; a rose under glass, roses, gifts and cards; a love swing, a picnic and a rose arch. Own designs.
-
-### Garage & workshop
-
-- Pack id: `amluto.workshop`
-- 27 items, release 4, licence MIT
-- Install URL: https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.workshop
-
-Workshop machines, garage storage, lockers, a two-post car lift, wheel stops, a parking traffic light, bike stands, an e-bike charging station and workshop lights at true UK sizes, modelled for Home 3D from simple shapes. Ships with the app and works offline.
+The site shows each item with a picture and its size. This repository holds the files.
 
 ## Install a pack
 
-In Home 3D's editor open the Library's **Browse packs** tab, pick a pack and choose **Install**. It lists our
-packs and community packs (`index.json`).
+20 of these packs come with Home 3D. Install only the others.
 
-Or open **Extensions**, choose **Install from GitHub**, paste a pack's install URL and confirm. Home
-Assistant downloads and checks the pack; nothing else is fetched. Pasting the repository URL
-(`https://github.com/amluto-solutions/home-3d-packs`) lists the packs and asks for one folder URL.
+1. Open the pack on [the site](https://packs.home3d.amluto.com/packs) and press **Install**. The first time, the site asks for the
+   address of your Home Assistant, which stays in your browser.
+2. Home 3D opens with a preview. Press **Add**.
 
-## Get your pack listed
+The button needs Home 3D 1.24 or newer. By hand it works from Home 3D 1.13 on: copy the link of a
+pack in the last column below, open **Extensions** in Home 3D, paste it and press **Install from GitHub**.
+[Install help](https://packs.home3d.amluto.com/help/install)
 
-Made a pack? Add it to `community.json` by pull request and it shows under Browse packs. CI checks every
-listed pack: MIT licence, Home 3D's pack check, a unique id, data only. See `CONTRIBUTING.md`.
+## Packs
 
-## Update a pack
+| Pack | Items | Comes with Home 3D | Files |
+|---|---:|:---:|---|
+| [Easter](https://packs.home3d.amluto.com/packs/amluto.easter) | 23 | No | [`amluto.easter`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.easter) |
+| [Valentine's Day](https://packs.home3d.amluto.com/packs/amluto.valentine) | 23 | No | [`amluto.valentine`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.valentine) |
+| [Bedroom & kids](https://packs.home3d.amluto.com/packs/amluto.bedroom) | 95 | Yes | [`amluto.bedroom`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.bedroom) |
+| [Celebrations & home bar](https://packs.home3d.amluto.com/packs/amluto.celebrations) | 46 | Yes | [`amluto.celebrations`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.celebrations) |
+| [Decor & plants](https://packs.home3d.amluto.com/packs/amluto.decor) | 193 | Yes | [`amluto.decor`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.decor) |
+| [Festive & Christmas](https://packs.home3d.amluto.com/packs/amluto.festive) | 148 | Yes | [`amluto.festive`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.festive) |
+| [Games & sport](https://packs.home3d.amluto.com/packs/amluto.games) | 96 | Yes | [`amluto.games`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.games) |
+| [Garage & workshop](https://packs.home3d.amluto.com/packs/amluto.workshop) | 27 | Yes | [`amluto.workshop`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.workshop) |
+| [Garden & outdoor](https://packs.home3d.amluto.com/packs/amluto.outdoor) | 441 | Yes | [`amluto.outdoor`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor) |
+| [Garden hardscape & street](https://packs.home3d.amluto.com/packs/amluto.outdoor-hardscape) | 262 | Yes | [`amluto.outdoor-hardscape`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor-hardscape) |
+| [Garden plants & ground](https://packs.home3d.amluto.com/packs/amluto.outdoor-plants) | 476 | Yes | [`amluto.outdoor-plants`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor-plants) |
+| [Halloween](https://packs.home3d.amluto.com/packs/amluto.halloween) | 29 | Yes | [`amluto.halloween`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.halloween) |
+| [Hobby & fitness](https://packs.home3d.amluto.com/packs/amluto.hobby) | 104 | Yes | [`amluto.hobby`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.hobby) |
+| [Household & building](https://packs.home3d.amluto.com/packs/amluto.household) | 171 | Yes | [`amluto.household`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.household) |
+| [IKEA UK range](https://packs.home3d.amluto.com/packs/amluto.ikea-uk) | 553 | Yes | [`amluto.ikea-uk`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.ikea-uk) |
+| [IT & network](https://packs.home3d.amluto.com/packs/amluto.it) | 126 | Yes | [`amluto.it`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.it) |
+| [Kitchen & bath](https://packs.home3d.amluto.com/packs/amluto.kitchen-bath) | 264 | Yes | [`amluto.kitchen-bath`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.kitchen-bath) |
+| [Living](https://packs.home3d.amluto.com/packs/amluto.living) | 261 | Yes | [`amluto.living`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.living) |
+| [Makers](https://packs.home3d.amluto.com/packs/amluto.makers) | 147 | Yes | [`amluto.makers`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.makers) |
+| [Office & tech](https://packs.home3d.amluto.com/packs/amluto.office) | 109 | Yes | [`amluto.office`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.office) |
+| [Smart-home devices](https://packs.home3d.amluto.com/packs/amluto.devices) | 238 | Yes | [`amluto.devices`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.devices) |
+| [UniFi](https://packs.home3d.amluto.com/packs/amluto.unifi) | 196 | Yes | [`amluto.unifi`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.unifi) |
 
-The update check compares each installed pack's `release` in its `pack.json` with the one here, so a new
-release of one pack does not show as an update for the others.
+## Share your own pack
 
-## Contributing and format
+Share it on the site, not with a pull request here.
 
-The pack format is described in the Home 3D repository (`docs/packs.md`). These folders are generated from
-the packs in Home 3D with `tools/publish_packs.py`; send changes to Home 3D rather than editing them here.
+1. Make a folder with a `pack.json` and one file for each item. Put it in a public GitHub repository,
+   under the MIT licence. [Make a pack](https://packs.home3d.amluto.com/help/authors) shows each step.
+2. Paste its address on [Add your pack](https://packs.home3d.amluto.com/add).
 
-## Trademarks
+We look at the first pack of every author ourselves, usually within 3 days.
+
+## Safety
+
+A pack is data: it holds no programs, no pictures and no links. The site checks each release, and your Home
+Assistant checks the files again when you install. [How safety works](https://packs.home3d.amluto.com/safety)
+
+## Something wrong with one of these packs?
+
+[Tell us in the Home 3D repository](https://github.com/amluto-solutions/home-3d/issues/new/choose). The
+folders here are made from the packs there, so a change made here is lost with the next release.
+
+## Licence
+
+Made by Amluto Solutions Ltd. MIT, see [LICENSE](LICENSE).
 
 IKEA is a trademark of Inter IKEA Systems B.V. The IKEA UK pack (amluto.ikea-uk/) names IKEA products only so they can be found; its models are our own work, built from simple shapes. Home 3D is not affiliated with, sponsored by or endorsed by IKEA or Inter IKEA Systems B.V.

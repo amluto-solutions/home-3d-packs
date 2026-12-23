@@ -1,63 +1,31 @@
 # Contributing
 
-## Get your pack listed
+## Share your own pack
 
-Home 3D's Library has a **Browse packs** tab. It shows the packs listed in `index.json` in this repository: ours,
-and community packs added by pull request. Listing a pack means anyone can find it and install it with one click;
-Home Assistant then downloads it from your repository, not from here.
+Share it on the packs site: **[packs.home3d.amluto.com](https://packs.home3d.amluto.com)**. There people can see every
+item, install the pack with one button and rate it. This repository takes no packs by pull request.
 
-### What a listed pack needs
-
-- **A public GitHub repository** with the pack in a folder of its own (or at the repository root): a `pack.json`
-  and one JSON file per item, as described in Home 3D's
-  [`docs/packs.md`](https://github.com/amluto-solutions/home-3d/blob/main/docs/packs.md).
-- **The MIT licence.** `"licence": "MIT"` in `pack.json`, and the MIT licence text in a `LICENSE` file in the pack
-  folder or at the top of the repository.
-- **Data only.** A pack folder holds `pack.json`, item `.json` files and at most a README, LICENSE or CHANGELOG.
-  No scripts, pictures or other files, and no links in any text: Home 3D refuses them on install, and so does the
-  check here.
-- **A unique id.** The pack id is `publisher.pack`, for example `jane.garden-furniture`. It must not be used by
-  another listed pack, and the publisher `amluto` is ours.
-- **It passes the pack check.** Run Home 3D's checker on your folder before you open the pull request:
-
-  ```
-  git clone https://github.com/amluto-solutions/home-3d
-  pip install voluptuous
-  python home-3d/tools/fp3dpack.py validate path/to/your/pack-folder
-  ```
-
-### Open the pull request
-
-1. Add your pack to `community.json`: the URL of the pack folder, and optionally the item whose picture should
-   stand for the pack.
-
-   ```json
-   {
-    "packs": [
-     {"url": "https://github.com/jane/home-3d-garden/tree/main/jane.garden-furniture", "thumbnail": "bench"}
-    ]
-   }
-   ```
-
-2. Build the index with your pack in it (this fetches the community packs from GitHub and checks them):
+1. **Make the pack.** A pack is a folder with a `pack.json` and one JSON file for each item.
+   [Make a pack](https://packs.home3d.amluto.com/help/authors) shows each step, with an example. Every field is
+   described in Home 3D's [`docs/packs.md`](https://github.com/amluto-solutions/home-3d/blob/main/docs/packs.md).
+2. **Check it.** Run the same check as Home 3D:
 
    ```
-   python tools/build_index.py build . --home3d path/to/home-3d --fetch
+   git clone https://github.com/amluto-solutions/home-3d
+   pip install voluptuous
+   python home-3d/tools/fp3dpack.py validate path/to/your/pack-folder
    ```
 
-3. Commit `community.json` and `index.json` and open the pull request. CI runs
-   `python tools/build_index.py check` on every listed pack; it must pass before we merge.
+3. **Put it on GitHub.** Use a public repository of your own, with the MIT licence as `LICENSE`.
+4. **Add it to the site.** Paste its address on [Add your pack](https://packs.home3d.amluto.com/add).
 
-### After it is listed
+We look at the first pack of every author ourselves, usually within 3 days. For a new version, raise `release` in
+`pack.json` and push. The site finds it by itself. What the site checks is on
+[How safety works](https://packs.home3d.amluto.com/safety).
 
-- Raise `release` in your `pack.json` whenever you change the pack. Home 3D's update check compares releases, so
-  installs pick up the new release from your repository; the index shows the release it last saw (we rebuild it
-  now and then, and a pull request that rebuilds it is welcome).
-- The weekly CI run checks every listed pack again. A pack that stops passing (for example a file that is not
-  data) is taken off the list until it is fixed.
-- To be taken off the list, open a pull request that removes your entry, or an issue.
+## Change one of our packs
 
-## Our packs
-
-The `amluto.*` folders are generated from the packs that ship with Home 3D (`tools/publish_packs.py` in the
-Home 3D repository, which also rebuilds `index.json`). Send changes to those packs to Home 3D rather than here.
+The `amluto.*` folders are made from the packs in the
+[Home 3D repository](https://github.com/amluto-solutions/home-3d/tree/main/packs), and so are `README.md`, `NOTICE`,
+`LICENSE`, `index.json`, `dist` and `list`. A change made here is lost with the next release. Please open an
+[issue](https://github.com/amluto-solutions/home-3d/issues/new/choose) or a pull request there.
