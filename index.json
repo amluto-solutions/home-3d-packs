@@ -16,419 +16,998 @@
    "name": "Bedroom & kids",
    "previews": [
     {
-     "electric": false,
-     "family": "slide_bed",
+     "electric": true,
+     "family": "dolls_house",
      "group": "kids",
      "hole": false,
-     "id": "bunk_bed_with_slide",
+     "id": "dolls_house_georgian",
      "mount": "floor",
      "name": {
-      "en": "Bunk bed with slide"
+      "en": "Dolls house"
      },
      "parts": [
       {
-       "color": "white",
-       "d": 0.024,
+       "color": "#6d8a5c",
+       "d": 0.975,
        "edges": false,
-       "fix": "wd",
        "glow": false,
-       "h": 1.0,
+       "h": 0.0326,
        "screen": false,
        "shape": "box",
-       "w": 0.03,
-       "x": -0.485,
+       "w": 1.0,
+       "x": 0.0,
        "y": 0.0,
-       "z": -0.488
+       "z": -0.0125
       },
       {
-       "color": "white",
-       "d": 0.024,
+       "color": "#b98a58",
+       "d": 0.895,
        "edges": false,
-       "fix": "wd",
+       "finish": "wood",
        "glow": false,
-       "h": 1.0,
+       "h": 0.0065,
        "screen": false,
        "shape": "box",
-       "w": 0.03,
-       "x": -0.485,
-       "y": 0.0,
-       "z": -0.112
-      },
-      {
-       "color": "white",
-       "d": 0.024,
-       "edges": false,
-       "fix": "wd",
-       "glow": false,
-       "h": 1.0,
-       "screen": false,
-       "shape": "box",
-       "w": 0.03,
-       "x": 0.485,
-       "y": 0.0,
-       "z": -0.488
-      },
-      {
-       "color": "white",
-       "d": 0.024,
-       "edges": false,
-       "fix": "wd",
-       "glow": false,
-       "h": 1.0,
-       "screen": false,
-       "shape": "box",
-       "w": 0.03,
-       "x": 0.485,
-       "y": 0.0,
-       "z": -0.112
-      },
-      {
-       "color": "white",
-       "d": 0.02,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0686,
-       "screen": false,
-       "shape": "box",
-       "w": 0.94,
+       "w": 0.9667,
        "x": 0.0,
-       "y": 0.0457,
-       "z": -0.488
+       "y": 0.0326,
+       "z": -0.0375
       },
       {
-       "color": "white",
-       "d": 0.02,
+       "color": "#f1e9d8",
+       "d": 0.03,
        "edges": false,
-       "fix": "h",
+       "finish": "body",
        "glow": false,
-       "h": 0.0686,
+       "h": 0.7717,
        "screen": false,
        "shape": "box",
-       "w": 0.94,
+       "w": 1.0,
        "x": 0.0,
-       "y": 0.0457,
-       "z": -0.112
+       "y": 0.0326,
+       "z": -0.485
       },
       {
-       "color": "white",
-       "d": 0.3632,
+       "color": "#f1e9d8",
+       "d": 0.925,
        "edges": false,
-       "fix": "h",
+       "finish": "body",
        "glow": false,
-       "h": 0.0857,
-       "round": 0.2,
+       "h": 0.7717,
        "screen": false,
-       "shape": "rbox",
-       "w": 0.953,
+       "shape": "box",
+       "w": 0.0167,
+       "x": -0.4917,
+       "y": 0.0326,
+       "z": -0.0375
+      },
+      {
+       "color": "#f1e9d8",
+       "d": 0.925,
+       "edges": false,
+       "finish": "body",
+       "glow": false,
+       "h": 0.7717,
+       "screen": false,
+       "shape": "box",
+       "w": 0.0167,
+       "x": 0.4917,
+       "y": 0.0326,
+       "z": -0.0375
+      },
+      {
+       "color": "#b98a58",
+       "d": 0.925,
+       "edges": false,
+       "finish": "wood",
+       "glow": false,
+       "h": 0.013,
+       "screen": false,
+       "shape": "box",
+       "w": 0.9667,
        "x": 0.0,
-       "y": 0.1143,
-       "z": -0.3
+       "y": 0.288,
+       "z": -0.0375
       },
       {
-       "color": "cushion",
-       "d": 0.352,
+       "color": "#b98a58",
+       "d": 0.925,
        "edges": false,
-       "fix": "h",
+       "finish": "wood",
        "glow": false,
-       "h": 0.04,
-       "round": 0.4,
-       "screen": false,
-       "shape": "rbox",
-       "w": 0.71,
-       "x": 0.11,
-       "y": 0.1886,
-       "z": -0.3
-      },
-      {
-       "color": "white",
-       "d": 0.02,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0686,
+       "h": 0.013,
        "screen": false,
        "shape": "box",
-       "w": 0.94,
+       "w": 0.9667,
        "x": 0.0,
-       "y": 0.5886,
-       "z": -0.488
+       "y": 0.5435,
+       "z": -0.0375
       },
       {
-       "color": "white",
-       "d": 0.02,
+       "color": "#b98a58",
+       "d": 0.925,
        "edges": false,
-       "fix": "h",
+       "finish": "wood",
        "glow": false,
-       "h": 0.0686,
+       "h": 0.013,
        "screen": false,
        "shape": "box",
-       "w": 0.94,
+       "w": 0.9667,
        "x": 0.0,
-       "y": 0.5886,
-       "z": -0.112
+       "y": 0.7913,
+       "z": -0.0375
       },
       {
-       "color": "white",
-       "d": 0.3632,
+       "color": "#f1e9d8",
+       "d": 0.895,
        "edges": false,
-       "fix": "h",
+       "finish": "body",
        "glow": false,
-       "h": 0.0857,
-       "round": 0.2,
-       "screen": false,
-       "shape": "rbox",
-       "w": 0.953,
-       "x": 0.0,
-       "y": 0.6571,
-       "z": -0.3
-      },
-      {
-       "color": "cushion",
-       "d": 0.352,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.04,
-       "round": 0.4,
-       "screen": false,
-       "shape": "rbox",
-       "w": 0.71,
-       "x": 0.11,
-       "y": 0.7314,
-       "z": -0.3
-      },
-      {
-       "color": "white",
-       "d": 0.016,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0343,
+       "h": 0.2489,
        "screen": false,
        "shape": "box",
-       "w": 0.94,
-       "x": 0.0,
-       "y": 0.9657,
-       "z": -0.488
+       "w": 0.0139,
+       "x": 0.0833,
+       "y": 0.0391,
+       "z": -0.0375
       },
       {
-       "color": "white",
-       "d": 0.016,
+       "color": "#f2c6cf",
+       "d": 0.01,
        "edges": false,
-       "fix": "h",
        "glow": false,
-       "h": 0.0343,
+       "h": 0.2489,
        "screen": false,
        "shape": "box",
-       "w": 0.695,
-       "x": -0.1225,
-       "y": 0.9657,
-       "z": -0.112
+       "w": 0.5597,
+       "x": -0.2035,
+       "y": 0.0391,
+       "z": -0.465
       },
       {
-       "color": "white",
-       "d": 0.016,
+       "color": "#cfe8d6",
+       "d": 0.01,
        "edges": false,
-       "fix": "h",
        "glow": false,
-       "h": 0.0343,
+       "h": 0.2489,
        "screen": false,
        "shape": "box",
-       "w": 0.695,
-       "x": -0.1225,
-       "y": 0.7714,
-       "z": -0.112
+       "w": 0.3931,
+       "x": 0.2868,
+       "y": 0.0391,
+       "z": -0.465
       },
       {
-       "color": "wood",
-       "d": 0.016,
-       "edges": false,
-       "fix": "wd",
-       "glow": false,
-       "h": 1.0,
-       "screen": false,
-       "shape": "box",
-       "w": 0.02,
-       "x": 0.26,
-       "y": 0.0,
-       "z": -0.108
-      },
-      {
-       "color": "wood",
-       "d": 0.016,
-       "edges": false,
-       "fix": "wd",
-       "glow": false,
-       "h": 1.0,
-       "screen": false,
-       "shape": "box",
-       "w": 0.02,
-       "x": 0.45,
-       "y": 0.0,
-       "z": -0.108
-      },
-      {
-       "color": "wood",
-       "d": 0.012,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0171,
-       "screen": false,
-       "shape": "box",
-       "w": 0.17,
-       "x": 0.355,
-       "y": 0.1471,
-       "z": -0.108
-      },
-      {
-       "color": "wood",
-       "d": 0.012,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0171,
-       "screen": false,
-       "shape": "box",
-       "w": 0.17,
-       "x": 0.355,
-       "y": 0.3114,
-       "z": -0.108
-      },
-      {
-       "color": "wood",
-       "d": 0.012,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0171,
-       "screen": false,
-       "shape": "box",
-       "w": 0.17,
-       "x": 0.355,
-       "y": 0.4757,
-       "z": -0.108
-      },
-      {
-       "color": "wood",
-       "d": 0.012,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0171,
-       "screen": false,
-       "shape": "box",
-       "w": 0.17,
-       "x": 0.355,
-       "y": 0.64,
-       "z": -0.108
-      },
-      {
-       "color": "#4f86c6",
+       "bind": {
+        "kind": "glow",
+        "slot": "lights"
+       },
+       "color": "#fff0c4",
        "d": 0.08,
        "edges": false,
        "glow": false,
-       "h": 0.0229,
+       "h": 0.0326,
+       "screen": false,
+       "shape": "sphere",
+       "w": 0.0444,
+       "x": -0.2083,
+       "y": 0.2574,
+       "z": 0.1125
+      },
+      {
+       "bind": {
+        "kind": "glow",
+        "slot": "lights"
+       },
+       "color": "#fff0c4",
+       "d": 0.08,
+       "edges": false,
+       "glow": false,
+       "h": 0.0326,
+       "screen": false,
+       "shape": "sphere",
+       "w": 0.0444,
+       "x": 0.2917,
+       "y": 0.2574,
+       "z": 0.1125
+      },
+      {
+       "color": "#f1e9d8",
+       "d": 0.895,
+       "edges": false,
+       "finish": "body",
+       "glow": false,
+       "h": 0.2424,
        "screen": false,
        "shape": "box",
-       "w": 0.225,
-       "x": -0.3125,
-       "y": 0.6914,
-       "z": -0.0792
+       "w": 0.0139,
+       "x": 0.0833,
+       "y": 0.3011,
+       "z": -0.0375
       },
       {
-       "color": "#4f86c6",
-       "d": 0.04,
+       "color": "#cfdff0",
+       "d": 0.01,
        "edges": false,
        "glow": false,
-       "h": 0.0457,
+       "h": 0.2424,
        "screen": false,
-       "shape": "loft",
-       "td": 0.12,
-       "tw": 0.225,
-       "tx": -0.3125,
-       "tz": 0.4288,
-       "w": 0.225,
-       "x": -0.3125,
-       "y": 0.0,
-       "z": 0.3888
+       "shape": "box",
+       "w": 0.5597,
+       "x": -0.2035,
+       "y": 0.3011,
+       "z": -0.465
       },
       {
-       "color": "#4f86c6",
-       "d": 0.04,
+       "color": "#f6e3a6",
+       "d": 0.01,
        "edges": false,
        "glow": false,
-       "h": 0.6686,
+       "h": 0.2424,
        "screen": false,
-       "shape": "loft",
-       "td": 0.04,
-       "tw": 0.225,
-       "tx": -0.3125,
-       "tz": -0.0512,
-       "w": 0.225,
-       "x": -0.3125,
-       "y": 0.0457,
-       "z": 0.3808
+       "shape": "box",
+       "w": 0.3931,
+       "x": 0.2868,
+       "y": 0.3011,
+       "z": -0.465
       },
       {
-       "color": "#4f86c6",
-       "d": 0.064,
+       "bind": {
+        "kind": "glow",
+        "slot": "lights"
+       },
+       "color": "#fff0c4",
+       "d": 0.08,
        "edges": false,
        "glow": false,
-       "h": 0.7486,
+       "h": 0.0326,
        "screen": false,
-       "shape": "loft",
-       "td": 0.056,
-       "tw": 0.015,
-       "tx": -0.4175,
-       "tz": -0.0592,
-       "w": 0.015,
-       "x": -0.4175,
-       "y": 0.0343,
-       "z": 0.3768
+       "shape": "sphere",
+       "w": 0.0444,
+       "x": -0.2083,
+       "y": 0.5129,
+       "z": 0.1125
       },
       {
-       "color": "#4f86c6",
-       "d": 0.064,
+       "bind": {
+        "kind": "glow",
+        "slot": "lights"
+       },
+       "color": "#fff0c4",
+       "d": 0.08,
        "edges": false,
        "glow": false,
-       "h": 0.7486,
+       "h": 0.0326,
        "screen": false,
-       "shape": "loft",
-       "td": 0.056,
-       "tw": 0.015,
-       "tx": -0.2075,
-       "tz": -0.0592,
-       "w": 0.015,
-       "x": -0.2075,
-       "y": 0.0343,
-       "z": 0.3768
+       "shape": "sphere",
+       "w": 0.0444,
+       "x": 0.2917,
+       "y": 0.5129,
+       "z": 0.1125
+      },
+      {
+       "color": "#f1e9d8",
+       "d": 0.895,
+       "edges": false,
+       "finish": "body",
+       "glow": false,
+       "h": 0.2348,
+       "screen": false,
+       "shape": "box",
+       "w": 0.0139,
+       "x": 0.0833,
+       "y": 0.5565,
+       "z": -0.0375
+      },
+      {
+       "color": "#dccff0",
+       "d": 0.01,
+       "edges": false,
+       "glow": false,
+       "h": 0.2348,
+       "screen": false,
+       "shape": "box",
+       "w": 0.5597,
+       "x": -0.2035,
+       "y": 0.5565,
+       "z": -0.465
+      },
+      {
+       "color": "#f6d2b6",
+       "d": 0.01,
+       "edges": false,
+       "glow": false,
+       "h": 0.2348,
+       "screen": false,
+       "shape": "box",
+       "w": 0.3931,
+       "x": 0.2868,
+       "y": 0.5565,
+       "z": -0.465
+      },
+      {
+       "bind": {
+        "kind": "glow",
+        "slot": "lights"
+       },
+       "color": "#fff0c4",
+       "d": 0.08,
+       "edges": false,
+       "glow": false,
+       "h": 0.0326,
+       "screen": false,
+       "shape": "sphere",
+       "w": 0.0444,
+       "x": -0.2083,
+       "y": 0.7607,
+       "z": 0.1125
+      },
+      {
+       "bind": {
+        "kind": "glow",
+        "slot": "lights"
+       },
+       "color": "#fff0c4",
+       "d": 0.08,
+       "edges": false,
+       "glow": false,
+       "h": 0.0326,
+       "screen": false,
+       "shape": "sphere",
+       "w": 0.0444,
+       "x": 0.2917,
+       "y": 0.7607,
+       "z": 0.1125
+      },
+      {
+       "axis": "x",
+       "color": "#4b525c",
+       "d": 0.97,
+       "edges": false,
+       "glow": false,
+       "h": 0.1467,
+       "pts": [
+        [
+         -0.5,
+         -0.5
+        ],
+        [
+         0.5,
+         -0.5
+        ],
+        [
+         0.0,
+         0.5
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 1.0,
+       "x": 0.0,
+       "y": 0.8043,
+       "z": -0.015
+      },
+      {
+       "color": "#a8503a",
+       "d": 0.125,
+       "edges": false,
+       "glow": false,
+       "h": 0.1196,
+       "screen": false,
+       "shape": "box",
+       "w": 0.0972,
+       "x": -0.3472,
+       "y": 0.8587,
+       "z": -0.0375
+      },
+      {
+       "color": "#c2683f",
+       "d": 0.055,
+       "edges": false,
+       "glow": false,
+       "h": 0.0217,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0306,
+       "x": -0.3472,
+       "y": 0.9783,
+       "z": -0.0375
+      },
+      {
+       "color": "#a8503a",
+       "d": 0.125,
+       "edges": false,
+       "glow": false,
+       "h": 0.1196,
+       "screen": false,
+       "shape": "box",
+       "w": 0.0972,
+       "x": 0.3472,
+       "y": 0.8587,
+       "z": -0.0375
+      },
+      {
+       "color": "#c2683f",
+       "d": 0.055,
+       "edges": false,
+       "glow": false,
+       "h": 0.0217,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0306,
+       "x": 0.3472,
+       "y": 0.9783,
+       "z": -0.0375
+      },
+      {
+       "axis": "z",
+       "color": "#d8b27a",
+       "d": 0.175,
+       "edges": "faint",
+       "glow": false,
+       "h": 0.262,
+       "pts": [
+        [
+         0.5,
+         -0.5
+        ],
+        [
+         0.5,
+         -0.375
+        ],
+        [
+         0.375,
+         -0.375
+        ],
+        [
+         0.375,
+         -0.25
+        ],
+        [
+         0.25,
+         -0.25
+        ],
+        [
+         0.25,
+         -0.125
+        ],
+        [
+         0.125,
+         -0.125
+        ],
+        [
+         0.125,
+         -0.0
+        ],
+        [
+         0.0,
+         -0.0
+        ],
+        [
+         0.0,
+         0.125
+        ],
+        [
+         -0.125,
+         0.125
+        ],
+        [
+         -0.125,
+         0.25
+        ],
+        [
+         -0.25,
+         0.25
+        ],
+        [
+         -0.25,
+         0.375
+        ],
+        [
+         -0.375,
+         0.375
+        ],
+        [
+         -0.375,
+         0.5
+        ],
+        [
+         -0.5,
+         0.5
+        ],
+        [
+         -0.5,
+         -0.5
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.3583,
+       "x": 0.2903,
+       "y": 0.0391,
+       "z": -0.375
+      },
+      {
+       "color": "#8e2b2b",
+       "d": 0.15,
+       "edges": false,
+       "glow": false,
+       "h": 0.0815,
+       "screen": false,
+       "shape": "box",
+       "w": 0.125,
+       "x": -0.4167,
+       "y": 0.0391,
+       "z": -0.375
+      },
+      {
+       "color": "#8a5a32",
+       "d": 0.175,
+       "edges": false,
+       "glow": false,
+       "h": 0.0543,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1667,
+       "x": -0.1667,
+       "y": 0.0391,
+       "z": -0.0375
+      },
+      {
+       "color": "#3f6f8f",
+       "d": 0.15,
+       "edges": false,
+       "glow": false,
+       "h": 0.038,
+       "round": 0.3,
+       "screen": false,
+       "shape": "rbox",
+       "w": 0.2222,
+       "x": -0.2361,
+       "y": 0.3011,
+       "z": -0.375
+      },
+      {
+       "color": "#3f6f8f",
+       "d": 0.05,
+       "edges": false,
+       "glow": false,
+       "h": 0.0761,
+       "round": 0.3,
+       "screen": false,
+       "shape": "rbox",
+       "w": 0.2222,
+       "x": -0.2361,
+       "y": 0.3011,
+       "z": -0.445
+      },
+      {
+       "color": "#a33b4a",
+       "d": 0.3,
+       "edges": false,
+       "glow": false,
+       "h": 0.0033,
+       "screen": false,
+       "shape": "box",
+       "w": 0.2778,
+       "x": -0.2222,
+       "y": 0.3011,
+       "z": 0.0375
+      },
+      {
+       "color": "#f3f1ec",
+       "d": 0.25,
+       "edges": false,
+       "glow": false,
+       "h": 0.1087,
+       "screen": false,
+       "shape": "box",
+       "w": 0.0333,
+       "x": -0.4667,
+       "y": 0.3011,
+       "z": -0.0375
+      },
+      {
+       "color": "#f3f1ec",
+       "d": 0.175,
+       "edges": false,
+       "glow": false,
+       "h": 0.0489,
+       "round": 0.4,
+       "screen": false,
+       "shape": "rbox",
+       "w": 0.2083,
+       "x": 0.3056,
+       "y": 0.3011,
+       "z": -0.35
+      },
+      {
+       "color": "#8a5a32",
+       "d": 0.03,
+       "edges": false,
+       "glow": false,
+       "h": 0.0815,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1667,
+       "x": -0.2778,
+       "y": 0.5565,
+       "z": -0.455
+      },
+      {
+       "color": "#d26a8a",
+       "d": 0.425,
+       "edges": false,
+       "glow": false,
+       "h": 0.0435,
+       "round": 0.25,
+       "screen": false,
+       "shape": "rbox",
+       "w": 0.1667,
+       "x": -0.2778,
+       "y": 0.5565,
+       "z": -0.2375
+      },
+      {
+       "color": "#f3f1ec",
+       "d": 0.0875,
+       "edges": false,
+       "glow": false,
+       "h": 0.0217,
+       "round": 0.4,
+       "screen": false,
+       "shape": "rbox",
+       "w": 0.125,
+       "x": -0.2778,
+       "y": 0.5946,
+       "z": -0.3875
+      },
+      {
+       "color": "#4d86c6",
+       "d": 0.125,
+       "edges": false,
+       "glow": false,
+       "h": 0.0489,
+       "screen": false,
+       "shape": "box",
+       "w": 0.125,
+       "x": 0.3056,
+       "y": 0.5565,
+       "z": -0.375
+      },
+      {
+       "bind": {
+        "amount": 110.0,
+        "hinge": "left",
+        "kind": "open",
+        "slot": "front"
+       },
+       "color": "#b4573f",
+       "d": 0.03,
+       "edges": false,
+       "glow": false,
+       "h": 0.7717,
+       "screen": false,
+       "shape": "box",
+       "w": 0.4972,
+       "x": -0.25,
+       "y": 0.0326,
+       "z": 0.44
+      },
+      {
+       "bind": {
+        "amount": 110.0,
+        "hinge": "left",
+        "kind": "open",
+        "slot": "front"
+       },
+       "color": "#f3f1ec",
+       "d": 0.01,
+       "edges": false,
+       "glow": false,
+       "h": 0.2337,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1667,
+       "x": -0.25,
+       "y": 0.0326,
+       "z": 0.46
+      },
+      {
+       "bind": {
+        "amount": 110.0,
+        "hinge": "left",
+        "kind": "open",
+        "slot": "front"
+       },
+       "color": "#23395b",
+       "d": 0.0075,
+       "edges": false,
+       "glow": false,
+       "h": 0.1739,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1181,
+       "x": -0.25,
+       "y": 0.0391,
+       "z": 0.4688
+      },
+      {
+       "bind": {
+        "amount": 110.0,
+        "hinge": "left",
+        "kind": "open",
+        "slot": "front"
+       },
+       "color": "glass",
+       "d": 0.0075,
+       "edges": false,
+       "glow": false,
+       "h": 0.0326,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1181,
+       "x": -0.25,
+       "y": 0.2174,
+       "z": 0.4688
+      },
+      {
+       "bind": {
+        "amount": 110.0,
+        "hinge": "left",
+        "kind": "open",
+        "slot": "front"
+       },
+       "color": "#f3f1ec",
+       "d": 0.01,
+       "edges": false,
+       "glow": false,
+       "h": 0.1685,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1528,
+       "x": -0.25,
+       "y": 0.3315,
+       "z": 0.46
+      },
+      {
+       "bind": {
+        "amount": 110.0,
+        "hinge": "left",
+        "kind": "open",
+        "slot": "front"
+       },
+       "color": "glass",
+       "d": 0.0075,
+       "edges": false,
+       "glow": false,
+       "h": 0.1359,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1111,
+       "x": -0.25,
+       "y": 0.3478,
+       "z": 0.4688
+      },
+      {
+       "bind": {
+        "amount": 110.0,
+        "hinge": "left",
+        "kind": "open",
+        "slot": "front"
+       },
+       "color": "#f3f1ec",
+       "d": 0.01,
+       "edges": false,
+       "glow": false,
+       "h": 0.1685,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1528,
+       "x": -0.25,
+       "y": 0.587,
+       "z": 0.46
+      },
+      {
+       "bind": {
+        "amount": 110.0,
+        "hinge": "left",
+        "kind": "open",
+        "slot": "front"
+       },
+       "color": "glass",
+       "d": 0.0075,
+       "edges": false,
+       "glow": false,
+       "h": 0.1359,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1111,
+       "x": -0.25,
+       "y": 0.6033,
+       "z": 0.4688
+      },
+      {
+       "bind": {
+        "amount": 105.0,
+        "hinge": "right",
+        "kind": "open",
+        "slot": "front"
+       },
+       "color": "#b4573f",
+       "d": 0.03,
+       "edges": false,
+       "glow": false,
+       "h": 0.7717,
+       "screen": false,
+       "shape": "box",
+       "w": 0.4972,
+       "x": 0.25,
+       "y": 0.0326,
+       "z": 0.44
+      },
+      {
+       "bind": {
+        "amount": 105.0,
+        "hinge": "right",
+        "kind": "open",
+        "slot": "front"
+       },
+       "color": "#f3f1ec",
+       "d": 0.01,
+       "edges": false,
+       "glow": false,
+       "h": 0.1685,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1528,
+       "x": 0.25,
+       "y": 0.0761,
+       "z": 0.46
+      },
+      {
+       "bind": {
+        "amount": 105.0,
+        "hinge": "right",
+        "kind": "open",
+        "slot": "front"
+       },
+       "color": "glass",
+       "d": 0.0075,
+       "edges": false,
+       "glow": false,
+       "h": 0.1359,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1111,
+       "x": 0.25,
+       "y": 0.0924,
+       "z": 0.4688
+      },
+      {
+       "bind": {
+        "amount": 105.0,
+        "hinge": "right",
+        "kind": "open",
+        "slot": "front"
+       },
+       "color": "#f3f1ec",
+       "d": 0.01,
+       "edges": false,
+       "glow": false,
+       "h": 0.1685,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1528,
+       "x": 0.25,
+       "y": 0.3315,
+       "z": 0.46
+      },
+      {
+       "bind": {
+        "amount": 105.0,
+        "hinge": "right",
+        "kind": "open",
+        "slot": "front"
+       },
+       "color": "glass",
+       "d": 0.0075,
+       "edges": false,
+       "glow": false,
+       "h": 0.1359,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1111,
+       "x": 0.25,
+       "y": 0.3478,
+       "z": 0.4688
+      },
+      {
+       "bind": {
+        "amount": 105.0,
+        "hinge": "right",
+        "kind": "open",
+        "slot": "front"
+       },
+       "color": "#f3f1ec",
+       "d": 0.01,
+       "edges": false,
+       "glow": false,
+       "h": 0.1685,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1528,
+       "x": 0.25,
+       "y": 0.587,
+       "z": 0.46
+      },
+      {
+       "bind": {
+        "amount": 105.0,
+        "hinge": "right",
+        "kind": "open",
+        "slot": "front"
+       },
+       "color": "glass",
+       "d": 0.0075,
+       "edges": false,
+       "glow": false,
+       "h": 0.1359,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1111,
+       "x": 0.25,
+       "y": 0.6033,
+       "z": 0.4688
       }
      ],
+     "role_names": {
+      "body": "main",
+      "wood": "wood"
+     },
      "room": [
       "kids",
-      "bedroom"
+      "playroom",
+      "bedroom",
+      "nursery",
+      "living"
      ],
      "size": [
-      2.0,
-      2.5,
-      1.75
+      0.72,
+      0.4,
+      0.92
+     ],
+     "slots": [
+      {
+       "id": "front",
+       "kind": "contact",
+       "name": {
+        "en": "Front"
+       }
+      },
+      {
+       "id": "lights",
+       "kind": "glow",
+       "name": {
+        "en": "Room lights"
+       }
+      }
      ],
      "surface": false,
      "tags": [
-      "bunk bed",
-      "slide",
-      "kids bed",
-      "children's bed",
-      "ladder",
-      "single",
-      "play bed",
-      "bunks",
-      "two beds"
+      "dolls house",
+      "doll's house",
+      "dollhouse",
+      "georgian",
+      "toy",
+      "wooden toy",
+      "play house",
+      "miniature",
+      "rooms",
+      "kids"
      ],
      "variant": {
-      "en": "Bunk bed"
+      "en": "Georgian, front closed"
      },
      "vehicle": false,
      "wall_y": 1.0
@@ -1822,7 +2401,7 @@
    "release": 11,
    "release_note": "Release 11: no more loose parts: the pram, pushchair and slide beds. Release 10: the dolls' houses take colours of your own (#677).",
    "source": "official",
-   "thumbnail": "bunk_bed_with_slide",
+   "thumbnail": "dolls_house_georgian",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.bedroom"
   },
   {
@@ -29719,270 +30298,84 @@
    "name": "IT & network",
    "previews": [
     {
-     "electric": false,
-     "family": "rack_floor_cabinet",
-     "group": "network",
+     "electric": true,
+     "family": "raspberry_pi",
+     "group": "tech",
      "hole": false,
-     "id": "rack_floor_cabinet_22u",
-     "mount": "floor",
+     "id": "raspberry_pi_case_5",
+     "mount": "surface",
      "name": {
-      "en": "Floor cabinet 19-inch 22U"
+      "en": "Raspberry Pi 5 in official case"
      },
      "parts": [
       {
-       "color": "dark",
-       "d": 0.9,
+       "color": "white",
+       "d": 1.0,
        "edges": false,
-       "fix": "h",
        "glow": false,
-       "h": 0.069,
+       "h": 0.5455,
+       "round": 0.08,
        "screen": false,
-       "shape": "box",
-       "w": 0.9,
+       "shape": "rbox",
+       "w": 1.0,
        "x": 0.0,
        "y": 0.0,
        "z": 0.0
       },
       {
-       "color": "dark",
-       "d": 0.9667,
+       "color": "#c1272d",
+       "d": 1.0,
        "edges": false,
-       "fix": "w",
        "glow": false,
-       "h": 0.931,
+       "h": 0.4545,
+       "round": 0.08,
        "screen": false,
-       "shape": "box",
-       "w": 0.025,
-       "x": -0.4875,
-       "y": 0.069,
-       "z": -0.01665
-      },
-      {
-       "color": "dark",
-       "d": 0.9667,
-       "edges": false,
-       "fix": "w",
-       "glow": false,
-       "h": 0.931,
-       "screen": false,
-       "shape": "box",
-       "w": 0.025,
-       "x": 0.4875,
-       "y": 0.069,
-       "z": -0.01665
-      },
-      {
-       "color": "dark",
-       "d": 0.9667,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0173,
-       "screen": false,
-       "shape": "box",
-       "w": 0.95,
+       "shape": "rbox",
+       "w": 1.0,
        "x": 0.0,
-       "y": 0.069,
-       "z": -0.01665
+       "y": 0.5455,
+       "z": 0.0
       },
       {
        "color": "dark",
-       "d": 0.9667,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0431,
-       "screen": false,
-       "shape": "box",
-       "w": 0.95,
-       "x": 0.0,
-       "y": 0.9569,
-       "z": -0.01665
-      },
-      {
-       "color": "dark",
-       "d": 0.02,
-       "edges": false,
-       "fix": "d",
-       "glow": false,
-       "h": 0.8706,
-       "screen": false,
-       "shape": "box",
-       "w": 0.95,
-       "x": 0.0,
-       "y": 0.0863,
-       "z": -0.49
-      },
-      {
-       "color": "metal",
-       "d": 0.025,
-       "edges": false,
-       "fix": "w",
-       "glow": false,
-       "h": 0.8437,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0265,
-       "x": -0.38895,
-       "y": 0.0863,
-       "z": 0.3542
-      },
-      {
-       "color": "metal",
-       "d": 0.025,
-       "edges": false,
-       "fix": "w",
-       "glow": false,
-       "h": 0.8437,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0265,
-       "x": 0.38895,
-       "y": 0.0863,
-       "z": 0.3542
-      },
-      {
-       "color": "metal",
-       "d": 0.025,
-       "edges": false,
-       "fix": "w",
-       "glow": false,
-       "h": 0.8437,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0265,
-       "x": -0.38895,
-       "y": 0.0863,
-       "z": -0.4042
-      },
-      {
-       "color": "metal",
-       "d": 0.025,
-       "edges": false,
-       "fix": "w",
-       "glow": false,
-       "h": 0.8437,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0265,
-       "x": 0.38895,
-       "y": 0.0863,
-       "z": -0.4042
-      },
-      {
-       "color": "dark",
-       "d": 0.0333,
-       "edges": "faint",
-       "fix": "w",
-       "glow": false,
-       "h": 0.931,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0583,
-       "x": -0.47085,
-       "y": 0.069,
-       "z": 0.48335
-      },
-      {
-       "color": "dark",
-       "d": 0.0333,
-       "edges": "faint",
-       "fix": "w",
-       "glow": false,
-       "h": 0.931,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0583,
-       "x": 0.47085,
-       "y": 0.069,
-       "z": 0.48335
-      },
-      {
-       "color": "dark",
-       "d": 0.0333,
-       "edges": "faint",
-       "fix": "h",
-       "glow": false,
-       "h": 0.0302,
-       "screen": false,
-       "shape": "box",
-       "w": 0.8834,
-       "x": 0.0,
-       "y": 0.069,
-       "z": 0.48335
-      },
-      {
-       "color": "dark",
-       "d": 0.0333,
-       "edges": "faint",
-       "fix": "h",
-       "glow": false,
-       "h": 0.0302,
-       "screen": false,
-       "shape": "box",
-       "w": 0.8834,
-       "x": 0.0,
-       "y": 0.9698,
-       "z": 0.48335
-      },
-      {
-       "color": "metal",
-       "d": 0.035,
+       "d": 0.569,
        "edges": false,
        "glow": false,
-       "h": 0.1036,
+       "h": 0.0121,
        "screen": false,
        "shape": "box",
-       "w": 0.02,
-       "x": 0.4708,
-       "y": 0.4482,
-       "z": 0.4825
+       "w": 0.264,
+       "x": 0.3046,
+       "y": 0.9879,
+       "z": 0.0
       }
      ],
-     "rack_frame": {
-      "bottom": 0.1,
-      "door": "glass",
-      "form": "cabinet",
-      "u": 22
-     },
      "room": [
       "office",
-      "garage",
+      "hobby",
       "utility",
       "loft"
      ],
      "size": [
-      0.6,
-      0.6,
-      1.159
+      0.0985,
+      0.0703,
+      0.033
      ],
      "surface": false,
-     "symbol": [
-      {
-       "d": 1.0,
-       "fill": false,
-       "shape": "rect",
-       "w": 1.0,
-       "x": 0.0,
-       "z": 0.0
-      },
-      {
-       "shape": "line",
-       "x1": -0.5,
-       "x2": 0.5,
-       "z1": 0.3667,
-       "z2": 0.3667
-      }
-     ],
      "tags": [
-      "19 inch",
-      "server cabinet",
-      "data cabinet",
-      "server rack",
-      "rack"
+      "raspberry pi",
+      "pi",
+      "pi 5",
+      "rpi",
+      "pi case",
+      "single board computer",
+      "sbc",
+      "official case",
+      "pihole",
+      "homelab"
      ],
      "variant": {
-      "en": "22U"
+      "en": "Pi 5 official case"
      },
      "vehicle": false,
      "wall_y": 1.0
@@ -30184,7 +30577,7 @@
    "release": 6,
    "release_note": "Release 6: the rails of the 22U open frame rack are back under the gear. Release 5: no more loose parts: rack frames and cabinets.",
    "source": "official",
-   "thumbnail": "rack_floor_cabinet_22u",
+   "thumbnail": "raspberry_pi_case_5",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.it"
   },
   {
@@ -30201,664 +30594,362 @@
    "name": "Kitchen & bath",
    "previews": [
     {
-     "electric": true,
-     "family": "range_cooker",
-     "group": "appliance",
+     "electric": false,
+     "family": "bath_freestanding",
+     "group": "bath",
      "hole": false,
-     "id": "range_cooker_1000",
+     "id": "bath_roll_top_1700",
      "mount": "floor",
      "name": {
-      "en": "Range cooker 1000"
+      "en": "Freestanding roll-top bath 1700"
      },
      "parts": [
       {
-       "color": "dark",
-       "d": 0.8333,
+       "color": "#b08d57",
+       "d": 0.0921,
        "edges": false,
-       "fix": "h",
        "glow": false,
-       "h": 0.1087,
+       "h": 0.1894,
        "screen": false,
-       "shape": "box",
-       "w": 0.94,
-       "x": 0.0,
+       "shape": "loft",
+       "td": 0.0658,
+       "tw": 0.0294,
+       "tx": -0.3706,
+       "tz": -0.3289,
+       "w": 0.0412,
+       "x": -0.3824,
+       "y": 0.0385,
+       "z": -0.3421
+      },
+      {
+       "color": "#b08d57",
+       "d": 0.0921,
+       "edges": false,
+       "glow": false,
+       "h": 0.0705,
+       "screen": false,
+       "shape": "sphere",
+       "w": 0.0412,
+       "x": -0.3853,
        "y": 0.0,
-       "z": -0.05
+       "z": -0.3421
       },
       {
-       "color": "body",
-       "d": 0.9333,
+       "color": "#b08d57",
+       "d": 0.0921,
        "edges": false,
        "glow": false,
-       "h": 0.837,
+       "h": 0.1894,
        "screen": false,
-       "shape": "box",
-       "w": 1.0,
+       "shape": "loft",
+       "td": 0.0658,
+       "tw": 0.0294,
+       "tx": -0.3706,
+       "tz": 0.3289,
+       "w": 0.0412,
+       "x": -0.3824,
+       "y": 0.0385,
+       "z": 0.3421
+      },
+      {
+       "color": "#b08d57",
+       "d": 0.0921,
+       "edges": false,
+       "glow": false,
+       "h": 0.0705,
+       "screen": false,
+       "shape": "sphere",
+       "w": 0.0412,
+       "x": -0.3853,
+       "y": 0.0,
+       "z": 0.3421
+      },
+      {
+       "color": "#b08d57",
+       "d": 0.0921,
+       "edges": false,
+       "glow": false,
+       "h": 0.1894,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0658,
+       "tw": 0.0294,
+       "tx": 0.3706,
+       "tz": -0.3289,
+       "w": 0.0412,
+       "x": 0.3824,
+       "y": 0.0385,
+       "z": -0.3421
+      },
+      {
+       "color": "#b08d57",
+       "d": 0.0921,
+       "edges": false,
+       "glow": false,
+       "h": 0.0705,
+       "screen": false,
+       "shape": "sphere",
+       "w": 0.0412,
+       "x": 0.3853,
+       "y": 0.0,
+       "z": -0.3421
+      },
+      {
+       "color": "#b08d57",
+       "d": 0.0921,
+       "edges": false,
+       "glow": false,
+       "h": 0.1894,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0658,
+       "tw": 0.0294,
+       "tx": 0.3706,
+       "tz": 0.3289,
+       "w": 0.0412,
+       "x": 0.3824,
+       "y": 0.0385,
+       "z": 0.3421
+      },
+      {
+       "color": "#b08d57",
+       "d": 0.0921,
+       "edges": false,
+       "glow": false,
+       "h": 0.0705,
+       "screen": false,
+       "shape": "sphere",
+       "w": 0.0412,
+       "x": 0.3853,
+       "y": 0.0,
+       "z": 0.3421
+      },
+      {
+       "color": "white",
+       "d": 0.9474,
+       "edges": false,
+       "glow": false,
+       "h": 0.6795,
+       "round": 0.5,
+       "screen": false,
+       "shape": "rbox",
+       "w": 0.9647,
        "x": 0.0,
-       "y": 0.1087,
-       "z": -0.0333
-      },
-      {
-       "color": "metal",
-       "d": 0.9667,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0326,
-       "screen": false,
-       "shape": "box",
-       "w": 1.0,
-       "x": 0.0,
-       "y": 0.9457,
-       "z": -0.0167
-      },
-      {
-       "color": "metal",
-       "d": 0.05,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0217,
-       "screen": false,
-       "shape": "box",
-       "w": 1.0,
-       "x": 0.0,
-       "y": 0.9783,
-       "z": -0.475
-      },
-      {
-       "color": "body",
-       "d": 0.0167,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.1087,
-       "screen": false,
-       "shape": "box",
-       "w": 1.0,
-       "x": 0.0,
-       "y": 0.837,
-       "z": 0.4333
-      },
-      {
-       "axis": "z",
-       "color": "metal",
-       "d": 0.0333,
-       "edges": false,
-       "fix": "wdh",
-       "glow": false,
-       "h": 0.038,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.035,
-       "x": -0.44,
-       "y": 0.875,
-       "z": 0.4583
-      },
-      {
-       "axis": "z",
-       "color": "metal",
-       "d": 0.0333,
-       "edges": false,
-       "fix": "wdh",
-       "glow": false,
-       "h": 0.038,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.035,
-       "x": -0.3143,
-       "y": 0.875,
-       "z": 0.4583
-      },
-      {
-       "axis": "z",
-       "color": "metal",
-       "d": 0.0333,
-       "edges": false,
-       "fix": "wdh",
-       "glow": false,
-       "h": 0.038,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.035,
-       "x": -0.1886,
-       "y": 0.875,
-       "z": 0.4583
-      },
-      {
-       "axis": "z",
-       "color": "metal",
-       "d": 0.0333,
-       "edges": false,
-       "fix": "wdh",
-       "glow": false,
-       "h": 0.038,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.035,
-       "x": -0.0629,
-       "y": 0.875,
-       "z": 0.4583
-      },
-      {
-       "axis": "z",
-       "color": "metal",
-       "d": 0.0333,
-       "edges": false,
-       "fix": "wdh",
-       "glow": false,
-       "h": 0.038,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.035,
-       "x": 0.0629,
-       "y": 0.875,
-       "z": 0.4583
-      },
-      {
-       "axis": "z",
-       "color": "metal",
-       "d": 0.0333,
-       "edges": false,
-       "fix": "wdh",
-       "glow": false,
-       "h": 0.038,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.035,
-       "x": 0.1886,
-       "y": 0.875,
-       "z": 0.4583
-      },
-      {
-       "axis": "z",
-       "color": "metal",
-       "d": 0.0333,
-       "edges": false,
-       "fix": "wdh",
-       "glow": false,
-       "h": 0.038,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.035,
-       "x": 0.3143,
-       "y": 0.875,
-       "z": 0.4583
-      },
-      {
-       "axis": "z",
-       "color": "metal",
-       "d": 0.0333,
-       "edges": false,
-       "fix": "wdh",
-       "glow": false,
-       "h": 0.038,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.035,
-       "x": 0.44,
-       "y": 0.875,
-       "z": 0.4583
-      },
-      {
-       "color": "#7fe3ff",
-       "d": 0.0033,
-       "edges": "faint",
-       "fix": "wdh",
-       "glow": false,
-       "h": 0.0272,
-       "screen": false,
-       "shape": "box",
-       "w": 0.08,
-       "x": 0.0,
-       "y": 0.9076,
-       "z": 0.4417
-      },
-      {
-       "bind": {
-        "amount": 90.0,
-        "hinge": "bottom",
-        "kind": "open",
-        "slot": "left_oven_door"
-       },
-       "color": "body",
-       "d": 0.0333,
-       "edges": false,
-       "glow": false,
-       "h": 0.6957,
-       "screen": false,
-       "shape": "box",
-       "w": 0.48,
-       "x": -0.245,
-       "y": 0.1304,
-       "z": 0.45
-      },
-      {
-       "bind": {
-        "amount": 90.0,
-        "hinge": "bottom",
-        "kind": "open",
-        "slot": "left_oven_door"
-       },
-       "color": "glass",
-       "d": 0.0033,
-       "edges": false,
-       "glow": false,
-       "h": 0.5761,
-       "screen": false,
-       "shape": "box",
-       "w": 0.41,
-       "x": -0.245,
-       "y": 0.1739,
-       "z": 0.4667
-      },
-      {
-       "axis": "x",
-       "bind": {
-        "amount": 90.0,
-        "hinge": "bottom",
-        "kind": "open",
-        "slot": "left_oven_door"
-       },
-       "color": "metal",
-       "d": 0.0267,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0174,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.41,
-       "x": -0.245,
-       "y": 0.7772,
-       "z": 0.4833
-      },
-      {
-       "bind": {
-        "amount": 90.0,
-        "hinge": "bottom",
-        "kind": "open",
-        "slot": "right_bottom_oven_door"
-       },
-       "color": "body",
-       "d": 0.0333,
-       "edges": false,
-       "glow": false,
-       "h": 0.4313,
-       "screen": false,
-       "shape": "box",
-       "w": 0.48,
-       "x": 0.245,
-       "y": 0.1304,
-       "z": 0.45
-      },
-      {
-       "bind": {
-        "amount": 90.0,
-        "hinge": "bottom",
-        "kind": "open",
-        "slot": "right_bottom_oven_door"
-       },
-       "color": "glass",
-       "d": 0.0033,
-       "edges": false,
-       "glow": false,
-       "h": 0.3117,
-       "screen": false,
-       "shape": "box",
-       "w": 0.41,
-       "x": 0.245,
-       "y": 0.1739,
-       "z": 0.4667
-      },
-      {
-       "axis": "x",
-       "bind": {
-        "amount": 90.0,
-        "hinge": "bottom",
-        "kind": "open",
-        "slot": "right_bottom_oven_door"
-       },
-       "color": "metal",
-       "d": 0.0267,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0174,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.41,
-       "x": 0.245,
-       "y": 0.5128,
-       "z": 0.4833
-      },
-      {
-       "bind": {
-        "amount": 90.0,
-        "hinge": "bottom",
-        "kind": "open",
-        "slot": "right_top_oven_door"
-       },
-       "color": "body",
-       "d": 0.0333,
-       "edges": false,
-       "glow": false,
-       "h": 0.2504,
-       "screen": false,
-       "shape": "box",
-       "w": 0.48,
-       "x": 0.245,
-       "y": 0.5757,
-       "z": 0.45
-      },
-      {
-       "bind": {
-        "amount": 90.0,
-        "hinge": "bottom",
-        "kind": "open",
-        "slot": "right_top_oven_door"
-       },
-       "color": "glass",
-       "d": 0.0033,
-       "edges": false,
-       "glow": false,
-       "h": 0.1309,
-       "screen": false,
-       "shape": "box",
-       "w": 0.41,
-       "x": 0.245,
-       "y": 0.6191,
-       "z": 0.4667
-      },
-      {
-       "axis": "x",
-       "bind": {
-        "amount": 90.0,
-        "hinge": "bottom",
-        "kind": "open",
-        "slot": "right_top_oven_door"
-       },
-       "color": "metal",
-       "d": 0.0267,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0174,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.41,
-       "x": 0.245,
-       "y": 0.7772,
-       "z": 0.4833
-      },
-      {
-       "color": "dark",
-       "d": 0.1667,
-       "edges": false,
-       "glow": false,
-       "h": 0.013,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.1,
-       "x": -0.4,
-       "y": 0.9783,
-       "z": -0.1667
-      },
-      {
-       "color": "dark",
-       "d": 0.0917,
-       "edges": false,
-       "glow": false,
-       "h": 0.0065,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.055,
-       "x": -0.4,
-       "y": 0.9913,
-       "z": -0.1667
-      },
-      {
-       "color": "dark",
-       "d": 0.1667,
-       "edges": false,
-       "glow": false,
-       "h": 0.013,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.1,
-       "x": -0.4,
-       "y": 0.9783,
-       "z": 0.2
-      },
-      {
-       "color": "dark",
-       "d": 0.0917,
-       "edges": false,
-       "glow": false,
-       "h": 0.0065,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.055,
-       "x": -0.4,
-       "y": 0.9913,
-       "z": 0.2
-      },
-      {
-       "color": "dark",
-       "d": 0.2,
-       "edges": false,
-       "glow": false,
-       "h": 0.013,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.12,
-       "x": 0.0,
-       "y": 0.9783,
-       "z": -0.1667
-      },
-      {
-       "color": "dark",
-       "d": 0.11,
-       "edges": false,
-       "glow": false,
-       "h": 0.0065,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.066,
-       "x": 0.0,
-       "y": 0.9913,
-       "z": -0.1667
-      },
-      {
-       "color": "dark",
-       "d": 0.2,
-       "edges": false,
-       "glow": false,
-       "h": 0.013,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.12,
-       "x": 0.0,
-       "y": 0.9783,
-       "z": 0.2
-      },
-      {
-       "color": "dark",
-       "d": 0.11,
-       "edges": false,
-       "glow": false,
-       "h": 0.0065,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.066,
-       "x": 0.0,
-       "y": 0.9913,
-       "z": 0.2
-      },
-      {
-       "color": "dark",
-       "d": 0.1667,
-       "edges": false,
-       "glow": false,
-       "h": 0.013,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.1,
-       "x": 0.4,
-       "y": 0.9783,
-       "z": -0.1667
-      },
-      {
-       "color": "dark",
-       "d": 0.0917,
-       "edges": false,
-       "glow": false,
-       "h": 0.0065,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.055,
-       "x": 0.4,
-       "y": 0.9913,
-       "z": -0.1667
-      },
-      {
-       "color": "dark",
-       "d": 0.1667,
-       "edges": false,
-       "glow": false,
-       "h": 0.013,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.1,
-       "x": 0.4,
-       "y": 0.9783,
-       "z": 0.2
-      },
-      {
-       "color": "dark",
-       "d": 0.0917,
-       "edges": false,
-       "glow": false,
-       "h": 0.0065,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.055,
-       "x": 0.4,
-       "y": 0.9913,
-       "z": 0.2
-      },
-      {
-       "color": "dark",
-       "d": 0.0267,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0087,
-       "screen": false,
-       "shape": "box",
-       "w": 0.94,
-       "x": 0.0,
-       "y": 0.9913,
-       "z": -0.2833
-      },
-      {
-       "color": "dark",
-       "d": 0.0267,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0087,
-       "screen": false,
-       "shape": "box",
-       "w": 0.94,
-       "x": 0.0,
-       "y": 0.9759,
+       "y": 0.1538,
        "z": 0.0
       },
       {
-       "color": "dark",
-       "d": 0.0267,
-       "edges": false,
-       "fix": "h",
+       "color": "white",
+       "d": 1.0,
+       "edges": "faint",
        "glow": false,
-       "h": 0.0087,
+       "h": 0.0769,
+       "round": 0.5,
        "screen": false,
-       "shape": "box",
-       "w": 0.94,
+       "shape": "rbox",
+       "w": 1.0,
        "x": 0.0,
-       "y": 0.9759,
-       "z": 0.3333
+       "y": 0.7821,
+       "z": 0.0
       },
       {
-       "color": "metal",
-       "d": 0.0067,
-       "edges": "faint",
+       "axis": "y",
+       "color": "#dfe4e7",
+       "d": 0.8158,
+       "edges": false,
        "glow": false,
-       "h": 0.3878,
+       "h": 0.0038,
+       "pts": [
+        [
+         0.3205,
+         -0.5
+        ],
+        [
+         0.3892,
+         -0.4656
+        ],
+        [
+         0.4474,
+         -0.3677
+        ],
+        [
+         0.4863,
+         -0.2212
+        ],
+        [
+         0.5,
+         -0.0484
+        ],
+        [
+         0.5,
+         0.0484
+        ],
+        [
+         0.4863,
+         0.2212
+        ],
+        [
+         0.4474,
+         0.3677
+        ],
+        [
+         0.3892,
+         0.4656
+        ],
+        [
+         0.3205,
+         0.5
+        ],
+        [
+         -0.3205,
+         0.5
+        ],
+        [
+         -0.3892,
+         0.4656
+        ],
+        [
+         -0.4474,
+         0.3677
+        ],
+        [
+         -0.4863,
+         0.2212
+        ],
+        [
+         -0.5,
+         0.0484
+        ],
+        [
+         -0.5,
+         -0.0484
+        ],
+        [
+         -0.4863,
+         -0.2212
+        ],
+        [
+         -0.4474,
+         -0.3677
+        ],
+        [
+         -0.3892,
+         -0.4656
+        ],
+        [
+         -0.3205,
+         -0.5
+        ]
+       ],
        "screen": false,
-       "shape": "box",
-       "w": 0.44,
-       "x": 0.245,
-       "y": 0.1521,
-       "z": 0.4367
+       "shape": "poly",
+       "w": 0.9176,
+       "x": 0.0,
+       "y": 0.859,
+       "z": 0.0
       },
       {
-       "color": "metal",
-       "d": 0.0067,
-       "edges": "faint",
+       "color": "#c9d0d6",
+       "d": 0.0342,
+       "edges": false,
        "glow": false,
-       "h": 0.6522,
+       "h": 0.1026,
        "screen": false,
-       "shape": "box",
-       "w": 0.44,
-       "x": -0.245,
-       "y": 0.1521,
-       "z": 0.4367
+       "shape": "cyl",
+       "w": 0.0153,
+       "x": -0.4647,
+       "y": 0.859,
+       "z": -0.1053
       },
       {
-       "color": "metal",
-       "d": 0.0067,
-       "edges": "faint",
+       "color": "#c9d0d6",
+       "d": 0.0658,
+       "edges": false,
        "glow": false,
-       "h": 0.2069,
+       "h": 0.0192,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0294,
+       "x": -0.4647,
+       "y": 0.9615,
+       "z": -0.1053
+      },
+      {
+       "color": "#c9d0d6",
+       "d": 0.0342,
+       "edges": false,
+       "glow": false,
+       "h": 0.1026,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0153,
+       "x": -0.4647,
+       "y": 0.859,
+       "z": 0.1053
+      },
+      {
+       "color": "#c9d0d6",
+       "d": 0.0658,
+       "edges": false,
+       "glow": false,
+       "h": 0.0192,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0294,
+       "x": -0.4647,
+       "y": 0.9615,
+       "z": 0.1053
+      },
+      {
+       "axis": "z",
+       "color": "#c9d0d6",
+       "d": 0.2105,
+       "edges": false,
+       "glow": false,
+       "h": 0.0359,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0165,
+       "x": -0.4647,
+       "y": 0.9051,
+       "z": 0.0
+      },
+      {
+       "color": "#c9d0d6",
+       "d": 0.0316,
+       "edges": false,
+       "glow": false,
+       "h": 0.0256,
        "screen": false,
        "shape": "box",
-       "w": 0.44,
-       "x": 0.245,
-       "y": 0.5974,
-       "z": 0.4367
+       "w": 0.0706,
+       "x": -0.4294,
+       "y": 0.8974,
+       "z": 0.0
+      },
+      {
+       "axis": "z",
+       "color": "#c9d0d6",
+       "d": 0.1579,
+       "edges": false,
+       "glow": false,
+       "h": 0.0282,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0129,
+       "x": -0.4647,
+       "y": 0.9705,
+       "z": 0.0
       }
      ],
      "room": [
-      "kitchen"
+      "bath",
+      "ensuite"
      ],
      "size": [
-      1.0,
-      0.6,
-      0.92
-     ],
-     "slots": [
-      {
-       "id": "left_oven_door",
-       "kind": "contact",
-       "name": {
-        "en": "Left oven door"
-       }
-      },
-      {
-       "id": "right_top_oven_door",
-       "kind": "contact",
-       "name": {
-        "en": "Right top oven door"
-       }
-      },
-      {
-       "id": "right_bottom_oven_door",
-       "kind": "contact",
-       "name": {
-        "en": "Right bottom oven door"
-       }
-      }
+      1.7,
+      0.76,
+      0.78
      ],
      "surface": false,
      "symbol": [
@@ -30869,27 +30960,20 @@
        "w": 1.0,
        "x": 0.0,
        "z": 0.0
-      },
-      {
-       "shape": "line",
-       "x1": -0.5,
-       "x2": 0.5,
-       "z1": 0.4167,
-       "z2": 0.4167
       }
      ],
      "tags": [
-      "range cooker",
-      "range",
-      "cooker",
-      "oven",
-      "hob",
-      "double oven",
-      "dual fuel",
-      "gas hob"
+      "roll top bath",
+      "freestanding bath",
+      "claw feet",
+      "victorian",
+      "traditional",
+      "cast iron",
+      "bath",
+      "bathtub"
      ],
      "variant": {
-      "en": "1000"
+      "en": "Roll-top"
      },
      "vehicle": false,
      "wall_y": 1.0
@@ -31694,7 +31778,7 @@
    "release": 10,
    "release_note": "Release 10: no more loose parts: basins, taps, air fryers and the wine rack. Release 9: the enamel bread bin takes a colour of your own (#677).",
    "source": "official",
-   "thumbnail": "range_cooker_1000",
+   "thumbnail": "bath_roll_top_1700",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.kitchen-bath"
   },
   {
@@ -33373,378 +33457,174 @@
    "previews": [
     {
      "electric": true,
-     "family": "bambu_x1",
+     "family": "elegoo_mars_5",
      "group": "tech",
      "hole": false,
-     "id": "bambu_x1_carbon_3d_printer",
+     "id": "elegoo_mars_5_3d_printer",
      "mount": "surface",
      "name": {
-      "en": "Bambu Lab X1 Carbon"
+      "en": "Elegoo Mars 5"
      },
      "parts": [
       {
-       "color": "#141619",
-       "d": 0.928,
+       "color": "body",
+       "d": 1.0,
        "edges": false,
        "glow": false,
-       "h": 0.0175,
+       "h": 0.3,
+       "round": 0.1,
        "screen": false,
-       "shape": "box",
-       "w": 0.928,
+       "shape": "rbox",
+       "w": 1.0,
        "x": 0.0,
        "y": 0.0,
        "z": 0.0
       },
       {
-       "color": "#2c2e32",
-       "d": 0.9949,
+       "color": "dark",
+       "d": 0.0166,
        "edges": false,
        "glow": false,
-       "h": 0.9278,
+       "h": 0.12,
+       "round": 0.2,
        "screen": false,
-       "shape": "box",
-       "w": 0.0308,
-       "x": -0.4846,
-       "y": 0.0175,
-       "z": -0.0026
-      },
-      {
-       "color": "#2c2e32",
-       "d": 0.9949,
-       "edges": false,
-       "glow": false,
-       "h": 0.9278,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0308,
-       "x": 0.4846,
-       "y": 0.0175,
-       "z": -0.0026
-      },
-      {
-       "color": "#2c2e32",
-       "d": 0.0308,
-       "edges": false,
-       "glow": false,
-       "h": 0.9103,
-       "screen": false,
-       "shape": "box",
-       "w": 0.9383,
+       "shape": "rbox",
+       "w": 0.4,
        "x": 0.0,
-       "y": 0.0175,
-       "z": -0.4846
-      },
-      {
-       "color": "#1d1f22",
-       "d": 0.9692,
-       "edges": false,
-       "glow": false,
-       "h": 0.0613,
-       "screen": false,
-       "shape": "box",
-       "w": 0.9383,
-       "x": 0.0,
-       "y": 0.0175,
-       "z": 0.0154
-      },
-      {
-       "color": "#1d1f22",
-       "d": 0.036,
-       "edges": false,
-       "glow": false,
-       "h": 0.7396,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0206,
-       "x": -0.4589,
-       "y": 0.0788,
-       "z": 0.482
-      },
-      {
-       "color": "#1d1f22",
-       "d": 0.036,
-       "edges": false,
-       "glow": false,
-       "h": 0.7396,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0206,
-       "x": 0.4589,
-       "y": 0.0788,
-       "z": 0.482
-      },
-      {
-       "color": "#1d1f22",
-       "d": 0.0617,
-       "edges": false,
-       "glow": false,
-       "h": 0.1094,
-       "screen": false,
-       "shape": "box",
-       "w": 0.9383,
-       "x": 0.0,
-       "y": 0.8184,
-       "z": 0.4692
-      },
-      {
-       "color": "#111316",
-       "d": 0.0103,
-       "edges": false,
-       "glow": false,
-       "h": 0.849,
-       "screen": false,
-       "shape": "box",
-       "w": 0.9383,
-       "x": 0.0,
-       "y": 0.0788,
-       "z": -0.464
-      },
-      {
-       "color": "#111316",
-       "d": 0.928,
-       "edges": false,
-       "glow": false,
-       "h": 0.7396,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0077,
-       "x": -0.4653,
-       "y": 0.0788,
-       "z": -0.0051
-      },
-      {
-       "color": "#111316",
-       "d": 0.928,
-       "edges": false,
-       "glow": false,
-       "h": 0.7396,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0077,
-       "x": 0.4653,
-       "y": 0.0788,
-       "z": -0.0051
-      },
-      {
-       "color": "glass",
-       "d": 0.0103,
-       "edges": false,
-       "glow": false,
-       "h": 0.7396,
-       "screen": false,
-       "shape": "box",
-       "w": 0.8972,
-       "x": 0.0,
-       "y": 0.0788,
-       "z": 0.4897
-      },
-      {
-       "color": "#c9ccd0",
-       "d": 0.0051,
-       "edges": false,
-       "glow": false,
-       "h": 0.0263,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0308,
-       "x": 0.4486,
-       "y": 0.3968,
-       "z": 0.4974
-      },
-      {
-       "color": "#1d1f22",
-       "d": 1.0,
-       "edges": false,
-       "glow": false,
-       "h": 0.0175,
-       "screen": false,
-       "shape": "box",
-       "top": "#1d1f22",
-       "w": 1.0,
-       "x": 0.0,
-       "y": 0.9278,
-       "z": 0.0
-      },
-      {
-       "color": "glass",
-       "d": 0.856,
-       "edges": false,
-       "glow": false,
-       "h": 0.0098,
-       "screen": false,
-       "shape": "box",
-       "w": 0.8663,
-       "x": 0.0,
-       "y": 0.9365,
-       "z": -0.0051
-      },
-      {
-       "color": "#fff1d0",
-       "d": 0.036,
-       "edges": false,
-       "glow": true,
-       "h": 0.0088,
-       "screen": false,
-       "shape": "box",
-       "w": 0.9284,
-       "x": 0.0,
-       "y": 0.8053,
-       "z": 0.338
-      },
-      {
-       "color": "#26282b",
-       "d": 0.7314,
-       "edges": false,
-       "glow": false,
-       "h": 0.0219,
-       "screen": false,
-       "shape": "box",
-       "w": 0.66,
-       "x": 0.0,
-       "y": 0.3059,
-       "z": -0.0957
-      },
-      {
-       "color": "#2e3033",
-       "d": 0.56,
-       "edges": false,
-       "glow": false,
-       "h": 0.0066,
-       "screen": false,
-       "shape": "box",
-       "w": 0.62,
-       "x": 0.0,
-       "y": 0.3278,
-       "z": -0.03
+       "y": 0.105,
+       "z": 0.4917
       },
       {
        "color": "metal",
-       "d": 0.036,
+       "d": 0.6,
        "edges": false,
        "glow": false,
-       "h": 0.0263,
+       "h": 0.0143,
        "screen": false,
        "shape": "box",
-       "w": 0.9284,
+       "w": 0.7,
        "x": 0.0,
-       "y": 0.7177,
-       "z": -0.0591
+       "y": 0.3,
+       "z": 0.02
       },
       {
-       "color": "#d3d6d9",
-       "d": 0.1285,
+       "color": "metal",
+       "d": 0.1245,
        "edges": false,
        "glow": false,
-       "h": 0.1619,
-       "round": 0.15,
+       "h": 0.6761,
        "screen": false,
-       "shape": "rbox",
-       "w": 0.1542,
+       "shape": "box",
+       "w": 0.5,
        "x": 0.0,
-       "y": 0.6039,
-       "z": 0.0231
+       "y": 0.3,
+       "z": -0.4087
       },
       {
-       "axis": "z",
-       "color": "#2a2c30",
-       "d": 0.0077,
+       "color": "metal",
+       "d": 0.5,
        "edges": false,
        "glow": false,
-       "h": 0.0613,
+       "h": 0.0191,
        "screen": false,
-       "shape": "cyl",
-       "w": 0.072,
+       "shape": "box",
+       "w": 0.5,
        "x": 0.0,
-       "y": 0.674,
-       "z": 0.0913
+       "y": 0.685,
+       "z": -0.1
       },
       {
-       "axis": "x",
-       "color": "#0c0f13",
-       "d": 0.0643,
+       "color": "#c9791f",
+       "d": 1.0,
        "edges": false,
        "glow": false,
-       "h": 0.1597,
-       "pts": [
-        [
-         -0.1,
-         -0.5
-        ],
-        [
-         0.46,
-         -0.5
-        ],
-        [
-         0.06,
-         0.5
-        ],
-        [
-         -0.5,
-         0.5
-        ]
-       ],
+       "h": 0.0191,
        "screen": false,
-       "shape": "poly",
-       "w": 0.2674,
-       "x": -0.2789,
-       "y": 0.8403,
-       "z": 0.4679
+       "shape": "box",
+       "w": 1.0,
+       "x": 0.0,
+       "y": 0.9809,
+       "z": 0.0
       },
       {
-       "axis": "x",
-       "color": "#3d6584",
-       "d": 0.0263,
+       "color": "#c9791f",
+       "d": 1.0,
        "edges": false,
+       "fix": "w",
        "glow": false,
-       "h": 0.1313,
-       "pts": [
-        [
-         0.3043,
-         -0.5
-        ],
-        [
-         0.5,
-         -0.5
-        ],
-        [
-         -0.3043,
-         0.5
-        ],
-        [
-         -0.5,
-         0.5
-        ]
-       ],
+       "h": 0.6809,
        "screen": false,
-       "shape": "poly",
-       "w": 0.2262,
-       "x": -0.2789,
-       "y": 0.8556,
-       "z": 0.4844
+       "shape": "box",
+       "w": 0.0332,
+       "x": -0.4834,
+       "y": 0.3,
+       "z": 0.0
       },
       {
-       "color": "#c9ccd0",
-       "d": 0.0566,
+       "color": "#c9791f",
+       "d": 1.0,
+       "edges": false,
+       "fix": "w",
+       "glow": false,
+       "h": 0.6809,
+       "screen": false,
+       "shape": "box",
+       "w": 0.0332,
+       "x": 0.4834,
+       "y": 0.3,
+       "z": 0.0
+      },
+      {
+       "color": "#c9791f",
+       "d": 0.0332,
        "edges": false,
        "glow": false,
-       "h": 0.0219,
+       "h": 0.6809,
        "screen": false,
-       "shape": "cyl",
-       "w": 0.0566,
-       "x": 0.0483,
-       "y": 0.9453,
-       "z": -0.3175
+       "shape": "box",
+       "w": 1.0,
+       "x": 0.0,
+       "y": 0.3,
+       "z": -0.4834
+      },
+      {
+       "color": "glass",
+       "d": 0.0332,
+       "edges": false,
+       "glow": false,
+       "h": 0.6618,
+       "screen": false,
+       "shape": "box",
+       "w": 0.9336,
+       "x": 0.0,
+       "y": 0.3095,
+       "z": 0.4834
+      },
+      {
+       "color": "#b57cff",
+       "d": 0.0498,
+       "edges": false,
+       "glow": true,
+       "h": 0.0143,
+       "screen": false,
+       "shape": "box",
+       "w": 0.6,
+       "x": 0.0,
+       "y": 0.9618,
+       "z": 0.3
       }
      ],
      "room": [
       "office",
       "hobby",
-      "garage"
+      "garage",
+      "loft",
+      "utility"
      ],
      "size": [
-      0.389,
-      0.389,
-      0.457
+      0.23,
+      0.23,
+      0.434
      ],
      "surface": false,
      "symbol": [
@@ -33755,17 +33635,25 @@
        "w": 1.0,
        "x": 0.0,
        "z": 0.0
+      },
+      {
+       "d": 0.8,
+       "fill": false,
+       "shape": "rect",
+       "w": 0.8,
+       "x": 0.0,
+       "z": 0.0
       }
      ],
      "tags": [
       "3d printer",
       "printer",
-      "bambu lab",
+      "resin",
+      "msla",
+      "uv",
       "maker",
-      "filament",
-      "fdm",
-      "x1c",
-      "corexy"
+      "elegoo",
+      "mars"
      ],
      "variant": {
       "en": "Printer only"
@@ -34061,7 +33949,7 @@
    "release": 10,
    "release_note": "Release 10: a new description. The items did not change.",
    "source": "official",
-   "thumbnail": "bambu_x1_carbon_3d_printer",
+   "thumbnail": "elegoo_mars_5_3d_printer",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.makers"
   },
   {
@@ -34080,222 +33968,245 @@
    "previews": [
     {
      "electric": true,
-     "family": "standing_desk",
+     "family": "printer",
      "group": "office",
      "hole": false,
-     "id": "standing_desk_160",
-     "mount": "floor",
+     "id": "printer_laser_aio",
+     "mount": "surface",
      "name": {
-      "en": "Standing desk 160 cm"
+      "en": "Laser printer, all-in-one"
      },
      "parts": [
       {
-       "color": "wood",
-       "d": 1.0,
+       "color": "white",
+       "d": 0.975,
        "edges": false,
-       "fix": "h",
        "glow": false,
-       "h": 0.0342,
+       "h": 0.75,
+       "round": 0.08,
        "screen": false,
-       "shape": "box",
+       "shape": "rbox",
        "w": 1.0,
        "x": 0.0,
-       "y": 0.9658,
-       "z": 0.0
-      },
-      {
-       "color": "dark",
-       "d": 0.85,
-       "edges": false,
-       "fix": "wh",
-       "glow": false,
-       "h": 0.0479,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0438,
-       "x": -0.425,
        "y": 0.0,
-       "z": 0.0
+       "z": -0.0125
       },
       {
-       "color": "dark",
-       "d": 0.1,
-       "edges": false,
-       "fix": "w",
-       "glow": false,
-       "h": 0.4521,
-       "screen": false,
-       "shape": "box",
-       "w": 0.05,
-       "x": -0.425,
-       "y": 0.0479,
-       "z": -0.0062
-      },
-      {
-       "color": "metal",
-       "d": 0.0825,
-       "edges": false,
-       "fix": "w",
-       "glow": false,
-       "h": 0.4247,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0413,
-       "x": -0.425,
-       "y": 0.5,
-       "z": -0.0062
-      },
-      {
-       "color": "dark",
-       "d": 0.8,
-       "edges": false,
-       "fix": "wh",
-       "glow": false,
-       "h": 0.0411,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0375,
-       "x": -0.425,
-       "y": 0.9247,
-       "z": 0.0
-      },
-      {
-       "color": "dark",
-       "d": 0.85,
-       "edges": false,
-       "fix": "wh",
-       "glow": false,
-       "h": 0.0479,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0438,
-       "x": 0.425,
-       "y": 0.0,
-       "z": 0.0
-      },
-      {
-       "color": "dark",
-       "d": 0.1,
-       "edges": false,
-       "fix": "w",
-       "glow": false,
-       "h": 0.4521,
-       "screen": false,
-       "shape": "box",
-       "w": 0.05,
-       "x": 0.425,
-       "y": 0.0479,
-       "z": -0.0062
-      },
-      {
-       "color": "metal",
-       "d": 0.0825,
-       "edges": false,
-       "fix": "w",
-       "glow": false,
-       "h": 0.4247,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0413,
-       "x": 0.425,
-       "y": 0.5,
-       "z": -0.0062
-      },
-      {
-       "color": "dark",
-       "d": 0.8,
-       "edges": false,
-       "fix": "wh",
-       "glow": false,
-       "h": 0.0411,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0375,
-       "x": 0.425,
-       "y": 0.9247,
-       "z": 0.0
-      },
-      {
-       "color": "dark",
-       "d": 0.05,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0685,
-       "screen": false,
-       "shape": "box",
-       "w": 0.8125,
-       "x": 0.0,
-       "y": 0.8973,
-       "z": -0.025
-      },
-      {
-       "color": "dark",
-       "d": 0.025,
-       "edges": false,
-       "fix": "wdh",
-       "glow": false,
-       "h": 0.0342,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0875,
-       "x": 0.3563,
-       "y": 0.9315,
-       "z": 0.4875
-      },
-      {
-       "color": "#7fe3ff",
-       "d": 0.0019,
+       "color": "#e3e5e8",
+       "d": 0.03,
        "edges": "faint",
-       "fix": "wdh",
        "glow": false,
-       "h": 0.0137,
+       "h": 0.2222,
        "screen": false,
        "shape": "box",
-       "w": 0.025,
-       "x": 0.3438,
-       "y": 0.9411,
-       "z": 0.4991
+       "w": 0.9524,
+       "x": 0.0,
+       "y": 0.0556,
+       "z": 0.485
+      },
+      {
+       "color": "dark",
+       "d": 0.01,
+       "edges": false,
+       "glow": false,
+       "h": 0.0417,
+       "screen": false,
+       "shape": "box",
+       "w": 0.2857,
+       "x": 0.0,
+       "y": 0.1389,
+       "z": 0.495
+      },
+      {
+       "color": "#2f3237",
+       "d": 0.7,
+       "edges": false,
+       "glow": false,
+       "h": 0.0278,
+       "screen": false,
+       "shape": "box",
+       "w": 0.9048,
+       "x": 0.0,
+       "y": 0.5556,
+       "z": 0.0
+      },
+      {
+       "color": "white",
+       "d": 0.55,
+       "edges": false,
+       "glow": false,
+       "h": 0.0111,
+       "screen": false,
+       "shape": "box",
+       "w": 0.4762,
+       "x": 0.0,
+       "y": 0.5833,
+       "z": 0.025
+      },
+      {
+       "color": "#dfe2e6",
+       "d": 0.9125,
+       "edges": false,
+       "glow": false,
+       "h": 0.1111,
+       "round": 0.15,
+       "screen": false,
+       "shape": "rbox",
+       "w": 0.9762,
+       "x": 0.0,
+       "y": 0.75,
+       "z": -0.0312
+      },
+      {
+       "color": "#cfd3d8",
+       "d": 0.7,
+       "edges": false,
+       "glow": false,
+       "h": 0.1389,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.6,
+       "tw": 0.9048,
+       "tx": 0.0,
+       "tz": -0.125,
+       "w": 0.9048,
+       "x": 0.0,
+       "y": 0.8611,
+       "z": -0.1
+      },
+      {
+       "color": "#2f3237",
+       "d": 0.1,
+       "edges": false,
+       "glow": false,
+       "h": 0.1667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.075,
+       "tw": 0.4286,
+       "tx": 0.2619,
+       "tz": 0.4125,
+       "w": 0.4286,
+       "x": 0.2619,
+       "y": 0.5556,
+       "z": 0.425
+      },
+      {
+       "color": "#6fb4ff",
+       "d": 0.01,
+       "edges": false,
+       "glow": true,
+       "h": 0.0694,
+       "screen": false,
+       "shape": "box",
+       "w": 0.2381,
+       "x": 0.2381,
+       "y": 0.625,
+       "z": 0.455
+      },
+      {
+       "bind": {
+        "kind": "blink",
+        "slot": "status"
+       },
+       "color": "#3fd06a",
+       "d": 0.015,
+       "edges": false,
+       "glow": false,
+       "h": 0.0333,
+       "screen": false,
+       "shape": "sphere",
+       "w": 0.0286,
+       "x": 0.4286,
+       "y": 0.6444,
+       "z": 0.455
+      },
+      {
+       "color": "#1a1c20",
+       "d": 0.005,
+       "edges": false,
+       "glow": false,
+       "h": 0.0417,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1905,
+       "x": -0.3571,
+       "y": 0.375,
+       "z": 0.4725
+      },
+      {
+       "bind": {
+        "kind": "level",
+        "slot": "toner"
+       },
+       "color": "#1a1a1a",
+       "d": 0.01,
+       "edges": false,
+       "glow": false,
+       "h": 0.0306,
+       "screen": false,
+       "shape": "box",
+       "w": 0.181,
+       "x": -0.3571,
+       "y": 0.3806,
+       "z": 0.48
       }
      ],
      "room": [
       "office",
-      "bedroom",
-      "kids",
-      "hobby"
+      "study",
+      "bedroom"
      ],
      "size": [
-      1.6,
-      0.8,
-      0.73
+      0.42,
+      0.4,
+      0.36
      ],
-     "surface": true,
-     "symbol": [
+     "slots": [
       {
-       "d": 1.0,
-       "fill": false,
-       "shape": "rect",
-       "w": 1.0,
-       "x": 0.0,
-       "z": 0.0
+       "domains": [
+        "sensor",
+        "binary_sensor",
+        "switch"
+       ],
+       "id": "status",
+       "kind": "status",
+       "name": {
+        "en": "Printer status"
+       }
+      },
+      {
+       "domains": [
+        "sensor",
+        "number",
+        "input_number"
+       ],
+       "id": "toner",
+       "kind": "level",
+       "name": {
+        "en": "Toner"
+       }
       }
      ],
+     "surface": false,
      "tags": [
-      "desk",
-      "workstation",
-      "computer desk",
-      "study desk",
-      "home office",
-      "standing desk",
-      "sit-stand desk",
-      "height adjustable",
-      "electric desk"
+      "printer",
+      "laser printer",
+      "mono laser",
+      "all in one",
+      "scanner",
+      "copier",
+      "toner",
+      "ipp",
+      "brother",
+      "hp"
      ],
      "variant": {
-      "en": "160 cm"
+      "en": "Laser all-in-one"
      },
      "vehicle": false,
-     "wall_y": 1.0
+     "wall_y": 1.0,
+     "watts": 400
     },
     {
      "electric": false,
@@ -34910,7 +34821,7 @@
    "release": 9,
    "release_note": "Release 9: no more loose parts: the racing cockpit, whiteboard, monitor arms and desks.",
    "source": "official",
-   "thumbnail": "standing_desk_160",
+   "thumbnail": "printer_laser_aio",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.office"
   },
   {
@@ -37571,256 +37482,340 @@
    "name": "Garden hardscape & street",
    "previews": [
     {
-     "electric": true,
-     "family": "street_light_victorian_green",
-     "group": "lamp",
+     "electric": false,
+     "family": "fence_picket_white",
+     "group": "outdoor",
      "hole": false,
-     "id": "street_light_victorian_green_300",
-     "light": "garden",
+     "id": "fence_picket_white_90",
      "mount": "floor",
      "name": {
-      "en": "Victorian street lamp, green, 3 m"
+      "en": "Picket fence, white, 0.9 m high"
      },
      "parts": [
       {
-       "color": "#2f4a3a",
-       "d": 0.8,
+       "color": "#c1bfb8",
+       "d": 0.3125,
        "edges": false,
        "glow": false,
-       "h": 0.22,
-       "profile": [
-        [
-         1.0,
-         0.0
-        ],
-        [
-         1.0,
-         0.08
-        ],
-        [
-         0.6,
-         0.14
-        ],
-        [
-         0.55,
-         0.3
-        ],
-        [
-         0.7,
-         0.4
-        ],
-        [
-         0.5,
-         0.55
-        ],
-        [
-         0.4,
-         1.0
-        ],
-        [
-         0.0,
-         1.0
-        ]
-       ],
+       "h": 0.0556,
        "screen": false,
-       "shape": "lathe",
-       "w": 0.8,
+       "shape": "box",
+       "w": 0.9126,
        "x": 0.0,
+       "y": 0.15,
+       "z": -0.25
+      },
+      {
+       "color": "#c1bfb8",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.0556,
+       "screen": false,
+       "shape": "box",
+       "w": 0.9126,
+       "x": 0.0,
+       "y": 0.7,
+       "z": -0.25
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": -0.4278,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": -0.4278,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": -0.3707,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": -0.3707,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": -0.3137,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": -0.3137,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": -0.2567,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": -0.2567,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": -0.1996,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": -0.1996,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": -0.1426,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": -0.1426,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": -0.0856,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": -0.0856,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": -0.0285,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": -0.0285,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": 0.0285,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": 0.0285,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": 0.0856,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": 0.0856,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": 0.1426,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": 0.1426,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": 0.1996,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": 0.1996,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": 0.2567,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": 0.2567,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": 0.3137,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": 0.3137,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": 0.3707,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": 0.3707,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#f1efe6",
+       "d": 0.3125,
+       "edges": false,
+       "glow": false,
+       "h": 0.9667,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.25,
+       "tw": 0.0033,
+       "tx": 0.4278,
+       "tz": 0.0212,
+       "w": 0.0354,
+       "x": 0.4278,
+       "y": 0.0333,
+       "z": 0.0212
+      },
+      {
+       "color": "#d9d7cf",
+       "d": 1.0,
+       "edges": false,
+       "fix": "wd",
+       "glow": false,
+       "h": 1.0,
+       "screen": false,
+       "shape": "box",
+       "w": 0.0437,
+       "x": -0.4781,
        "y": 0.0,
        "z": 0.0
       },
       {
-       "color": "#2f4a3a",
-       "d": 0.3,
-       "edges": false,
-       "glow": false,
-       "h": 0.611,
-       "profile": [
-        [
-         1.0,
-         0.0
-        ],
-        [
-         0.6,
-         0.1
-        ],
-        [
-         0.5,
-         0.6
-        ],
-        [
-         0.8,
-         0.75
-        ],
-        [
-         0.5,
-         0.82
-        ],
-        [
-         0.5,
-         1.0
-        ],
-        [
-         0.0,
-         1.0
-        ]
-       ],
-       "screen": false,
-       "shape": "lathe",
-       "w": 0.3,
-       "x": 0.0,
-       "y": 0.22,
-       "z": 0.0
-      },
-      {
-       "color": "#2f4a3a",
-       "d": 0.05,
-       "edges": false,
-       "glow": false,
-       "h": 0.01,
-       "screen": false,
-       "shape": "box",
-       "w": 0.9,
-       "x": 0.0,
-       "y": 0.74,
-       "z": 0.0
-      },
-      {
-       "color": "#385946",
-       "d": 0.06,
-       "edges": false,
-       "glow": false,
-       "h": 0.01,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.06,
-       "x": 0.4,
-       "y": 0.74,
-       "z": 0.0
-      },
-      {
-       "color": "#385946",
-       "d": 0.06,
-       "edges": false,
-       "glow": false,
-       "h": 0.01,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.06,
-       "x": -0.4,
-       "y": 0.74,
-       "z": 0.0
-      },
-      {
-       "color": "#2f4a3a",
-       "d": 0.5,
-       "edges": false,
-       "glow": false,
-       "h": 0.03,
-       "screen": false,
-       "shape": "box",
-       "w": 0.5,
-       "x": 0.0,
-       "y": 0.83,
-       "z": 0.0
-      },
-      {
-       "color": "#fff1c9",
-       "d": 0.42,
-       "edges": false,
-       "glow": true,
-       "h": 0.09,
-       "screen": false,
-       "shape": "box",
-       "w": 0.42,
-       "x": 0.0,
-       "y": 0.86,
-       "z": 0.0
-      },
-      {
-       "color": "#2f4a3a",
-       "d": 0.04,
+       "color": "#d9d7cf",
+       "d": 1.0,
        "edges": false,
        "fix": "wd",
        "glow": false,
-       "h": 0.09,
+       "h": 1.0,
        "screen": false,
        "shape": "box",
-       "w": 0.04,
-       "x": -0.22,
-       "y": 0.86,
-       "z": -0.22
-      },
-      {
-       "color": "#2f4a3a",
-       "d": 0.04,
-       "edges": false,
-       "fix": "wd",
-       "glow": false,
-       "h": 0.09,
-       "screen": false,
-       "shape": "box",
-       "w": 0.04,
-       "x": -0.22,
-       "y": 0.86,
-       "z": 0.22
-      },
-      {
-       "color": "#2f4a3a",
-       "d": 0.04,
-       "edges": false,
-       "fix": "wd",
-       "glow": false,
-       "h": 0.09,
-       "screen": false,
-       "shape": "box",
-       "w": 0.04,
-       "x": 0.22,
-       "y": 0.86,
-       "z": -0.22
-      },
-      {
-       "color": "#2f4a3a",
-       "d": 0.04,
-       "edges": false,
-       "fix": "wd",
-       "glow": false,
-       "h": 0.09,
-       "screen": false,
-       "shape": "box",
-       "w": 0.04,
-       "x": 0.22,
-       "y": 0.86,
-       "z": 0.22
-      },
-      {
-       "color": "#2f4a3a",
-       "d": 0.6,
-       "edges": false,
-       "glow": false,
-       "h": 0.04,
-       "screen": false,
-       "shape": "loft",
-       "td": 0.12,
-       "tw": 0.12,
-       "tx": 0.0,
-       "tz": 0.0,
-       "w": 0.6,
-       "x": 0.0,
-       "y": 0.95,
-       "z": 0.0
-      },
-      {
-       "color": "#385946",
-       "d": 0.12,
-       "edges": false,
-       "glow": false,
-       "h": 0.0233,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.12,
-       "x": 0.0,
-       "y": 0.9767,
+       "w": 0.0437,
+       "x": 0.4781,
+       "y": 0.0,
        "z": 0.0
       }
      ],
@@ -37828,30 +37823,32 @@
       "garden"
      ],
      "size": [
-      0.5,
-      0.5,
-      3.0
+      1.83,
+      0.08,
+      0.9
      ],
      "surface": false,
      "symbol": [
       {
-       "r": 0.5,
-       "shape": "circle",
+       "d": 1.0,
+       "fill": true,
+       "shape": "rect",
+       "w": 1.0,
        "x": 0.0,
        "z": 0.0
       }
      ],
      "tags": [
-      "street light",
-      "lamp post",
-      "victorian",
-      "cast iron",
-      "street lamp",
-      "lantern",
-      "lighting"
+      "fence",
+      "picket",
+      "picket fence",
+      "palisade",
+      "garden fencing",
+      "boundary",
+      "cottage"
      ],
      "variant": {
-      "en": "3 m"
+      "en": "0.9 m high"
      },
      "vehicle": false,
      "wall_y": 1.0
@@ -38085,7 +38082,7 @@
    "release": 5,
    "release_note": "Release 5: a new description. The items did not change.",
    "source": "official",
-   "thumbnail": "street_light_victorian_green_300",
+   "thumbnail": "fence_picket_white_90",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor-hardscape"
   },
   {
@@ -38102,257 +38099,156 @@
    "previews": [
     {
      "electric": false,
-     "family": "hydrangea_blue",
+     "family": "foxglove_pink",
      "group": "plant",
      "hole": false,
-     "id": "hydrangea_blue_large",
+     "id": "foxglove_pink_large",
      "mount": "floor",
      "name": {
-      "en": "Hydrangea, blue, large"
+      "en": "Foxglove, pink, large"
      },
      "parts": [
       {
-       "color": "#6b4c33",
-       "d": 0.05,
+       "color": "#3f7d3a",
+       "d": 0.9,
        "edges": false,
        "glow": false,
-       "h": 0.2,
+       "h": 0.28,
        "screen": false,
-       "shape": "cyl",
-       "w": 0.05,
+       "shape": "sphere",
+       "w": 0.9,
        "x": 0.0,
        "y": 0.0,
        "z": 0.0
       },
       {
-       "color": "#3f7d3a",
-       "d": 0.92,
+       "color": "#5f8a3c",
+       "d": 0.025,
        "edges": false,
        "glow": false,
-       "h": 0.78,
+       "h": 0.7587,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.92,
-       "x": 0.0,
-       "y": 0.1,
-       "z": 0.0
+       "shape": "cyl",
+       "w": 0.025,
+       "x": 0.1842,
+       "y": 0.2,
+       "z": 0.0779
       },
       {
-       "color": "#3f7d3a",
-       "d": 0.5,
+       "color": "#ec86b0",
+       "d": 0.18,
        "edges": false,
        "glow": false,
-       "h": 0.5,
+       "h": 0.5042,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.5,
-       "x": 0.2579,
-       "y": 0.1,
-       "z": 0.0798
+       "shape": "loft",
+       "td": 0.054,
+       "tw": 0.054,
+       "tx": 0.1842,
+       "tz": 0.0779,
+       "w": 0.18,
+       "x": 0.1842,
+       "y": 0.4545,
+       "z": 0.0779
       },
       {
-       "color": "#4e9147",
-       "d": 0.5,
+       "color": "#5f8a3c",
+       "d": 0.025,
        "edges": false,
        "glow": false,
-       "h": 0.5,
+       "h": 0.7267,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.5,
-       "x": 0.0038,
-       "y": 0.13,
-       "z": 0.27
+       "shape": "cyl",
+       "w": 0.025,
+       "x": -0.0779,
+       "y": 0.2,
+       "z": 0.1842
       },
       {
-       "color": "#3f7d3a",
-       "d": 0.5,
+       "color": "#ec86b0",
+       "d": 0.18,
        "edges": false,
        "glow": false,
-       "h": 0.5,
+       "h": 0.4638,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.5,
-       "x": -0.2556,
-       "y": 0.1,
-       "z": 0.0871
+       "shape": "loft",
+       "td": 0.054,
+       "tw": 0.054,
+       "tx": -0.0779,
+       "tz": 0.1842,
+       "w": 0.18,
+       "x": -0.0779,
+       "y": 0.4629,
+       "z": 0.1842
       },
       {
-       "color": "#4e9147",
-       "d": 0.5,
+       "color": "#5f8a3c",
+       "d": 0.025,
        "edges": false,
        "glow": false,
-       "h": 0.5,
+       "h": 0.6704,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.5,
-       "x": -0.1618,
-       "y": 0.13,
-       "z": -0.2162
+       "shape": "cyl",
+       "w": 0.025,
+       "x": -0.1842,
+       "y": 0.2,
+       "z": -0.0779
       },
       {
-       "color": "#3f7d3a",
-       "d": 0.5,
+       "color": "#ec86b0",
+       "d": 0.18,
        "edges": false,
        "glow": false,
-       "h": 0.5,
+       "h": 0.4423,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.5,
-       "x": 0.1556,
-       "y": 0.1,
-       "z": -0.2207
+       "shape": "loft",
+       "td": 0.054,
+       "tw": 0.054,
+       "tx": -0.1842,
+       "tz": -0.0779,
+       "w": 0.18,
+       "x": -0.1842,
+       "y": 0.4281,
+       "z": -0.0779
       },
       {
-       "color": "#5d86d6",
-       "d": 0.2,
+       "color": "#5f8a3c",
+       "d": 0.025,
        "edges": false,
        "glow": false,
-       "h": 0.1929,
+       "h": 0.7422,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2,
-       "x": 0.4189,
-       "y": 0.4592,
-       "z": -0.0809
+       "shape": "cyl",
+       "w": 0.025,
+       "x": 0.0779,
+       "y": 0.2,
+       "z": -0.1842
       },
       {
-       "color": "#5d86d6",
-       "d": 0.2,
+       "color": "#ec86b0",
+       "d": 0.18,
        "edges": false,
        "glow": false,
-       "h": 0.1929,
+       "h": 0.5145,
        "screen": false,
-       "shape": "sphere",
-       "w": 0.2,
-       "x": 0.1346,
-       "y": 0.6784,
-       "z": -0.3044
-      },
-      {
-       "color": "#7ea0e4",
-       "d": 0.2,
-       "edges": false,
-       "glow": false,
-       "h": 0.1929,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.2,
-       "x": 0.0287,
-       "y": 0.8007,
-       "z": -0.2278
-      },
-      {
-       "color": "#5d86d6",
-       "d": 0.2,
-       "edges": false,
-       "glow": false,
-       "h": 0.1929,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.2,
-       "x": -0.377,
-       "y": 0.3721,
-       "z": 0.2375
-      },
-      {
-       "color": "#5d86d6",
-       "d": 0.2,
-       "edges": false,
-       "glow": false,
-       "h": 0.1929,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.2,
-       "x": -0.1705,
-       "y": 0.5803,
-       "z": -0.3447
-      },
-      {
-       "color": "#7ea0e4",
-       "d": 0.2,
-       "edges": false,
-       "glow": false,
-       "h": 0.1929,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.2,
-       "x": -0.2148,
-       "y": 0.3354,
-       "z": -0.3967
-      },
-      {
-       "color": "#5d86d6",
-       "d": 0.2,
-       "edges": false,
-       "glow": false,
-       "h": 0.1929,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.2,
-       "x": -0.1496,
-       "y": 0.6554,
-       "z": -0.3129
-      },
-      {
-       "color": "#5d86d6",
-       "d": 0.2,
-       "edges": false,
-       "glow": false,
-       "h": 0.1929,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.2,
-       "x": -0.1508,
-       "y": 0.4475,
-       "z": 0.4024
-      },
-      {
-       "color": "#7ea0e4",
-       "d": 0.2,
-       "edges": false,
-       "glow": false,
-       "h": 0.1929,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.2,
-       "x": -0.4386,
-       "y": 0.405,
-       "z": -0.0267
-      },
-      {
-       "color": "#5d86d6",
-       "d": 0.2,
-       "edges": false,
-       "glow": false,
-       "h": 0.1929,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.2,
-       "x": 0.3517,
-       "y": 0.5481,
-       "z": -0.1859
-      },
-      {
-       "color": "#5d86d6",
-       "d": 0.2,
-       "edges": false,
-       "glow": false,
-       "h": 0.1929,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.2,
-       "x": -0.1597,
-       "y": 0.4981,
-       "z": -0.3834
+       "shape": "loft",
+       "td": 0.054,
+       "tw": 0.054,
+       "tx": 0.0779,
+       "tz": -0.1842,
+       "w": 0.18,
+       "x": 0.0779,
+       "y": 0.4278,
+       "z": -0.1842
       }
      ],
      "room": [
       "garden"
      ],
      "size": [
-      1.5,
-      1.5,
-      1.4
+      0.7,
+      0.7,
+      1.9
      ],
      "surface": false,
      "symbol": [
@@ -38364,14 +38260,15 @@
       }
      ],
      "tags": [
-      "hydrangea",
-      "shrub",
-      "mophead",
-      "summer",
-      "blue"
+      "foxglove",
+      "flower",
+      "biennial",
+      "digitalis",
+      "cottage",
+      "pink"
      ],
      "variant": {
-      "en": "Large (1.5 × 1.4 m)"
+      "en": "Large (0.7 × 1.9 m)"
      },
      "vehicle": false,
      "wall_y": 1.0
@@ -39068,7 +38965,7 @@
    "release": 6,
    "release_note": "Release 6: a new description. The items did not change.",
    "source": "official",
-   "thumbnail": "hydrangea_blue_large",
+   "thumbnail": "foxglove_pink_large",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor-plants"
   },
   {
@@ -47373,313 +47270,6 @@
    "previews": [
     {
      "electric": true,
-     "family": "car_lift",
-     "group": "household",
-     "hole": false,
-     "id": "car_lift_two_post",
-     "mount": "floor",
-     "name": {
-      "en": "Two-post car lift"
-     },
-     "parts": [
-      {
-       "color": "#5b646d",
-       "d": 0.5385,
-       "edges": false,
-       "glow": false,
-       "h": 0.0056,
-       "screen": false,
-       "shape": "box",
-       "w": 0.8824,
-       "x": 0.0,
-       "y": 0.0,
-       "z": 0.0
-      },
-      {
-       "color": "#5b646d",
-       "d": 1.0,
-       "edges": false,
-       "glow": false,
-       "h": 0.0083,
-       "screen": false,
-       "shape": "box",
-       "w": 0.1471,
-       "x": -0.4118,
-       "y": 0.0,
-       "z": 0.0
-      },
-      {
-       "color": "#1f4e9c",
-       "d": 0.4615,
-       "edges": false,
-       "glow": false,
-       "h": 0.9861,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0882,
-       "x": -0.4118,
-       "y": 0.0083,
-       "z": 0.0
-      },
-      {
-       "color": "#5b646d",
-       "d": 0.3846,
-       "edges": false,
-       "glow": false,
-       "h": 0.0083,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0765,
-       "x": -0.4118,
-       "y": 0.9861,
-       "z": 0.0
-      },
-      {
-       "color": "#e8751a",
-       "d": 0.3846,
-       "edges": false,
-       "glow": false,
-       "h": 0.125,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0294,
-       "x": -0.3559,
-       "y": 0.0556,
-       "z": 0.0
-      },
-      {
-       "color": "#5b646d",
-       "d": 0.4615,
-       "edges": false,
-       "glow": false,
-       "h": 0.0333,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0294,
-       "x": -0.3274,
-       "y": 0.0611,
-       "z": -0.2615
-      },
-      {
-       "color": "#5b646d",
-       "d": 0.4615,
-       "edges": false,
-       "glow": false,
-       "h": 0.0333,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0294,
-       "x": -0.3274,
-       "y": 0.0611,
-       "z": 0.2615
-      },
-      {
-       "color": "#1d1f22",
-       "d": 0.0692,
-       "edges": false,
-       "glow": false,
-       "h": 0.0111,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.0265,
-       "x": -0.3274,
-       "y": 0.0944,
-       "z": -0.4615
-      },
-      {
-       "color": "#1d1f22",
-       "d": 0.0692,
-       "edges": false,
-       "glow": false,
-       "h": 0.0111,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.0265,
-       "x": -0.3274,
-       "y": 0.0944,
-       "z": 0.4615
-      },
-      {
-       "color": "#5b646d",
-       "d": 1.0,
-       "edges": false,
-       "glow": false,
-       "h": 0.0083,
-       "screen": false,
-       "shape": "box",
-       "w": 0.1471,
-       "x": 0.4118,
-       "y": 0.0,
-       "z": 0.0
-      },
-      {
-       "color": "#1f4e9c",
-       "d": 0.4615,
-       "edges": false,
-       "glow": false,
-       "h": 0.9861,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0882,
-       "x": 0.4118,
-       "y": 0.0083,
-       "z": 0.0
-      },
-      {
-       "color": "#5b646d",
-       "d": 0.3846,
-       "edges": false,
-       "glow": false,
-       "h": 0.0083,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0765,
-       "x": 0.4118,
-       "y": 0.9861,
-       "z": 0.0
-      },
-      {
-       "color": "#e8751a",
-       "d": 0.3846,
-       "edges": false,
-       "glow": false,
-       "h": 0.125,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0294,
-       "x": 0.3559,
-       "y": 0.0556,
-       "z": 0.0
-      },
-      {
-       "color": "#5b646d",
-       "d": 0.4615,
-       "edges": false,
-       "glow": false,
-       "h": 0.0333,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0294,
-       "x": 0.3274,
-       "y": 0.0611,
-       "z": -0.2615
-      },
-      {
-       "color": "#5b646d",
-       "d": 0.4615,
-       "edges": false,
-       "glow": false,
-       "h": 0.0333,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0294,
-       "x": 0.3274,
-       "y": 0.0611,
-       "z": 0.2615
-      },
-      {
-       "color": "#1d1f22",
-       "d": 0.0692,
-       "edges": false,
-       "glow": false,
-       "h": 0.0111,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.0265,
-       "x": 0.3274,
-       "y": 0.0944,
-       "z": -0.4615
-      },
-      {
-       "color": "#1d1f22",
-       "d": 0.0692,
-       "edges": false,
-       "glow": false,
-       "h": 0.0111,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.0265,
-       "x": 0.3274,
-       "y": 0.0944,
-       "z": 0.4615
-      },
-      {
-       "color": "#34383d",
-       "d": 0.1,
-       "edges": false,
-       "glow": false,
-       "h": 0.1389,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0353,
-       "x": 0.4471,
-       "y": 0.3194,
-       "z": 0.2077
-      },
-      {
-       "bind": {
-        "kind": "blink",
-        "slot": "status"
-       },
-       "color": "#2f8f4e",
-       "d": 0.0154,
-       "edges": false,
-       "glow": false,
-       "h": 0.0083,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.0074,
-       "x": 0.4471,
-       "y": 0.4222,
-       "z": 0.2592
-      },
-      {
-       "color": "#c0392b",
-       "d": 0.0115,
-       "edges": false,
-       "glow": false,
-       "h": 0.0222,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0147,
-       "x": 0.4471,
-       "y": 0.3611,
-       "z": 0.2577
-      }
-     ],
-     "room": [
-      "garage",
-      "workshop",
-      "carport"
-     ],
-     "size": [
-      3.4,
-      1.3,
-      3.6
-     ],
-     "slots": [
-      {
-       "id": "status",
-       "kind": "status",
-       "name": {
-        "en": "Power lamp"
-       }
-      }
-     ],
-     "surface": false,
-     "tags": [
-      "car lift",
-      "garage hoist",
-      "hoist",
-      "mot",
-      "garage equipment",
-      "two post"
-     ],
-     "vehicle": false,
-     "wall_y": 1.0
-    },
-    {
-     "electric": true,
      "family": "air_compressor",
      "group": "appliance",
      "hole": false,
@@ -47885,6 +47475,240 @@
       "tank",
       "pneumatic",
       "50 litre"
+     ],
+     "vehicle": false,
+     "wall_y": 1.0
+    },
+    {
+     "electric": true,
+     "family": "bandsaw",
+     "group": "appliance",
+     "hole": false,
+     "id": "bandsaw",
+     "mount": "floor",
+     "name": {
+      "en": "Bandsaw"
+     },
+     "parts": [
+      {
+       "color": "#34383d",
+       "d": 0.8,
+       "edges": false,
+       "glow": false,
+       "h": 0.4824,
+       "screen": false,
+       "shape": "box",
+       "w": 0.6571,
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.05
+      },
+      {
+       "color": "#5b646d",
+       "d": 0.6667,
+       "edges": false,
+       "glow": false,
+       "h": 0.0176,
+       "screen": false,
+       "shape": "box",
+       "w": 0.5714,
+       "x": 0.0,
+       "y": 0.4824,
+       "z": 0.05
+      },
+      {
+       "axis": "z",
+       "color": "#1f4e9c",
+       "d": 0.3333,
+       "edges": false,
+       "glow": false,
+       "h": 0.2471,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.6,
+       "x": 0.0,
+       "y": 0.2647,
+       "z": -0.1667
+      },
+      {
+       "axis": "z",
+       "color": "#1f4e9c",
+       "d": 0.3333,
+       "edges": false,
+       "glow": false,
+       "h": 0.2471,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.6,
+       "x": 0.0,
+       "y": 0.7471,
+       "z": -0.1667
+      },
+      {
+       "color": "#1f4e9c",
+       "d": 0.3333,
+       "edges": false,
+       "glow": false,
+       "h": 0.4824,
+       "screen": false,
+       "shape": "box",
+       "w": 0.6,
+       "x": 0.0,
+       "y": 0.3882,
+       "z": -0.1667
+      },
+      {
+       "axis": "z",
+       "color": "#e8751a",
+       "d": 0.05,
+       "edges": false,
+       "glow": false,
+       "h": 0.0706,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.1714,
+       "x": 0.0,
+       "y": 0.5941,
+       "z": 0.0167
+      },
+      {
+       "axis": "z",
+       "color": "#5b646d",
+       "d": 0.0417,
+       "edges": "faint",
+       "glow": false,
+       "h": 0.2118,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.5143,
+       "x": 0.0,
+       "y": 0.2824,
+       "z": 0.0167
+      },
+      {
+       "axis": "z",
+       "color": "#5b646d",
+       "d": 0.0417,
+       "edges": "faint",
+       "glow": false,
+       "h": 0.2118,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.5143,
+       "x": 0.0,
+       "y": 0.7647,
+       "z": 0.0167
+      },
+      {
+       "color": "#cfd4d8",
+       "d": 0.0333,
+       "edges": false,
+       "glow": false,
+       "h": 0.4118,
+       "screen": false,
+       "shape": "box",
+       "w": 0.0043,
+       "x": -0.2714,
+       "y": 0.5294,
+       "z": 0.2
+      },
+      {
+       "color": "#8d969e",
+       "d": 0.7,
+       "edges": false,
+       "glow": false,
+       "h": 0.0206,
+       "screen": false,
+       "shape": "box",
+       "w": 0.5714,
+       "x": -0.1714,
+       "y": 0.5294,
+       "z": 0.0833
+      },
+      {
+       "color": "#5b646d",
+       "d": 0.2,
+       "edges": false,
+       "glow": false,
+       "h": 0.0353,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1714,
+       "x": -0.1714,
+       "y": 0.4941,
+       "z": 0.0833
+      },
+      {
+       "color": "#5b646d",
+       "d": 0.05,
+       "edges": false,
+       "glow": false,
+       "h": 0.2529,
+       "screen": false,
+       "shape": "box",
+       "w": 0.0357,
+       "x": -0.2714,
+       "y": 0.55,
+       "z": 0.2
+      },
+      {
+       "color": "#34383d",
+       "d": 0.125,
+       "edges": false,
+       "glow": false,
+       "h": 0.0353,
+       "screen": false,
+       "shape": "box",
+       "w": 0.0786,
+       "x": -0.2714,
+       "y": 0.7941,
+       "z": 0.1667
+      },
+      {
+       "color": "#34383d",
+       "d": 0.4167,
+       "edges": false,
+       "glow": false,
+       "h": 0.1765,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1429,
+       "x": 0.2857,
+       "y": 0.2353,
+       "z": 0.0
+      },
+      {
+       "color": "#c0392b",
+       "d": 0.05,
+       "edges": false,
+       "glow": false,
+       "h": 0.0529,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1,
+       "x": 0.2714,
+       "y": 0.4985,
+       "z": 0.4062
+      }
+     ],
+     "room": [
+      "workshop",
+      "garage",
+      "shed"
+     ],
+     "size": [
+      0.7,
+      0.6,
+      1.7
+     ],
+     "surface": false,
+     "tags": [
+      "band saw",
+      "bandsaw",
+      "saw",
+      "woodworking",
+      "power tool",
+      "metalworking"
      ],
      "vehicle": false,
      "wall_y": 1.0
@@ -49214,7 +49038,7 @@
    "release": 5,
    "release_note": "Release 5: a new description. The items did not change.",
    "source": "official",
-   "thumbnail": "car_lift_two_post",
+   "thumbnail": "air_compressor",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.workshop"
   }
  ],

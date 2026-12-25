@@ -1,5 +1,5 @@
 {
-  "amluto.bedroom": "bunk_bed_with_slide",
+  "amluto.bedroom": "dolls_house_georgian",
   "amluto.celebrations": "bar_cart",
   "amluto.decor": "plant_monstera_large",
   "amluto.devices": "wood_burner",
@@ -10,15 +10,15 @@
   "amluto.hobby": "drum_kit_acoustic",
   "amluto.household": "cat_tree_tall",
   "amluto.ikea-uk": "poang_armchair",
-  "amluto.it": "rack_floor_cabinet_22u",
-  "amluto.kitchen-bath": "range_cooker_1000",
+  "amluto.it": "raspberry_pi_case_5",
+  "amluto.kitchen-bath": "bath_roll_top_1700",
   "amluto.living": "chesterfield_sofa_3_seater",
-  "amluto.makers": "bambu_x1_carbon_3d_printer",
-  "amluto.office": "standing_desk_160",
+  "amluto.makers": "elegoo_mars_5_3d_printer",
+  "amluto.office": "printer_laser_aio",
   "amluto.outdoor": "swing_seat_3",
-  "amluto.outdoor-hardscape": "street_light_victorian_green_300",
-  "amluto.outdoor-plants": "hydrangea_blue_large",
+  "amluto.outdoor-hardscape": "fence_picket_white_90",
+  "amluto.outdoor-plants": "foxglove_pink_large",
   "amluto.unifi": "rack_unifi_udm_pro_max",
   "amluto.valentine": "heart_back_loveseat",
-  "amluto.workshop": "car_lift_two_post"
+  "amluto.workshop": "air_compressor"
 }
