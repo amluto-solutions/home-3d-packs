@@ -7,7 +7,7 @@
   "name": "Slovenščina",
   "publisher": "Amluto Solutions",
   "licence": "MIT",
-  "release": 26,
-  "description": "Slovenščina texts for Home 3D (partial: a text this pack lacks shows in English).",
+  "release": 27,
+  "description": "Slovenian texts for Home 3D.",
   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection)."
 }
