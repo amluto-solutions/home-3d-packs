@@ -1,6 +1,6 @@
 {
  "format": "home3d-pack-list",
- "made": "2026-12-23T19:08:20Z",
+ "made": "2026-12-25T19:12:57Z",
  "packs": [
   {
    "categories": {
@@ -27271,10 +27271,10 @@
    "thumbnail": "air_fryer"
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "Čeština texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Czech texts for Home 3D.",
    "folder": "amluto.lang-cs",
-   "hash": "sha256:574bc4594e7072ff7fb6acc1d3e58ae77b8534255f34d343e92774fb2d15aee0",
+   "hash": "sha256:f0306494c5f730bcb5380eefa0514ae6681de02f68ed29c05340efd651086fa7",
    "id": "amluto.lang-cs",
    "items": 0,
    "kind": "language",
@@ -27282,16 +27282,16 @@
    "licence": "MIT",
    "name": "Čeština",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "Dansk texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Danish texts for Home 3D.",
    "folder": "amluto.lang-da",
-   "hash": "sha256:0818e43327054ccecfc406312c8394032a0d543b8f5f3f9ea15eb9b32088a957",
+   "hash": "sha256:02b27e8e52cac44cb031f4b9b79dc166a377f2b44f0adffefb03ff994f425ea1",
    "id": "amluto.lang-da",
    "items": 0,
    "kind": "language",
@@ -27299,16 +27299,16 @@
    "licence": "MIT",
    "name": "Dansk",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
    "description": "German texts for Home 3D.",
    "folder": "amluto.lang-de",
-   "hash": "sha256:aadde324fdeb3035d0c2ddc225c7199bb75ea4e9b969119f59273a112dd9e29f",
+   "hash": "sha256:ece5da94c7b66a39391080fcc670b3ef9817e266710a22d585f916d9e7968bd8",
    "id": "amluto.lang-de",
    "items": 0,
    "kind": "language",
@@ -27316,16 +27316,16 @@
    "licence": "MIT",
    "name": "Deutsch",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "Español texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Spanish texts for Home 3D.",
    "folder": "amluto.lang-es",
-   "hash": "sha256:9f9435e7f67b2c34267a9da28c8e7b4dbf97f7025c5808250ebc8147494dd04e",
+   "hash": "sha256:0bea6ea7f68af4fbde34644a9f170dc22295bcf62f4464215e2cd8c708c80d58",
    "id": "amluto.lang-es",
    "items": 0,
    "kind": "language",
@@ -27333,16 +27333,16 @@
    "licence": "MIT",
    "name": "Español",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "Suomi texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Finnish texts for Home 3D.",
    "folder": "amluto.lang-fi",
-   "hash": "sha256:25a0f73650faa231f1b9d2913ca96b614dcaab6c342547d52dee5a74aa075e55",
+   "hash": "sha256:155d1c163c7373b0ce865f0aa78e734e61f49620a9403e7a3049f9d6ae7b1015",
    "id": "amluto.lang-fi",
    "items": 0,
    "kind": "language",
@@ -27350,16 +27350,16 @@
    "licence": "MIT",
    "name": "Suomi",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "Français texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "French texts for Home 3D.",
    "folder": "amluto.lang-fr",
-   "hash": "sha256:adbddc79492c9991be988b9212f9b5ff8f4a5b0ecd451548103a906153c42a36",
+   "hash": "sha256:84a0db797fc9fe42e4fa7726df727944712a4751baceaaa211247eb082b19f1c",
    "id": "amluto.lang-fr",
    "items": 0,
    "kind": "language",
@@ -27367,16 +27367,16 @@
    "licence": "MIT",
    "name": "Français",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "Magyar texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Hungarian texts for Home 3D.",
    "folder": "amluto.lang-hu",
-   "hash": "sha256:9914aef63f73343f469fce5e00b3a909625a19ce59d874db055070b894646640",
+   "hash": "sha256:30c00866bd2153d0c21a41e13562e47569b7aba9aad48f9fd4a19af3efd6e628",
    "id": "amluto.lang-hu",
    "items": 0,
    "kind": "language",
@@ -27384,16 +27384,16 @@
    "licence": "MIT",
    "name": "Magyar",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "Italiano texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Italian texts for Home 3D.",
    "folder": "amluto.lang-it",
-   "hash": "sha256:bf279b50dc272b26ca515ea20a88f13db1fa502c51a3d4a5dfb819726189e4b7",
+   "hash": "sha256:480ab8c2d53b1e81c4aaa25fdd2913ad9ebc8211a0c7bd2c0b8f499a90b25426",
    "id": "amluto.lang-it",
    "items": 0,
    "kind": "language",
@@ -27401,16 +27401,16 @@
    "licence": "MIT",
    "name": "Italiano",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "Norsk bokmål texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Norwegian Bokmål texts for Home 3D.",
    "folder": "amluto.lang-nb",
-   "hash": "sha256:59472ff61cd4ec2dfdfbec83875845482ee1928e524ac35a9ac3c7dcc20171c8",
+   "hash": "sha256:1fc9c2b991c3a05dbf8c765c85a825791201265182fe7045e2bc53ce066bee76",
    "id": "amluto.lang-nb",
    "items": 0,
    "kind": "language",
@@ -27418,16 +27418,16 @@
    "licence": "MIT",
    "name": "Norsk bokmål",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "Nederlands texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Dutch texts for Home 3D.",
    "folder": "amluto.lang-nl",
-   "hash": "sha256:1e5023a9594745f0cada1a6f919ef6f099493f13421611a4fbe857db334280bd",
+   "hash": "sha256:9375306e8007b52fe449d7eae87d44665f6a33669829baa0f625163b72b2b005",
    "id": "amluto.lang-nl",
    "items": 0,
    "kind": "language",
@@ -27435,16 +27435,16 @@
    "licence": "MIT",
    "name": "Nederlands",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "Norsk nynorsk texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Norwegian Nynorsk texts for Home 3D.",
    "folder": "amluto.lang-nn",
-   "hash": "sha256:8c6ee88a8bb880a5a9e4c3c26ad389cfe60b3dbe1e22efff6027dc8161cec93d",
+   "hash": "sha256:b0f26181fa13073921463cfc775c0f817ec175411b894e332eaf9f67805faa5e",
    "id": "amluto.lang-nn",
    "items": 0,
    "kind": "language",
@@ -27452,16 +27452,16 @@
    "licence": "MIT",
    "name": "Norsk nynorsk",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "Polski texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Polish texts for Home 3D.",
    "folder": "amluto.lang-pl",
-   "hash": "sha256:a160d2c17b745bccc2a86343937094e65e62b8df5a61cba51402377a4385c92a",
+   "hash": "sha256:ff7da4ec7da74d57ee1ee5c03d7a82e4684482f99c0e12ec44ed611e7652dfd0",
    "id": "amluto.lang-pl",
    "items": 0,
    "kind": "language",
@@ -27469,16 +27469,16 @@
    "licence": "MIT",
    "name": "Polski",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "Português texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Portuguese texts for Home 3D.",
    "folder": "amluto.lang-pt",
-   "hash": "sha256:ed1f948df1a95cf4ea4af1bb2db0b5370baed80590f85004c8e86342aeaa901c",
+   "hash": "sha256:155853e98ec4ed4abf58efa19e4e2de056a686c40edf28299a9719cdc3f5524d",
    "id": "amluto.lang-pt",
    "items": 0,
    "kind": "language",
@@ -27486,16 +27486,16 @@
    "licence": "MIT",
    "name": "Português",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "Română texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Romanian texts for Home 3D.",
    "folder": "amluto.lang-ro",
-   "hash": "sha256:5f5726340b0b50e09b9bfbd9267ae12c4890c2857ceb7c61c87bcd9cf9f68077",
+   "hash": "sha256:c22cdd1deec0e1f978e746dbeefb64ecc6cc745b4da42abcbb55d694bd42c6bc",
    "id": "amluto.lang-ro",
    "items": 0,
    "kind": "language",
@@ -27503,16 +27503,16 @@
    "licence": "MIT",
    "name": "Română",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "Slovenščina texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Slovenian texts for Home 3D.",
    "folder": "amluto.lang-sl",
-   "hash": "sha256:e96274cbe77f897d5f050067eefd7479a30cc2960ac80f84ba324f5992bd86b7",
+   "hash": "sha256:4ea9c36cfd84069b16f2754e48557032d58dc931b3a2e0851f6b227cd2b1067e",
    "id": "amluto.lang-sl",
    "items": 0,
    "kind": "language",
@@ -27520,16 +27520,16 @@
    "licence": "MIT",
    "name": "Slovenščina",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "Svenska texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Swedish texts for Home 3D.",
    "folder": "amluto.lang-sv",
-   "hash": "sha256:5accffad050915fba97e686ef6db86fea0a1575668ce6283c4bc9081f97611ab",
+   "hash": "sha256:f57bf3d3332eab1d3eaae322f71c6419e799e6c6e19b04fc926ec59354b3ff62",
    "id": "amluto.lang-sv",
    "items": 0,
    "kind": "language",
@@ -27537,16 +27537,16 @@
    "licence": "MIT",
    "name": "Svenska",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "中文（简体） texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Simplified Chinese texts for Home 3D.",
    "folder": "amluto.lang-zh",
-   "hash": "sha256:bf66ba691e69d8614141610ebd9132c681e186430be7b0698c0b0e1101703fec",
+   "hash": "sha256:7315dbc0b7f0f5016194732ba5a3ad0efca79add6567e2cf1fa442ff916e9fe4",
    "id": "amluto.lang-zh",
    "items": 0,
    "kind": "language",
@@ -27554,16 +27554,16 @@
    "licence": "MIT",
    "name": "中文（简体）",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
-   "commit": "0722bde443ac2af8468273f34b6ed9dcde410d65",
-   "description": "中文（繁體） texts for Home 3D (partial: a text this pack lacks shows in English).",
+   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "description": "Traditional Chinese texts for Home 3D.",
    "folder": "amluto.lang-zh-hant",
-   "hash": "sha256:677975ab9d0c7cde86ff0209f81383675d7f4590b696c21c5a010875254e933c",
+   "hash": "sha256:33868290c25d93f87ad89db4c0805ee23cf94861ac55eef0b092ed1914cecafc",
    "id": "amluto.lang-zh-hant",
    "items": 0,
    "kind": "language",
@@ -27571,10 +27571,10 @@
    "licence": "MIT",
    "name": "中文（繁體）",
    "publisher": "Amluto Solutions",
-   "release": 26,
+   "release": 27,
    "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5428
+   "texts": 5985
   },
   {
    "categories": {
