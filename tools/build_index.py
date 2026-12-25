@@ -139,6 +139,9 @@ def check_rules(pack: dict[str, Any], source: str, has_licence_text: bool) -> li
 def official_packs(root: Path, packs: ModuleType) -> tuple[list[dict[str, Any]], list[str]]:
     """The entries of the pack folders in this repository, and the problems found."""
     entries, problems = [], []
+    # the item whose picture stands for a pack in the list; a pack that is not in the file shows its first one
+    chosen = root / "tools" / "thumbnails.json"
+    thumbnails = json.loads(chosen.read_text(encoding="utf-8")) if chosen.is_file() else {}
     for folder in sorted(p for p in root.iterdir() if p.is_dir() and not p.name.startswith(".")):
         if not (folder / "pack.json").is_file():
             continue
@@ -156,7 +159,8 @@ def official_packs(root: Path, packs: ModuleType) -> tuple[list[dict[str, Any]],
             if f.is_file()
         )
         problems += check_rules(pack, "official", licence_text)
-        entries.append(entry_of(pack, f"https://github.com/{REPO}/tree/{BRANCH}/{folder.name}", "official"))
+        url = f"https://github.com/{REPO}/tree/{BRANCH}/{folder.name}"
+        entries.append(entry_of(pack, url, "official", thumbnails.get(pack["id"])))
     return entries, problems
 
 
