@@ -1,6 +1,6 @@
 {
  "format": "home3d-pack-list",
- "made": "2026-12-25T19:12:57Z",
+ "made": "2026-12-26T12:09:56Z",
  "packs": [
   {
    "categories": {
@@ -31809,10 +31809,10 @@
    "thumbnail": "bath_roll_top_1700"
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Czech texts for Home 3D.",
    "folder": "amluto.lang-cs",
-   "hash": "sha256:f0306494c5f730bcb5380eefa0514ae6681de02f68ed29c05340efd651086fa7",
+   "hash": "sha256:98639d990ecb5d0dd09081657357230349e76dfb8ae03e1c55a2e9eb0d1d89cc",
    "id": "amluto.lang-cs",
    "items": 0,
    "kind": "language",
@@ -31820,16 +31820,16 @@
    "licence": "MIT",
    "name": "Čeština",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Danish texts for Home 3D.",
    "folder": "amluto.lang-da",
-   "hash": "sha256:02b27e8e52cac44cb031f4b9b79dc166a377f2b44f0adffefb03ff994f425ea1",
+   "hash": "sha256:1c12c394567d342dee9f7fb880da8cca65f284d628e934c9fb7e832a66d33312",
    "id": "amluto.lang-da",
    "items": 0,
    "kind": "language",
@@ -31837,16 +31837,16 @@
    "licence": "MIT",
    "name": "Dansk",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "German texts for Home 3D.",
    "folder": "amluto.lang-de",
-   "hash": "sha256:ece5da94c7b66a39391080fcc670b3ef9817e266710a22d585f916d9e7968bd8",
+   "hash": "sha256:928a94c5538ac69b6a64573bdcb4668628dc343fd45ab4a2c7d3b2c15ec0d319",
    "id": "amluto.lang-de",
    "items": 0,
    "kind": "language",
@@ -31854,16 +31854,16 @@
    "licence": "MIT",
    "name": "Deutsch",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Spanish texts for Home 3D.",
    "folder": "amluto.lang-es",
-   "hash": "sha256:0bea6ea7f68af4fbde34644a9f170dc22295bcf62f4464215e2cd8c708c80d58",
+   "hash": "sha256:148c4c77918b683520cb4933ee0a37af21ed4c02e9c411a0cd9028bdb62dcbb4",
    "id": "amluto.lang-es",
    "items": 0,
    "kind": "language",
@@ -31871,16 +31871,16 @@
    "licence": "MIT",
    "name": "Español",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Finnish texts for Home 3D.",
    "folder": "amluto.lang-fi",
-   "hash": "sha256:155d1c163c7373b0ce865f0aa78e734e61f49620a9403e7a3049f9d6ae7b1015",
+   "hash": "sha256:c94a72beb6ef983cae19c06c57da04cf6a94ce8e65c11d09dc7458c08ba2c1cf",
    "id": "amluto.lang-fi",
    "items": 0,
    "kind": "language",
@@ -31888,16 +31888,16 @@
    "licence": "MIT",
    "name": "Suomi",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "French texts for Home 3D.",
    "folder": "amluto.lang-fr",
-   "hash": "sha256:84a0db797fc9fe42e4fa7726df727944712a4751baceaaa211247eb082b19f1c",
+   "hash": "sha256:0c47ecb1d28c14451d93d89f1cf37ca97963df7cebc5a52bfa9f5eb207d42033",
    "id": "amluto.lang-fr",
    "items": 0,
    "kind": "language",
@@ -31905,16 +31905,16 @@
    "licence": "MIT",
    "name": "Français",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Hungarian texts for Home 3D.",
    "folder": "amluto.lang-hu",
-   "hash": "sha256:30c00866bd2153d0c21a41e13562e47569b7aba9aad48f9fd4a19af3efd6e628",
+   "hash": "sha256:22732b8d4c10ca0155f14156f26f9ded9bcd7ea6e12fe07edcb04ecc9ac0138a",
    "id": "amluto.lang-hu",
    "items": 0,
    "kind": "language",
@@ -31922,16 +31922,16 @@
    "licence": "MIT",
    "name": "Magyar",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Italian texts for Home 3D.",
    "folder": "amluto.lang-it",
-   "hash": "sha256:480ab8c2d53b1e81c4aaa25fdd2913ad9ebc8211a0c7bd2c0b8f499a90b25426",
+   "hash": "sha256:7855b891713c7097217bbcffd7b8c68f5f4e03a7dba59a32aadf1233db984e08",
    "id": "amluto.lang-it",
    "items": 0,
    "kind": "language",
@@ -31939,16 +31939,16 @@
    "licence": "MIT",
    "name": "Italiano",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Norwegian Bokmål texts for Home 3D.",
    "folder": "amluto.lang-nb",
-   "hash": "sha256:1fc9c2b991c3a05dbf8c765c85a825791201265182fe7045e2bc53ce066bee76",
+   "hash": "sha256:9d8ba02393c061c00f288a9def2eaac178e0fad27c29f4abea58320cbc8ed4aa",
    "id": "amluto.lang-nb",
    "items": 0,
    "kind": "language",
@@ -31956,16 +31956,16 @@
    "licence": "MIT",
    "name": "Norsk bokmål",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Dutch texts for Home 3D.",
    "folder": "amluto.lang-nl",
-   "hash": "sha256:9375306e8007b52fe449d7eae87d44665f6a33669829baa0f625163b72b2b005",
+   "hash": "sha256:c45dd9fe58638c1a5c742711f6fd0d4c9c775055cf52719f456c64998c5abb28",
    "id": "amluto.lang-nl",
    "items": 0,
    "kind": "language",
@@ -31973,16 +31973,16 @@
    "licence": "MIT",
    "name": "Nederlands",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Norwegian Nynorsk texts for Home 3D.",
    "folder": "amluto.lang-nn",
-   "hash": "sha256:b0f26181fa13073921463cfc775c0f817ec175411b894e332eaf9f67805faa5e",
+   "hash": "sha256:eb648ad11a5080befe501457b7e0cab80f016f3bc8f7f36cb258b17c671e9dcd",
    "id": "amluto.lang-nn",
    "items": 0,
    "kind": "language",
@@ -31990,16 +31990,16 @@
    "licence": "MIT",
    "name": "Norsk nynorsk",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Polish texts for Home 3D.",
    "folder": "amluto.lang-pl",
-   "hash": "sha256:ff7da4ec7da74d57ee1ee5c03d7a82e4684482f99c0e12ec44ed611e7652dfd0",
+   "hash": "sha256:c6ba31d4d3763e19cf32f1f10602526f1f67ac44c525e7b3a9260ea9542f3168",
    "id": "amluto.lang-pl",
    "items": 0,
    "kind": "language",
@@ -32007,16 +32007,16 @@
    "licence": "MIT",
    "name": "Polski",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Portuguese texts for Home 3D.",
    "folder": "amluto.lang-pt",
-   "hash": "sha256:155853e98ec4ed4abf58efa19e4e2de056a686c40edf28299a9719cdc3f5524d",
+   "hash": "sha256:c72b473140d15fdf32235d60aa325ddc9d2ab42e5d97830b1bc8219c71f87c88",
    "id": "amluto.lang-pt",
    "items": 0,
    "kind": "language",
@@ -32024,16 +32024,16 @@
    "licence": "MIT",
    "name": "Português",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Romanian texts for Home 3D.",
    "folder": "amluto.lang-ro",
-   "hash": "sha256:c22cdd1deec0e1f978e746dbeefb64ecc6cc745b4da42abcbb55d694bd42c6bc",
+   "hash": "sha256:ebfc675bfd6f73bc51cc8636bddcc3f25717e9daa5757012a08c6cd1aee4edbd",
    "id": "amluto.lang-ro",
    "items": 0,
    "kind": "language",
@@ -32041,16 +32041,16 @@
    "licence": "MIT",
    "name": "Română",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Slovenian texts for Home 3D.",
    "folder": "amluto.lang-sl",
-   "hash": "sha256:4ea9c36cfd84069b16f2754e48557032d58dc931b3a2e0851f6b227cd2b1067e",
+   "hash": "sha256:7baa372a501dbd9b291e54b308a12c7617711f259ad025f3118bccfe5cea980f",
    "id": "amluto.lang-sl",
    "items": 0,
    "kind": "language",
@@ -32058,16 +32058,16 @@
    "licence": "MIT",
    "name": "Slovenščina",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Swedish texts for Home 3D.",
    "folder": "amluto.lang-sv",
-   "hash": "sha256:f57bf3d3332eab1d3eaae322f71c6419e799e6c6e19b04fc926ec59354b3ff62",
+   "hash": "sha256:b610911ae00e3013a8dc7fd8669868e2517c716d5e806cb35d70d7c560bf72be",
    "id": "amluto.lang-sv",
    "items": 0,
    "kind": "language",
@@ -32075,16 +32075,16 @@
    "licence": "MIT",
    "name": "Svenska",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Simplified Chinese texts for Home 3D.",
    "folder": "amluto.lang-zh",
-   "hash": "sha256:7315dbc0b7f0f5016194732ba5a3ad0efca79add6567e2cf1fa442ff916e9fe4",
+   "hash": "sha256:cf753767a53ab980cf0108dc24037c4bf0e0726e475fe4913125b9780a043c9e",
    "id": "amluto.lang-zh",
    "items": 0,
    "kind": "language",
@@ -32092,16 +32092,16 @@
    "licence": "MIT",
    "name": "中文（简体）",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
-   "commit": "416e494f1d0da27ac4478b64c2529ad0e85a217a",
+   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
    "description": "Traditional Chinese texts for Home 3D.",
    "folder": "amluto.lang-zh-hant",
-   "hash": "sha256:33868290c25d93f87ad89db4c0805ee23cf94861ac55eef0b092ed1914cecafc",
+   "hash": "sha256:76abf8422d74612e4c9e0aef1c9eca0a4d400d7d2fc89d1add19310c45c253a7",
    "id": "amluto.lang-zh-hant",
    "items": 0,
    "kind": "language",
@@ -32109,10 +32109,10 @@
    "licence": "MIT",
    "name": "中文（繁體）",
    "publisher": "Amluto Solutions",
-   "release": 27,
-   "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection).",
+   "release": 28,
+   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 5985
+   "texts": 6023
   },
   {
    "categories": {
