@@ -91,6 +91,8 @@ Furniture, styles and languages are all welcome. Share them on the site, not wit
 
 1. Make a folder with a `pack.json` and your items, styles or texts. Put it in a public GitHub repository,
    under the MIT licence. [Make a pack](https://packs.home3d.amluto.com/help/authors) shows each step.
+   Home 3D makes the folder for a [style](https://github.com/amluto-solutions/home-3d/blob/main/docs/styles.md) or a
+   [language](https://github.com/amluto-solutions/home-3d/blob/main/docs/languages.md) for you, in about 10 minutes.
 2. Paste its address on [Add your pack](https://packs.home3d.amluto.com/add).
 
 We look at the first pack of every author ourselves, usually within 3 days.

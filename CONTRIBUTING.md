@@ -10,11 +10,13 @@ in it, install it with one button and rate it. This repository takes no packs by
    | Kind | In `pack.json` | Next to it | Guide |
    |---|---|---|---|
    | Furniture | nothing extra | one JSON file for each item | [Packs](https://github.com/amluto-solutions/home-3d/blob/main/docs/packs.md) |
-   | Styles | `"kind": "style"` | `styles.json` with 1 to 40 styles | [Style packs](https://github.com/amluto-solutions/home-3d/blob/main/docs/packs.md#style-packs) |
+   | Styles | `"kind": "style"` | `styles.json` with 1 to 40 styles | [Styles](https://github.com/amluto-solutions/home-3d/blob/main/docs/styles.md) |
    | Language | `"kind": "language"` and `"language": "it"` | `strings.json` with the texts | [Languages](https://github.com/amluto-solutions/home-3d/blob/main/docs/languages.md) |
 
-   The quickest start is a copy of one of our folders, for example [`amluto.style-cozy`](amluto.style-cozy) or
-   [`amluto.lang-it`](amluto.lang-it). Change the `id`, `name` and `publisher`: ids that start with `amluto.` are ours.
+   You need not write a file for a style or a language. Home 3D 2.0.0 makes the folder for you: open **Extensions** and
+   press **Share my styles as a pack** or **Start a language pack**. **Check my pack** in the same place says what to
+   change and lets you try the pack at home. To write the files by hand, start from a
+   [template](https://github.com/amluto-solutions/home-3d/tree/main/templates). Ids that start with `amluto.` are ours.
 2. **Check it.** Run the same check as Home 3D:
 
    ```

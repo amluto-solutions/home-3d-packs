@@ -7,7 +7,7 @@
   "name": "中文（繁體）",
   "publisher": "Amluto Solutions",
   "licence": "MIT",
-  "release": 27,
+  "release": 28,
   "description": "Traditional Chinese texts for Home 3D.",
-  "release_note": "Release 26: texts for Home 3D 2.0.0 (packs that no longer come with Home 3D, a better match after a plan import, messages for a slow connection)."
+  "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings."
 }
