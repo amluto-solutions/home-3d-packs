@@ -1,6 +1,6 @@
 {
  "format": "home3d-pack-list",
- "made": "2026-12-26T12:09:56Z",
+ "made": "2026-12-27T00:24:19Z",
  "packs": [
   {
    "categories": {
@@ -9,10 +9,10 @@
     "storage": 36,
     "table": 1
    },
-   "commit": "1c96f5b3d4f4904b240e52ff745a3e0d946743ba",
+   "commit": "b1bc1727ce686c7dc4d439f3d7e4041e193780e0",
    "description": "Beds, kids' furniture and storage for bedrooms and nurseries, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
    "folder": "amluto.bedroom",
-   "hash": "sha256:2be174905aaa3789be408f45cef1742d357646440ac3da9e5d5a3da5d7c6c7ce",
+   "hash": "sha256:2870e89a5850295e38af5d8f5fcd373f4f594d3c2638e2f709940d562cb099b3",
    "id": "amluto.bedroom",
    "items": 95,
    "kind": "furniture",
@@ -2402,8 +2402,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 11,
-   "release_note": "Release 11: no more loose parts: the pram, pushchair and slide beds. Release 10: the dolls' houses take colours of your own (#677).",
+   "release": 12,
+   "release_note": "Release 12: the cube shelves and the shelf with toy bins have a back. Release 11: no more loose parts: the pram, pushchair and slide beds.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "dolls_house_georgian"
   },
@@ -6556,10 +6556,10 @@
     "tray": 6,
     "vase": 6
    },
-   "commit": "1c96f5b3d4f4904b240e52ff745a3e0d946743ba",
+   "commit": "b1bc1727ce686c7dc4d439f3d7e4041e193780e0",
    "description": "Decoration, frames, candles, vases, trays, cushions, throws and plants, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
    "folder": "amluto.decor",
-   "hash": "sha256:9ad7b27dab330b5d8b877510242db43945eb8adec2efd76f3a209873f9dbe774",
+   "hash": "sha256:55b85af8887e2a3008ee200fe531d979bf9bee5d291f55983f5e587d1f8aa77a",
    "id": "amluto.decor",
    "items": 193,
    "kind": "furniture",
@@ -8294,7 +8294,7 @@
      "parts": [
       {
        "color": "#f4f1ea",
-       "d": 0.85,
+       "d": 0.6,
        "edges": false,
        "glow": false,
        "h": 1.0,
@@ -8303,72 +8303,126 @@
        "w": 1.0,
        "x": 0.0,
        "y": 0.0,
-       "z": 0.0
+       "z": -0.1
       },
       {
-       "color": "#efe1c8",
-       "d": 0.1,
+       "color": "#b89a70",
+       "d": 0.08,
+       "edges": false,
+       "glow": false,
+       "h": 0.94,
+       "screen": false,
+       "shape": "box",
+       "w": 0.94,
+       "x": 0.0,
+       "y": 0.03,
+       "z": -0.43
+      },
+      {
+       "color": "#8f6f48",
+       "d": 0.06,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "box",
+       "w": 0.94,
+       "x": 0.0,
+       "y": 0.475,
+       "z": -0.47
+      },
+      {
+       "color": "#efe7da",
+       "d": 0.26,
        "edges": false,
        "glow": false,
        "h": 0.96,
        "screen": false,
        "shape": "box",
-       "w": 0.96,
+       "w": 0.97,
        "x": 0.0,
        "y": 0.02,
-       "z": 0.4
+       "z": 0.13
       },
       {
-       "color": "#c2573a",
-       "d": 0.1,
+       "color": "#33596b",
+       "d": 0.2,
        "edges": false,
        "glow": false,
-       "h": 0.34,
-       "screen": false,
-       "shape": "box",
-       "w": 0.96,
-       "x": 0.0,
-       "y": 0.02,
-       "z": 0.4375
-      },
-      {
-       "color": "#e8b86a",
-       "d": 0.1,
-       "edges": false,
-       "glow": false,
-       "h": 0.18,
-       "screen": false,
-       "shape": "box",
-       "w": 0.5,
-       "x": -0.12,
-       "y": 0.36,
-       "z": 0.4375
-      },
-      {
-       "color": "#5b3a4a",
-       "d": 0.1,
-       "edges": false,
-       "glow": false,
-       "h": 0.3,
-       "screen": false,
-       "shape": "box",
-       "w": 0.3,
-       "x": 0.22,
-       "y": 0.52,
-       "z": 0.4375
-      },
-      {
-       "color": "#e8b86a",
-       "d": 0.1,
-       "edges": false,
-       "glow": false,
-       "h": 0.1,
+       "h": 0.4,
        "screen": false,
        "shape": "box",
        "w": 0.4,
-       "x": -0.2,
+       "x": -0.23,
+       "y": 0.07,
+       "z": 0.215
+      },
+      {
+       "color": "#d9a441",
+       "d": 0.2,
+       "edges": false,
+       "glow": false,
+       "h": 0.4,
+       "screen": false,
+       "shape": "box",
+       "w": 0.4,
+       "x": 0.23,
+       "y": 0.07,
+       "z": 0.215
+      },
+      {
+       "color": "#b9553c",
+       "d": 0.2,
+       "edges": false,
+       "glow": false,
+       "h": 0.4,
+       "screen": false,
+       "shape": "box",
+       "w": 0.4,
+       "x": -0.23,
+       "y": 0.53,
+       "z": 0.215
+      },
+      {
+       "color": "#7f9c86",
+       "d": 0.2,
+       "edges": false,
+       "glow": false,
+       "h": 0.4,
+       "screen": false,
+       "shape": "box",
+       "w": 0.4,
+       "x": 0.23,
+       "y": 0.53,
+       "z": 0.215
+      },
+      {
+       "axis": "z",
+       "color": "#efe7da",
+       "d": 0.2,
+       "edges": false,
+       "glow": false,
+       "h": 0.26,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.26,
+       "x": -0.23,
        "y": 0.14,
-       "z": 0.4375
+       "z": 0.27
+      },
+      {
+       "axis": "z",
+       "color": "#33596b",
+       "d": 0.2,
+       "edges": false,
+       "glow": false,
+       "h": 0.26,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.26,
+       "x": 0.23,
+       "y": 0.6,
+       "z": 0.27
       }
      ],
      "room": [
@@ -8535,8 +8589,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 10,
-   "release_note": "Release 10: no more loose parts: palms, fiddle leaf figs, vase flowers and hanging baskets. Release 9: a roller blind (#739).",
+   "release": 11,
+   "release_note": "Release 11: every canvas has a picture of its own and a wooden back, and none flickers. Release 10: no more loose parts: palms, vase flowers and hanging baskets.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "plant_monstera_large"
   },
@@ -8548,10 +8602,10 @@
     "media": 8,
     "tech": 20
    },
-   "commit": "1c96f5b3d4f4904b240e52ff745a3e0d946743ba",
+   "commit": "b1bc1727ce686c7dc4d439f3d7e4041e193780e0",
    "description": "Smart-home devices for Home 3D: sensors, switches, thermostats, doorbells, boilers, meters, alarms, smart speakers and radiators, modelled from simple shapes so they can be linked to their Home Assistant entities. Ships with the app and works offline.",
    "folder": "amluto.devices",
-   "hash": "sha256:e756cdc6753c90885f6972abf105e8a8547dce1a574df4ac8aaef42f680eb902",
+   "hash": "sha256:2c0e099c31950041c4070ac4c44de18c2a549e473613a2d0fbe72bba6fe52a83",
    "id": "amluto.devices",
    "items": 238,
    "kind": "furniture",
@@ -9368,8 +9422,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 11,
-   "release_note": "Release 11: no more loose parts: fans, oil radiators, a car charger and gas cylinders. Release 10: dark radiators, oil and water tanks, gas cylinders and the loft MVHR take colours of your own (#677).",
+   "release": 12,
+   "release_note": "Release 12: the plate and the thermostat of the unvented cylinders no longer flicker. Release 11: no more loose parts: fans, oil radiators, a car charger and gas cylinders.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "wood_burner"
   },
@@ -27702,7 +27756,7 @@
     "architecture": 35,
     "bath": 5,
     "bed": 1,
-    "household": 66,
+    "household": 68,
     "pets": 48,
     "seating": 4,
     "stairs": 1,
@@ -27710,12 +27764,12 @@
     "table": 1,
     "tech": 6
    },
-   "commit": "1c96f5b3d4f4904b240e52ff745a3e0d946743ba",
+   "commit": "b1bc1727ce686c7dc4d439f3d7e4041e193780e0",
    "description": "Household items, architecture (stairs, fireplaces and other building features) and pet gear, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
    "folder": "amluto.household",
-   "hash": "sha256:8cf0f22ecbf5a3dc31240538e61049d3a650bdccc987475027192fe32d774c59",
+   "hash": "sha256:441de6be592dcf6a35be654907cf7c2c062f00e600a4d377d2dcb88ed3b432ae",
    "id": "amluto.household",
-   "items": 171,
+   "items": 173,
    "kind": "furniture",
    "licence": "MIT",
    "name": "Household & building",
@@ -29216,8 +29270,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 12,
-   "release_note": "Release 12: no more loose parts: the wheelchair, step ladders, clothes airers and chicken coop. Release 11: wall shelf, shoe rack and an aquarium with a linkable light (#739).",
+   "release": 13,
+   "release_note": "Release 13: towels and washing supplies for a shelf, two coats on the hall tree, a wicker laundry basket. Release 12: no more loose parts: the wheelchair, step ladders and clothes airers.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "cat_tree_tall"
   },
@@ -34902,10 +34956,10 @@
     "sport": 27,
     "vehicle": 241
    },
-   "commit": "1c96f5b3d4f4904b240e52ff745a3e0d946743ba",
+   "commit": "b1bc1727ce686c7dc4d439f3d7e4041e193780e0",
    "description": "Garden furniture, outdoor items, sport kit and vehicles, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
    "folder": "amluto.outdoor",
-   "hash": "sha256:a4736841aaaefbe31d8a8bfb63f30e000b41ee5019fa7026f94b6bd8999d2a60",
+   "hash": "sha256:816c2c417378da7eda84c04fbeef7b2ab2a062355893baf38d7dc9fd20236f1d",
    "id": "amluto.outdoor",
    "items": 441,
    "kind": "furniture",
@@ -37535,8 +37589,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 16,
-   "release_note": "Release 16: no more loose parts: car mirrors and roof rails, motorbikes, bikes, scooters and gym items. Release 15: flower pot, shrub, hedge and sandpit (#739).",
+   "release": 17,
+   "release_note": "Release 17: the gaps in the patio table's top show from afar. Release 16: no more loose parts: car mirrors and roof rails, motorbikes, bikes, scooters and gym items.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "swing_seat_3"
   },
