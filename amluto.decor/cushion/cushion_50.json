@@ -9,6 +9,6 @@
   "variant": {"en": "50 × 50"},
   "mount": "surface",
   "parts": [
-    {"shape": "rbox", "x": 0.0, "z": 0.0, "w": 1.0, "d": 1.0, "y": 0.0, "h": 1.0, "color": "#4f6d7a", "round": 0.5}
+    {"shape": "rbox", "x": 0.0, "z": 0.0, "w": 1.0, "d": 1.0, "y": 0.0, "h": 1.0, "color": "#4f6d7a", "round": 0.5, "finish": "cushion"}
   ]
 }

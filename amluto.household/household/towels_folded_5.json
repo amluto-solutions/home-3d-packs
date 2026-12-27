@@ -1,0 +1,16 @@
+{
+  "id": "towels_folded_5",
+  "name": {"en": "Folded towels"},
+  "size": [0.38, 0.32, 0.3],
+  "group": "household",
+  "room": ["bath", "utility"],
+  "tags": ["towels", "linen", "folded", "stack", "bath towels", "laundry", "airing cupboard"],
+  "mount": "surface",
+  "parts": [
+    {"shape": "rbox", "x": 0.02, "z": 0, "w": 0.94, "d": 0.94, "y": 0.0, "h": 0.2, "color": "#f3f0e8", "finish": "fabric", "round": 0.35},
+    {"shape": "rbox", "x": -0.015, "z": 0, "w": 0.94, "d": 0.94, "y": 0.2, "h": 0.2, "color": "#8fa9b5", "finish": "fabric", "round": 0.35},
+    {"shape": "rbox", "x": 0.01, "z": 0, "w": 0.94, "d": 0.94, "y": 0.4, "h": 0.2, "color": "#f3f0e8", "finish": "fabric", "round": 0.35},
+    {"shape": "rbox", "x": -0.02, "z": 0, "w": 0.94, "d": 0.94, "y": 0.6, "h": 0.2, "color": "#c98f79", "finish": "fabric", "round": 0.35},
+    {"shape": "rbox", "x": 0.015, "z": 0, "w": 0.94, "d": 0.94, "y": 0.8, "h": 0.2, "color": "#dcd3bf", "finish": "fabric", "round": 0.35}
+  ]
+}

@@ -5,7 +5,7 @@
   "name": "Household & building",
   "publisher": "Amluto Solutions",
   "licence": "MIT",
-  "release": 12,
+  "release": 13,
   "description": "Household items, architecture (stairs, fireplaces and other building features) and pet gear, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
-  "release_note": "Release 12: no more loose parts: the wheelchair, step ladders, clothes airers and chicken coop. Release 11: wall shelf, shoe rack and an aquarium with a linkable light (#739)."
+  "release_note": "Release 13: towels and washing supplies for a shelf, two coats on the hall tree, a wicker laundry basket. Release 12: no more loose parts: the wheelchair, step ladders and clothes airers."
 }
