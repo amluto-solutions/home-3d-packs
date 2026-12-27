@@ -1,6 +1,6 @@
 {
  "format": "home3d-pack-list",
- "made": "2026-12-27T11:36:46Z",
+ "made": "2026-12-27T14:01:10Z",
  "packs": [
   {
    "categories": {
@@ -30665,10 +30665,10 @@
     "bath": 67,
     "kitchen": 93
    },
-   "commit": "1c96f5b3d4f4904b240e52ff745a3e0d946743ba",
+   "commit": "44ed6909f270e0a3af52c04c3e5a1a12a9f5118a",
    "description": "Kitchen units, appliances and bathroom fittings, modelled for Home 3D from simple shapes. Appliances can be linked to a switch and a power sensor. Ships with the app and works offline.",
    "folder": "amluto.kitchen-bath",
-   "hash": "sha256:fbda67d7aba15f573c7a6cb602a3e0100e6797607778171be08e7022853a80e7",
+   "hash": "sha256:cbfa0f2062502f520264777651c6bace4f8ee87dff840ea64287917e83e5cae6",
    "id": "amluto.kitchen-bath",
    "items": 264,
    "kind": "furniture",
@@ -31857,8 +31857,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 10,
-   "release_note": "Release 10: no more loose parts: basins, taps, air fryers and the wine rack. Release 9: the enamel bread bin takes a colour of your own (#677).",
+   "release": 11,
+   "release_note": "Release 11: the robot vacuum is one round piece when it drives (#882). Release 10: no more loose parts: basins, taps, air fryers and the wine rack.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "bath_roll_top_1700"
   },
