@@ -1,6 +1,6 @@
 {
  "format": "home3d-pack-list",
- "made": "2026-12-27T00:24:19Z",
+ "made": "2026-12-27T11:36:46Z",
  "packs": [
   {
    "categories": {
@@ -31863,10 +31863,10 @@
    "thumbnail": "bath_roll_top_1700"
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Czech texts for Home 3D.",
    "folder": "amluto.lang-cs",
-   "hash": "sha256:98639d990ecb5d0dd09081657357230349e76dfb8ae03e1c55a2e9eb0d1d89cc",
+   "hash": "sha256:d11888c0d36d45124e3d3fa713d78c27e61dfbf41b89e1f3696b5db5e7062ede",
    "id": "amluto.lang-cs",
    "items": 0,
    "kind": "language",
@@ -31874,16 +31874,16 @@
    "licence": "MIT",
    "name": "Čeština",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Danish texts for Home 3D.",
    "folder": "amluto.lang-da",
-   "hash": "sha256:1c12c394567d342dee9f7fb880da8cca65f284d628e934c9fb7e832a66d33312",
+   "hash": "sha256:d836b2a198b5bf86d5797c13ba70865baa942f885fa05cda7bbf7c764fdb84e2",
    "id": "amluto.lang-da",
    "items": 0,
    "kind": "language",
@@ -31891,16 +31891,16 @@
    "licence": "MIT",
    "name": "Dansk",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "German texts for Home 3D.",
    "folder": "amluto.lang-de",
-   "hash": "sha256:928a94c5538ac69b6a64573bdcb4668628dc343fd45ab4a2c7d3b2c15ec0d319",
+   "hash": "sha256:1f2d2f06fd070891a90b93cecdb0b5cc506ede7769f6421ec619eace831a61ce",
    "id": "amluto.lang-de",
    "items": 0,
    "kind": "language",
@@ -31908,16 +31908,16 @@
    "licence": "MIT",
    "name": "Deutsch",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Spanish texts for Home 3D.",
    "folder": "amluto.lang-es",
-   "hash": "sha256:148c4c77918b683520cb4933ee0a37af21ed4c02e9c411a0cd9028bdb62dcbb4",
+   "hash": "sha256:d0b9541448f18c8b7a67c1172455b06fa7d828d6541ee8309b1e5fada58a0ff2",
    "id": "amluto.lang-es",
    "items": 0,
    "kind": "language",
@@ -31925,16 +31925,16 @@
    "licence": "MIT",
    "name": "Español",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Finnish texts for Home 3D.",
    "folder": "amluto.lang-fi",
-   "hash": "sha256:c94a72beb6ef983cae19c06c57da04cf6a94ce8e65c11d09dc7458c08ba2c1cf",
+   "hash": "sha256:c448fd39c9a8f300774910c4d6403644dd108898392823712e5d1830c9ca2323",
    "id": "amluto.lang-fi",
    "items": 0,
    "kind": "language",
@@ -31942,16 +31942,16 @@
    "licence": "MIT",
    "name": "Suomi",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "French texts for Home 3D.",
    "folder": "amluto.lang-fr",
-   "hash": "sha256:0c47ecb1d28c14451d93d89f1cf37ca97963df7cebc5a52bfa9f5eb207d42033",
+   "hash": "sha256:88ab906d258b8db87d4472f45d884fd0658e5f709b52437e5516698609b8c0f3",
    "id": "amluto.lang-fr",
    "items": 0,
    "kind": "language",
@@ -31959,16 +31959,16 @@
    "licence": "MIT",
    "name": "Français",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Hungarian texts for Home 3D.",
    "folder": "amluto.lang-hu",
-   "hash": "sha256:22732b8d4c10ca0155f14156f26f9ded9bcd7ea6e12fe07edcb04ecc9ac0138a",
+   "hash": "sha256:255dedb1005440c28cd620dd63bf2a4e06bf389a56d838c705795bac66ff3b94",
    "id": "amluto.lang-hu",
    "items": 0,
    "kind": "language",
@@ -31976,16 +31976,16 @@
    "licence": "MIT",
    "name": "Magyar",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Italian texts for Home 3D.",
    "folder": "amluto.lang-it",
-   "hash": "sha256:7855b891713c7097217bbcffd7b8c68f5f4e03a7dba59a32aadf1233db984e08",
+   "hash": "sha256:2bc32ab0989e82d45fec1e99446d8d4a7d6912e1f2497dfae369905c09a43f3d",
    "id": "amluto.lang-it",
    "items": 0,
    "kind": "language",
@@ -31993,16 +31993,16 @@
    "licence": "MIT",
    "name": "Italiano",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Norwegian Bokmål texts for Home 3D.",
    "folder": "amluto.lang-nb",
-   "hash": "sha256:9d8ba02393c061c00f288a9def2eaac178e0fad27c29f4abea58320cbc8ed4aa",
+   "hash": "sha256:ea3e88a3423f955e86161ab83546355489cc4f2389d49f4247476a23662343ef",
    "id": "amluto.lang-nb",
    "items": 0,
    "kind": "language",
@@ -32010,16 +32010,16 @@
    "licence": "MIT",
    "name": "Norsk bokmål",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Dutch texts for Home 3D.",
    "folder": "amluto.lang-nl",
-   "hash": "sha256:c45dd9fe58638c1a5c742711f6fd0d4c9c775055cf52719f456c64998c5abb28",
+   "hash": "sha256:b131d6b24eb0fd2cd2611f12f7512cafa632ba9ad272796f686c4e160900031c",
    "id": "amluto.lang-nl",
    "items": 0,
    "kind": "language",
@@ -32027,16 +32027,16 @@
    "licence": "MIT",
    "name": "Nederlands",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Norwegian Nynorsk texts for Home 3D.",
    "folder": "amluto.lang-nn",
-   "hash": "sha256:eb648ad11a5080befe501457b7e0cab80f016f3bc8f7f36cb258b17c671e9dcd",
+   "hash": "sha256:eaa6dea5d7d866aa2adfaf08021cd32395c1e416c3063d956426b98193009d6a",
    "id": "amluto.lang-nn",
    "items": 0,
    "kind": "language",
@@ -32044,16 +32044,16 @@
    "licence": "MIT",
    "name": "Norsk nynorsk",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Polish texts for Home 3D.",
    "folder": "amluto.lang-pl",
-   "hash": "sha256:c6ba31d4d3763e19cf32f1f10602526f1f67ac44c525e7b3a9260ea9542f3168",
+   "hash": "sha256:cfc7f157100d709c76b53d74018733b16247cf5ca95aef76d909e0d79eadea3e",
    "id": "amluto.lang-pl",
    "items": 0,
    "kind": "language",
@@ -32061,16 +32061,16 @@
    "licence": "MIT",
    "name": "Polski",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Portuguese texts for Home 3D.",
    "folder": "amluto.lang-pt",
-   "hash": "sha256:c72b473140d15fdf32235d60aa325ddc9d2ab42e5d97830b1bc8219c71f87c88",
+   "hash": "sha256:7e7b0a649d9c516024d0a095d928aa2f771c9df4c580ac8421d740021d3a4a53",
    "id": "amluto.lang-pt",
    "items": 0,
    "kind": "language",
@@ -32078,16 +32078,16 @@
    "licence": "MIT",
    "name": "Português",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Romanian texts for Home 3D.",
    "folder": "amluto.lang-ro",
-   "hash": "sha256:ebfc675bfd6f73bc51cc8636bddcc3f25717e9daa5757012a08c6cd1aee4edbd",
+   "hash": "sha256:1b7d99f0edfd4a86fa28b1e6939f998b62df661afb8af15c4d53d1a0a24d6a90",
    "id": "amluto.lang-ro",
    "items": 0,
    "kind": "language",
@@ -32095,16 +32095,16 @@
    "licence": "MIT",
    "name": "Română",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Slovenian texts for Home 3D.",
    "folder": "amluto.lang-sl",
-   "hash": "sha256:7baa372a501dbd9b291e54b308a12c7617711f259ad025f3118bccfe5cea980f",
+   "hash": "sha256:00eb2743594652ab6fc2d52b204a669e7b7eccb863e09c0d94108ddd5a803a40",
    "id": "amluto.lang-sl",
    "items": 0,
    "kind": "language",
@@ -32112,16 +32112,16 @@
    "licence": "MIT",
    "name": "Slovenščina",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Swedish texts for Home 3D.",
    "folder": "amluto.lang-sv",
-   "hash": "sha256:b610911ae00e3013a8dc7fd8669868e2517c716d5e806cb35d70d7c560bf72be",
+   "hash": "sha256:3061274327ea0d33f9ab0fa2e7076500c4e1c046e85e51436082512721c0b640",
    "id": "amluto.lang-sv",
    "items": 0,
    "kind": "language",
@@ -32129,16 +32129,16 @@
    "licence": "MIT",
    "name": "Svenska",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Simplified Chinese texts for Home 3D.",
    "folder": "amluto.lang-zh",
-   "hash": "sha256:cf753767a53ab980cf0108dc24037c4bf0e0726e475fe4913125b9780a043c9e",
+   "hash": "sha256:120c6be6503a372ec4d828f33be88188f92334ad6f0d9dcd97414a7c62c0dc0f",
    "id": "amluto.lang-zh",
    "items": 0,
    "kind": "language",
@@ -32146,16 +32146,16 @@
    "licence": "MIT",
    "name": "中文（简体）",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
-   "commit": "11886bb35181f7045a23b1f1079a931f1660dddc",
+   "commit": "2ec003f547a74ec41af98cf9634a88896e40974b",
    "description": "Traditional Chinese texts for Home 3D.",
    "folder": "amluto.lang-zh-hant",
-   "hash": "sha256:76abf8422d74612e4c9e0aef1c9eca0a4d400d7d2fc89d1add19310c45c253a7",
+   "hash": "sha256:4e545053d1c6c2cdd3d9bcafd843b4e323f6b4c82a551a5f77a730d0d42d98f8",
    "id": "amluto.lang-zh-hant",
    "items": 0,
    "kind": "language",
@@ -32163,10 +32163,10 @@
    "licence": "MIT",
    "name": "中文（繁體）",
    "publisher": "Amluto Solutions",
-   "release": 28,
-   "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings.",
+   "release": 29,
+   "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6023
+   "texts": 6084
   },
   {
    "categories": {
