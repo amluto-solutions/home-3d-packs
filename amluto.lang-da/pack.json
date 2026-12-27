@@ -7,7 +7,7 @@
   "name": "Dansk",
   "publisher": "Amluto Solutions",
   "licence": "MIT",
-  "release": 28,
+  "release": 29,
   "description": "Danish texts for Home 3D.",
-  "release_note": "The newest texts of Home 3D 2.0.0: tiles you arrange yourself, what is on TV, the weather page, your own style, Undo for settings."
+  "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view."
 }
