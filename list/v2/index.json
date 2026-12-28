@@ -1,6 +1,6 @@
 {
  "format": "home3d-pack-list",
- "made": "2026-12-28T21:01:04Z",
+ "made": "2026-12-28T23:40:15Z",
  "packs": [
   {
    "categories": {
@@ -31863,10 +31863,10 @@
    "thumbnail": "bath_roll_top_1700"
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Czech texts for Home 3D.",
    "folder": "amluto.lang-cs",
-   "hash": "sha256:62598d63ec01a90d7b3d08e3ab9cdbbcbb36b98c3b4fb854c80f0bac170070e4",
+   "hash": "sha256:ca0661e15ed520e8147e29679f1af929b859e0868a9ccec4e546dda402a5b46e",
    "id": "amluto.lang-cs",
    "items": 0,
    "kind": "language",
@@ -31874,16 +31874,16 @@
    "licence": "MIT",
    "name": "Čeština",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Danish texts for Home 3D.",
    "folder": "amluto.lang-da",
-   "hash": "sha256:1cb7b897fa7122d774f59943f39d40621db6275346ad2ea1ad3b025ada4dae86",
+   "hash": "sha256:277787841bf576c59f72f3dea6a7595b01d7c8f4cef71793ba8cc6f91a111fa6",
    "id": "amluto.lang-da",
    "items": 0,
    "kind": "language",
@@ -31891,16 +31891,16 @@
    "licence": "MIT",
    "name": "Dansk",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "German texts for Home 3D.",
    "folder": "amluto.lang-de",
-   "hash": "sha256:9dd2d8c1920ada080fba4ff65051466810d548484dc525e4047289ad7e317b8f",
+   "hash": "sha256:ca0dc61e7a0e5e93e255661551dcfbed6162eea427aaecd18190b6ac0972aee1",
    "id": "amluto.lang-de",
    "items": 0,
    "kind": "language",
@@ -31908,16 +31908,16 @@
    "licence": "MIT",
    "name": "Deutsch",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Spanish texts for Home 3D.",
    "folder": "amluto.lang-es",
-   "hash": "sha256:a254de6b27e76b25c716e479d874edd4c876cda76e83ae388a0677cacd151a09",
+   "hash": "sha256:fce4db5fe2287b9a8f50cd77f01ec2dd1da5de095d9c5f28b767e42b2e2149a3",
    "id": "amluto.lang-es",
    "items": 0,
    "kind": "language",
@@ -31925,16 +31925,16 @@
    "licence": "MIT",
    "name": "Español",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Finnish texts for Home 3D.",
    "folder": "amluto.lang-fi",
-   "hash": "sha256:47383736b5e51b435c3b927cc3c6dfa6eb92b3e3733a3c65a04b26090bbb6946",
+   "hash": "sha256:56e1137b1bf6ad6493342b3dc275e68c43bb444b89bdf0357772eb7e4d18b63f",
    "id": "amluto.lang-fi",
    "items": 0,
    "kind": "language",
@@ -31942,16 +31942,16 @@
    "licence": "MIT",
    "name": "Suomi",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "French texts for Home 3D.",
    "folder": "amluto.lang-fr",
-   "hash": "sha256:6f86d5838688d05c80e591b47e87d7f89e4204549b3f3693306c35f5f815e592",
+   "hash": "sha256:e8e7c3f4c4f8a6b6d50fd58109988bcafb8a5fb2532e4014a9839d7a8b9ba989",
    "id": "amluto.lang-fr",
    "items": 0,
    "kind": "language",
@@ -31959,16 +31959,16 @@
    "licence": "MIT",
    "name": "Français",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Hungarian texts for Home 3D.",
    "folder": "amluto.lang-hu",
-   "hash": "sha256:27f1b77b0bb12c5e20a39985b7b4495980373dd6258b88702714f465bdc49a09",
+   "hash": "sha256:389368340fbc87c4a891d422c0a36f81c7dc6895bf47c4e268f889c4fda29c94",
    "id": "amluto.lang-hu",
    "items": 0,
    "kind": "language",
@@ -31976,16 +31976,16 @@
    "licence": "MIT",
    "name": "Magyar",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Italian texts for Home 3D.",
    "folder": "amluto.lang-it",
-   "hash": "sha256:c878d04a4258d7c0daa9bff490b6b9ed54c2a7a0fc3da908d0a501447cf595e1",
+   "hash": "sha256:c2b07250e7b83490ece511aac9cb10acf49e55ff0c76025a3eb8a20557647f3c",
    "id": "amluto.lang-it",
    "items": 0,
    "kind": "language",
@@ -31993,16 +31993,16 @@
    "licence": "MIT",
    "name": "Italiano",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Norwegian Bokmål texts for Home 3D.",
    "folder": "amluto.lang-nb",
-   "hash": "sha256:993864ff9b9af32fa5b5610cbdf988ec82fb38cbbfec44290477b8fcdf676d0b",
+   "hash": "sha256:902da50038ba62963a5904ad840135693879e036428900bcf97c9534ea096764",
    "id": "amluto.lang-nb",
    "items": 0,
    "kind": "language",
@@ -32010,16 +32010,16 @@
    "licence": "MIT",
    "name": "Norsk bokmål",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Dutch texts for Home 3D.",
    "folder": "amluto.lang-nl",
-   "hash": "sha256:ff6c29a83f7f9c2efa39d9c03946063af11182e2d79c87d901123bf9ae154b2a",
+   "hash": "sha256:7f999975fac2670eb4a859837dd437b1ab7fbd17294b40a28342989c817c0ed8",
    "id": "amluto.lang-nl",
    "items": 0,
    "kind": "language",
@@ -32027,16 +32027,16 @@
    "licence": "MIT",
    "name": "Nederlands",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Norwegian Nynorsk texts for Home 3D.",
    "folder": "amluto.lang-nn",
-   "hash": "sha256:a10a1537dd57acedab3a6de811e6a01b657829913b744512753f12068e239f74",
+   "hash": "sha256:ed14e125dcc669a5efd7295b258775ff1d5ca8b69416fe063db6f57c03f9e201",
    "id": "amluto.lang-nn",
    "items": 0,
    "kind": "language",
@@ -32044,16 +32044,16 @@
    "licence": "MIT",
    "name": "Norsk nynorsk",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Polish texts for Home 3D.",
    "folder": "amluto.lang-pl",
-   "hash": "sha256:72ecd60fddf17e443669f7f68c51e1bc9b85bdbbe8bd7d22522d31e3e52ff144",
+   "hash": "sha256:3e03246667e1ef2bf77af1c09bc09504d82cc1fef32f5e8f2d6f3b89d9ed43d7",
    "id": "amluto.lang-pl",
    "items": 0,
    "kind": "language",
@@ -32061,16 +32061,16 @@
    "licence": "MIT",
    "name": "Polski",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Portuguese texts for Home 3D.",
    "folder": "amluto.lang-pt",
-   "hash": "sha256:2b6e368137bfb47329f03cb90657b70a06cebc8d29cdf372ff43cecd66f3bdf5",
+   "hash": "sha256:4f1f417b46e77aa80feb1d01e4e4f8d5938b31aa7e6b661cbdb9d39e6667fc28",
    "id": "amluto.lang-pt",
    "items": 0,
    "kind": "language",
@@ -32078,16 +32078,16 @@
    "licence": "MIT",
    "name": "Português",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Romanian texts for Home 3D.",
    "folder": "amluto.lang-ro",
-   "hash": "sha256:dccf0a4054add82fcf916abc5c4c05ca194db1aaeb0c6c40015d184d8ede2bae",
+   "hash": "sha256:cd9a1397493cd3a7729028f2b942cf296caf8cf8fba5d42f7b0ca00f6cfae6ba",
    "id": "amluto.lang-ro",
    "items": 0,
    "kind": "language",
@@ -32095,16 +32095,16 @@
    "licence": "MIT",
    "name": "Română",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Slovenian texts for Home 3D.",
    "folder": "amluto.lang-sl",
-   "hash": "sha256:6e1d195b29e120ad8926d7d4ae5139f02eafe307cfab62e701509153456b4edd",
+   "hash": "sha256:85c4463ba379fe27c993f56eab0e763013006ff11bae5760b424e890b944f2d2",
    "id": "amluto.lang-sl",
    "items": 0,
    "kind": "language",
@@ -32112,16 +32112,16 @@
    "licence": "MIT",
    "name": "Slovenščina",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Swedish texts for Home 3D.",
    "folder": "amluto.lang-sv",
-   "hash": "sha256:2fdb8712e8cfecd154897aca9e3f4884ca6df555a44a1783747c58b292a1d8b2",
+   "hash": "sha256:cc8ff0ef950e7c6b53e5af9ad30b24f14581b06b33be0c816bd9117dea8f9eb4",
    "id": "amluto.lang-sv",
    "items": 0,
    "kind": "language",
@@ -32129,16 +32129,16 @@
    "licence": "MIT",
    "name": "Svenska",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Simplified Chinese texts for Home 3D.",
    "folder": "amluto.lang-zh",
-   "hash": "sha256:03403e5034a728bf6153b4f78aac29d575a8d62940045b0031f92255b48be495",
+   "hash": "sha256:8cec29c878fa4b5ae9ef331f8a459da62c25e0e2274de38652f5bb7bec5040a4",
    "id": "amluto.lang-zh",
    "items": 0,
    "kind": "language",
@@ -32146,16 +32146,16 @@
    "licence": "MIT",
    "name": "中文（简体）",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
-   "commit": "18ff4f441c483c6033f57b57576aaabe47139ea5",
+   "commit": "1d553a703610922f971370411ce57ba4c11d908a",
    "description": "Traditional Chinese texts for Home 3D.",
    "folder": "amluto.lang-zh-hant",
-   "hash": "sha256:a65afc3264836028dfecd9def3d79fdfbe29fb39f9a795e9d7b5391e58c787b1",
+   "hash": "sha256:7215d0131383820934135e44d5a1a3207ac909da0d18274e28c3424b40bb1c68",
    "id": "amluto.lang-zh-hant",
    "items": 0,
    "kind": "language",
@@ -32163,10 +32163,10 @@
    "licence": "MIT",
    "name": "中文（繁體）",
    "publisher": "Amluto Solutions",
-   "release": 32,
-   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
+   "release": 33,
+   "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6207
+   "texts": 6211
   },
   {
    "categories": {
