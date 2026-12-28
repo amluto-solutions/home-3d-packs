@@ -1,6 +1,6 @@
 {
  "format": "home3d-pack-list",
- "made": "2026-12-28T01:59:44Z",
+ "made": "2026-12-28T12:11:57Z",
  "packs": [
   {
    "categories": {
@@ -31863,10 +31863,10 @@
    "thumbnail": "bath_roll_top_1700"
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Czech texts for Home 3D.",
    "folder": "amluto.lang-cs",
-   "hash": "sha256:fc75d08be3a51ecbc05aa7bac04f79244c07a3c0ad7813e80cb8a3c43ada7cdd",
+   "hash": "sha256:d46125bffcb6d516b2119788f34b2843340734faaa13e0c8b378b643ef5a35e9",
    "id": "amluto.lang-cs",
    "items": 0,
    "kind": "language",
@@ -31874,16 +31874,16 @@
    "licence": "MIT",
    "name": "Čeština",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Danish texts for Home 3D.",
    "folder": "amluto.lang-da",
-   "hash": "sha256:553616c2571e3cbe7449316467f70d7b12b2ee8eed3a612f4ab9c677de620be2",
+   "hash": "sha256:a662a58c1baf007dfeede350de914c1e965ff61048d34465f51475e242d9e408",
    "id": "amluto.lang-da",
    "items": 0,
    "kind": "language",
@@ -31891,16 +31891,16 @@
    "licence": "MIT",
    "name": "Dansk",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "German texts for Home 3D.",
    "folder": "amluto.lang-de",
-   "hash": "sha256:617f2ec4da72c82b09d34d16bce930de0bb00508f52a2cff031dd111aa6757e8",
+   "hash": "sha256:3fad3abce0804d76145fa916650b55169634fe80a37c734c10eaa405c7ffcd5a",
    "id": "amluto.lang-de",
    "items": 0,
    "kind": "language",
@@ -31908,16 +31908,16 @@
    "licence": "MIT",
    "name": "Deutsch",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Spanish texts for Home 3D.",
    "folder": "amluto.lang-es",
-   "hash": "sha256:f7224c2eaec49de92ce8cc21455b33751f584aa2f99e7cb22f16ea1041e40ea0",
+   "hash": "sha256:6caae0821e45163592ab36d97f1dc0f7acd4cf00859a2f89bccae598eba56acd",
    "id": "amluto.lang-es",
    "items": 0,
    "kind": "language",
@@ -31925,16 +31925,16 @@
    "licence": "MIT",
    "name": "Español",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Finnish texts for Home 3D.",
    "folder": "amluto.lang-fi",
-   "hash": "sha256:c628805b7029b730dc6ef117b74615a7c4d3dfaffa9c2eb656b30786530a1129",
+   "hash": "sha256:d71185d8e317d03d2d7b52ab08d152db1a8efcda34a41f0ab60d4632c3cdac5d",
    "id": "amluto.lang-fi",
    "items": 0,
    "kind": "language",
@@ -31942,16 +31942,16 @@
    "licence": "MIT",
    "name": "Suomi",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "French texts for Home 3D.",
    "folder": "amluto.lang-fr",
-   "hash": "sha256:effd9852c449df16b9bc5b2c391f6ca21f387950804c16de92eec35c138896dc",
+   "hash": "sha256:56c8cb40c8d23f298ee396195c8168963ae9541a2a29e93265d3fec168b16253",
    "id": "amluto.lang-fr",
    "items": 0,
    "kind": "language",
@@ -31959,16 +31959,16 @@
    "licence": "MIT",
    "name": "Français",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Hungarian texts for Home 3D.",
    "folder": "amluto.lang-hu",
-   "hash": "sha256:c0ac988124d0fe6595b3f0fb0a58b37c0b7d47d3222aa8ea27a041413349b119",
+   "hash": "sha256:79a662edd9e5ac2a03f633cc996dd19ee05cbfcf58d7a72d9fc7456d2b75ecb8",
    "id": "amluto.lang-hu",
    "items": 0,
    "kind": "language",
@@ -31976,16 +31976,16 @@
    "licence": "MIT",
    "name": "Magyar",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Italian texts for Home 3D.",
    "folder": "amluto.lang-it",
-   "hash": "sha256:50e7d1315fb371a38916cc08a156891fd08c1694b95369ac80e5a94f5819dbb9",
+   "hash": "sha256:f73413557f08ccac80d13c7458316b78bd286f7ec112c2a39c06448353d2ee1d",
    "id": "amluto.lang-it",
    "items": 0,
    "kind": "language",
@@ -31993,16 +31993,16 @@
    "licence": "MIT",
    "name": "Italiano",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Norwegian Bokmål texts for Home 3D.",
    "folder": "amluto.lang-nb",
-   "hash": "sha256:4c0201384f4f29b857cecf1e8d51241fe962dd66d96bab283fd5f64cb8d0bdad",
+   "hash": "sha256:dd4c9ba1e848ce37840a2c89991c359a31a589cd61f3b5894f10a4dc1bd3d321",
    "id": "amluto.lang-nb",
    "items": 0,
    "kind": "language",
@@ -32010,16 +32010,16 @@
    "licence": "MIT",
    "name": "Norsk bokmål",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Dutch texts for Home 3D.",
    "folder": "amluto.lang-nl",
-   "hash": "sha256:fefd56523d6583845a1750edf96eb87d9bcc11470f36bb2a044acc4bb7355ac2",
+   "hash": "sha256:16591f6675ac3bc2c0bc2f1c31dcabacbe5a945411edeeb0ff52eb65a12bf026",
    "id": "amluto.lang-nl",
    "items": 0,
    "kind": "language",
@@ -32027,16 +32027,16 @@
    "licence": "MIT",
    "name": "Nederlands",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Norwegian Nynorsk texts for Home 3D.",
    "folder": "amluto.lang-nn",
-   "hash": "sha256:635a2e834a20ba3202dccd4424f2216ba6c968d3a1a2026a7985b478b37d2b46",
+   "hash": "sha256:43c6de18e1a1cc9b0be556263a2fe76d504c9fb40403e3083d9e7d5df0d0aae3",
    "id": "amluto.lang-nn",
    "items": 0,
    "kind": "language",
@@ -32044,16 +32044,16 @@
    "licence": "MIT",
    "name": "Norsk nynorsk",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Polish texts for Home 3D.",
    "folder": "amluto.lang-pl",
-   "hash": "sha256:0f68104f3d36afe9de84506640f6d32b9234a1d08ba5351876a6fa7dbf78b064",
+   "hash": "sha256:795c8fc04bc894e8673f4958ac8e6f1a3acce80f53b06cd22b571d52262896ea",
    "id": "amluto.lang-pl",
    "items": 0,
    "kind": "language",
@@ -32061,16 +32061,16 @@
    "licence": "MIT",
    "name": "Polski",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Portuguese texts for Home 3D.",
    "folder": "amluto.lang-pt",
-   "hash": "sha256:e25c2ff6c1374853d1f5f7736da300d7d909a0e9403049ec719ade60bc7b9771",
+   "hash": "sha256:2176354d0ba229712f62791eaf6899cbc6e6212872af60f3506149a44b536e16",
    "id": "amluto.lang-pt",
    "items": 0,
    "kind": "language",
@@ -32078,16 +32078,16 @@
    "licence": "MIT",
    "name": "Português",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Romanian texts for Home 3D.",
    "folder": "amluto.lang-ro",
-   "hash": "sha256:8ac06d03362a39eb0f7d1a3c467991b9cf86cd1dba6714ece20c3292bc1cf3d1",
+   "hash": "sha256:e2ceebc73bc1889a26223c52f451d1d280b2b8293555a283d67af7ff78ebaf58",
    "id": "amluto.lang-ro",
    "items": 0,
    "kind": "language",
@@ -32095,16 +32095,16 @@
    "licence": "MIT",
    "name": "Română",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Slovenian texts for Home 3D.",
    "folder": "amluto.lang-sl",
-   "hash": "sha256:03938459a167c15fdad569ec95cdf8d90cced8d743440b2fb1ca94000132d61a",
+   "hash": "sha256:55d611273904f00b8904f791094324a582b13ba7c7d65a4fe2d4a9a960d936e9",
    "id": "amluto.lang-sl",
    "items": 0,
    "kind": "language",
@@ -32112,16 +32112,16 @@
    "licence": "MIT",
    "name": "Slovenščina",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Swedish texts for Home 3D.",
    "folder": "amluto.lang-sv",
-   "hash": "sha256:f5cc9ce9d964912b0c81b66dea548ce418a300ec4a04c6fcd45eafc2b95fbebd",
+   "hash": "sha256:2595753f75a8bae44cbcfbdc2d4ab43ad99cf2aa4bf8523af109b2973e05dd30",
    "id": "amluto.lang-sv",
    "items": 0,
    "kind": "language",
@@ -32129,16 +32129,16 @@
    "licence": "MIT",
    "name": "Svenska",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Simplified Chinese texts for Home 3D.",
    "folder": "amluto.lang-zh",
-   "hash": "sha256:51de9fb3c3a6d64e730d2932e6ca4e98ad4d278400acd0520b9d4ce66670291f",
+   "hash": "sha256:abe1bbfc98652c1adba58e92eb68dbf36a9e3e24abc55cf1e8cee7e00f9a8c68",
    "id": "amluto.lang-zh",
    "items": 0,
    "kind": "language",
@@ -32146,16 +32146,16 @@
    "licence": "MIT",
    "name": "中文（简体）",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
-   "commit": "88faaed9cb8b0346756ace6e5bb7d4274e75eb28",
+   "commit": "a5c401697f0f0cb5726ad8a3ba8141b2cf0d975e",
    "description": "Traditional Chinese texts for Home 3D.",
    "folder": "amluto.lang-zh-hant",
-   "hash": "sha256:9babf1924fdd1ffb8e804ec6909736a913a2d3c8fe4576feff783ede5c861f23",
+   "hash": "sha256:b050dbb2457a35106cfe0300b6d9cef0fb71ee29bbe432f9a5d6022bf50af224",
    "id": "amluto.lang-zh-hant",
    "items": 0,
    "kind": "language",
@@ -32163,10 +32163,10 @@
    "licence": "MIT",
    "name": "中文（繁體）",
    "publisher": "Amluto Solutions",
-   "release": 30,
-   "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch.",
+   "release": 31,
+   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6093
+   "texts": 6166
   },
   {
    "categories": {
