@@ -7,7 +7,7 @@
   "name": "Español",
   "publisher": "Amluto Solutions",
   "licence": "MIT",
-  "release": 30,
+  "release": 31,
   "description": "Spanish texts for Home 3D.",
-  "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch."
+  "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house."
 }
