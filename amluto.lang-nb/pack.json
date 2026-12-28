@@ -7,7 +7,7 @@
   "name": "Norsk bokmål",
   "publisher": "Amluto Solutions",
   "licence": "MIT",
-  "release": 29,
+  "release": 30,
   "description": "Norwegian Bokmål texts for Home 3D.",
-  "release_note": "The newest texts of Home 3D 2.1.0: the power flow with circuits and boards, and tiles that switch the 3D view."
+  "release_note": "The newest texts of Home 3D 2.3.0: a room that asks before its lights switch."
 }
