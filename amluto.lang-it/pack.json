@@ -7,7 +7,7 @@
   "name": "Italiano",
   "publisher": "Amluto Solutions",
   "licence": "MIT",
-  "release": 32,
+  "release": 33,
   "description": "Italian texts for Home 3D.",
-  "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades."
+  "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style."
 }
