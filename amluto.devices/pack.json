@@ -5,7 +5,7 @@
   "name": "Smart-home devices",
   "publisher": "Amluto Solutions",
   "licence": "MIT",
-  "release": 12,
+  "release": 13,
   "description": "Smart-home devices for Home 3D: sensors, switches, thermostats, doorbells, boilers, meters, alarms, smart speakers and radiators, modelled from simple shapes so they can be linked to their Home Assistant entities. Ships with the app and works offline.",
-  "release_note": "Release 12: the plate and the thermostat of the unvented cylinders no longer flicker. Release 11: no more loose parts: fans, oil radiators, a car charger and gas cylinders."
+  "release_note": "Release 13: the unvented cylinders take colours of your own. Release 12: the plate and the thermostat of the unvented cylinders no longer flicker."
 }

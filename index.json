@@ -9412,8 +9412,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 12,
-   "release_note": "Release 12: the plate and the thermostat of the unvented cylinders no longer flicker. Release 11: no more loose parts: fans, oil radiators, a car charger and gas cylinders.",
+   "release": 13,
+   "release_note": "Release 13: the unvented cylinders take colours of your own. Release 12: the plate and the thermostat of the unvented cylinders no longer flicker.",
    "source": "official",
    "thumbnail": "wood_burner",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.devices"
@@ -31844,10 +31844,10 @@
    "licence": "MIT",
    "name": "Čeština",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-cs"
   },
   {
@@ -31859,10 +31859,10 @@
    "licence": "MIT",
    "name": "Dansk",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-da"
   },
   {
@@ -31874,10 +31874,10 @@
    "licence": "MIT",
    "name": "Deutsch",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-de"
   },
   {
@@ -31889,10 +31889,10 @@
    "licence": "MIT",
    "name": "Español",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-es"
   },
   {
@@ -31904,10 +31904,10 @@
    "licence": "MIT",
    "name": "Suomi",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-fi"
   },
   {
@@ -31919,10 +31919,10 @@
    "licence": "MIT",
    "name": "Français",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-fr"
   },
   {
@@ -31934,10 +31934,10 @@
    "licence": "MIT",
    "name": "Magyar",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-hu"
   },
   {
@@ -31949,10 +31949,10 @@
    "licence": "MIT",
    "name": "Italiano",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-it"
   },
   {
@@ -31964,10 +31964,10 @@
    "licence": "MIT",
    "name": "Norsk bokmål",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-nb"
   },
   {
@@ -31979,10 +31979,10 @@
    "licence": "MIT",
    "name": "Nederlands",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-nl"
   },
   {
@@ -31994,10 +31994,10 @@
    "licence": "MIT",
    "name": "Norsk nynorsk",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-nn"
   },
   {
@@ -32009,10 +32009,10 @@
    "licence": "MIT",
    "name": "Polski",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-pl"
   },
   {
@@ -32024,10 +32024,10 @@
    "licence": "MIT",
    "name": "Português",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-pt"
   },
   {
@@ -32039,10 +32039,10 @@
    "licence": "MIT",
    "name": "Română",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-ro"
   },
   {
@@ -32054,10 +32054,10 @@
    "licence": "MIT",
    "name": "Slovenščina",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-sl"
   },
   {
@@ -32069,10 +32069,10 @@
    "licence": "MIT",
    "name": "Svenska",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-sv"
   },
   {
@@ -32084,10 +32084,10 @@
    "licence": "MIT",
    "name": "中文（简体）",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-zh"
   },
   {
@@ -32099,10 +32099,10 @@
    "licence": "MIT",
    "name": "中文（繁體）",
    "publisher": "Amluto Solutions",
-   "release": 31,
-   "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house.",
+   "release": 32,
+   "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades.",
    "source": "official",
-   "texts": 6166,
+   "texts": 6207,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-zh-hant"
   },
   {
@@ -34882,14 +34882,14 @@
    "categories": {
     "heating": 2,
     "kids": 3,
-    "outdoor": 167,
+    "outdoor": 168,
     "pets": 1,
     "sport": 27,
     "vehicle": 241
    },
    "description": "Garden furniture, outdoor items, sport kit and vehicles, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
    "id": "amluto.outdoor",
-   "items": 441,
+   "items": 442,
    "kind": "furniture",
    "licence": "MIT",
    "name": "Garden & outdoor",
@@ -37517,8 +37517,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 17,
-   "release_note": "Release 17: the gaps in the patio table's top show from afar. Release 16: no more loose parts: car mirrors and roof rails, motorbikes, bikes, scooters and gym items.",
+   "release": 18,
+   "release_note": "Release 18: a potting bench with a stone top and shelves, and a new look for the portable pizza oven (#924).",
    "source": "official",
    "thumbnail": "swing_seat_3",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor"
@@ -37922,6 +37922,7 @@
        "color": "#2c2e30",
        "d": 1.0,
        "edges": false,
+       "finish": "dark",
        "glow": false,
        "h": 1.0,
        "screen": false,
@@ -37935,6 +37936,7 @@
        "color": "#5a5d60",
        "d": 0.8667,
        "edges": false,
+       "finish": "metal",
        "glow": false,
        "h": 0.1333,
        "screen": false,
@@ -37948,6 +37950,7 @@
        "color": "#5a5d60",
        "d": 0.8667,
        "edges": false,
+       "finish": "metal",
        "glow": false,
        "h": 0.1333,
        "screen": false,
@@ -37961,6 +37964,7 @@
        "color": "#5a5d60",
        "d": 0.8667,
        "edges": false,
+       "finish": "metal",
        "glow": false,
        "h": 0.1333,
        "screen": false,
@@ -37974,6 +37978,7 @@
        "color": "#5a5d60",
        "d": 0.8667,
        "edges": false,
+       "finish": "metal",
        "glow": false,
        "h": 0.1333,
        "screen": false,
@@ -37987,6 +37992,7 @@
        "color": "#5a5d60",
        "d": 0.8667,
        "edges": false,
+       "finish": "metal",
        "glow": false,
        "h": 0.1333,
        "screen": false,
@@ -38133,8 +38139,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 5,
-   "release_note": "Release 5: a new description. The items did not change.",
+   "release": 6,
+   "release_note": "Release 6: the grid of a drain gully takes a colour of your own. Release 5: a new description.",
    "source": "official",
    "thumbnail": "fence_picket_white_90",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor-hardscape"

@@ -1,0 +1,41 @@
+{
+  "id": "potting_bench",
+  "name": {"en": "Potting bench"},
+  "size": [1.3, 0.5, 0.9],
+  "group": "outdoor",
+  "room": ["garden", "conservatory", "garage"],
+  "tags": ["potting bench", "potting table", "garden work bench", "pizza oven table", "stone top", "granite", "shelf", "outdoor kitchen", "shed", "planting"],
+  "family": "potting_bench",
+  "variant": {"en": "Stone top, 130 cm"},
+  "surface": true,
+  "role_names": {"body": "frame", "accent": "top"},
+  "parts": [
+    {"shape": "box", "x": -0.4596, "z": 0.405, "w": 0.0423, "d": 0.11, "y": 0, "h": 0.9611, "color": "#8b9a86", "finish": "body", "fix": "wd"},
+    {"shape": "box", "x": -0.4596, "z": -0.445, "w": 0.0423, "d": 0.11, "y": 0, "h": 0.9611, "color": "#8b9a86", "finish": "body", "fix": "wd"},
+    {"shape": "box", "x": -0.4596, "z": -0.02, "w": 0.0169, "d": 0.74, "y": 0.8722, "h": 0.0889, "color": "#8b9a86", "finish": "body", "fix": "w"},
+    {"shape": "box", "x": -0.4596, "z": -0.02, "w": 0.0231, "d": 0.74, "y": 0.1556, "h": 0.0444, "color": "#8b9a86", "finish": "body", "fix": "wh"},
+    {"shape": "box", "x": 0.4596, "z": 0.405, "w": 0.0423, "d": 0.11, "y": 0, "h": 0.9611, "color": "#8b9a86", "finish": "body", "fix": "wd"},
+    {"shape": "box", "x": 0.4596, "z": -0.445, "w": 0.0423, "d": 0.11, "y": 0, "h": 0.9611, "color": "#8b9a86", "finish": "body", "fix": "wd"},
+    {"shape": "box", "x": 0.4596, "z": -0.02, "w": 0.0169, "d": 0.74, "y": 0.8722, "h": 0.0889, "color": "#8b9a86", "finish": "body", "fix": "w"},
+    {"shape": "box", "x": 0.4596, "z": -0.02, "w": 0.0231, "d": 0.74, "y": 0.1556, "h": 0.0444, "color": "#8b9a86", "finish": "body", "fix": "wh"},
+    {"shape": "box", "x": 0.0, "z": 0.43, "w": 0.8769, "d": 0.044, "y": 0.8722, "h": 0.0889, "color": "#8b9a86", "finish": "body", "fix": "d"},
+    {"shape": "box", "x": 0.0, "z": -0.45, "w": 0.8769, "d": 0.044, "y": 0.8722, "h": 0.0889, "color": "#8b9a86", "finish": "body", "fix": "d"},
+    {"shape": "box", "x": 0.0, "z": 0.405, "w": 0.8769, "d": 0.06, "y": 0.1556, "h": 0.0444, "color": "#8b9a86", "finish": "body", "fix": "dh"},
+    {"shape": "box", "x": 0.0, "z": -0.445, "w": 0.8769, "d": 0.06, "y": 0.1556, "h": 0.0444, "color": "#8b9a86", "finish": "body", "fix": "dh"},
+    {"shape": "box", "x": 0.0, "z": -0.368, "w": 0.8962, "d": 0.124, "y": 0.2, "h": 0.02, "color": "#8b9a86", "finish": "body", "top": "#98a793", "fix": "h"},
+    {"shape": "box", "x": 0.0, "z": -0.1938, "w": 0.8962, "d": 0.124, "y": 0.2, "h": 0.02, "color": "#8b9a86", "finish": "body", "top": "#98a793", "fix": "h"},
+    {"shape": "box", "x": 0.0, "z": -0.0196, "w": 0.8962, "d": 0.124, "y": 0.2, "h": 0.02, "color": "#8b9a86", "finish": "body", "top": "#98a793", "fix": "h"},
+    {"shape": "box", "x": 0.0, "z": 0.1546, "w": 0.8962, "d": 0.124, "y": 0.2, "h": 0.02, "color": "#8b9a86", "finish": "body", "top": "#98a793", "fix": "h"},
+    {"shape": "box", "x": 0.0, "z": 0.3288, "w": 0.8962, "d": 0.124, "y": 0.2, "h": 0.02, "color": "#8b9a86", "finish": "body", "top": "#98a793", "fix": "h"},
+    {"shape": "box", "x": 0.0538, "z": 0.405, "w": 0.0346, "d": 0.09, "y": 0.2, "h": 0.7611, "color": "#8b9a86", "finish": "body", "fix": "wd"},
+    {"shape": "box", "x": 0.0538, "z": -0.445, "w": 0.0346, "d": 0.09, "y": 0.2, "h": 0.7611, "color": "#8b9a86", "finish": "body", "fix": "wd"},
+    {"shape": "box", "x": 0.0538, "z": -0.02, "w": 0.0231, "d": 0.78, "y": 0.5333, "h": 0.0389, "color": "#8b9a86", "finish": "body", "fix": "wh"},
+    {"shape": "box", "x": 0.4596, "z": -0.02, "w": 0.0231, "d": 0.78, "y": 0.5333, "h": 0.0389, "color": "#8b9a86", "finish": "body", "fix": "wh"},
+    {"shape": "box", "x": 0.2569, "z": -0.02, "w": 0.4308, "d": 0.82, "y": 0.5722, "h": 0.0244, "color": "#8b9a86", "finish": "body", "top": "#98a793", "fix": "h"},
+    {"shape": "box", "x": 0.0, "z": 0.0, "w": 1, "d": 1, "y": 0.9611, "h": 0.0389, "color": "#222529", "top": "#34393f", "finish": "accent", "fix": "h"}
+  ],
+  "symbol": [
+    {"shape": "rect", "x": 0, "z": 0, "w": 1, "d": 1},
+    {"shape": "line", "x1": -0.5, "z1": -0.45, "x2": 0.5, "z2": -0.45}
+  ]
+}

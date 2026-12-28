@@ -7,7 +7,7 @@
   "name": "Română",
   "publisher": "Amluto Solutions",
   "licence": "MIT",
-  "release": 31,
+  "release": 32,
   "description": "Romanian texts for Home 3D.",
-  "release_note": "The newest texts of Home 3D 2.4.0: the editor in the 3D house."
+  "release_note": "The newest texts of Home 3D 2.5.0: tiles, frame colours, glass doors with panes, stairs and lamp shades."
 }
