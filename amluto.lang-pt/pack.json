@@ -7,7 +7,7 @@
   "name": "Português",
   "publisher": "Amluto Solutions",
   "licence": "MIT",
-  "release": 36,
+  "release": 37,
   "description": "Portuguese texts for Home 3D.",
-  "release_note": "Its own words for the days between Christmas and New Year."
+  "release_note": "The texts of the home switcher."
 }
