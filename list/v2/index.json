@@ -1,6 +1,6 @@
 {
  "format": "home3d-pack-list",
- "made": "2026-12-29T12:52:44Z",
+ "made": "2026-12-29T13:16:27Z",
  "packs": [
   {
    "categories": {
@@ -31863,10 +31863,10 @@
    "thumbnail": "bath_roll_top_1700"
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Czech texts for Home 3D.",
    "folder": "amluto.lang-cs",
-   "hash": "sha256:2226e1e0890a66d71532fc1478f7b7fb93e69e78ff4eba991bada200e8cc79cd",
+   "hash": "sha256:b897c2c4b06b29b07de1baabd222280c189e75782fc051bfbb45901b5acaafae",
    "id": "amluto.lang-cs",
    "items": 0,
    "kind": "language",
@@ -31874,16 +31874,16 @@
    "licence": "MIT",
    "name": "Čeština",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Danish texts for Home 3D.",
    "folder": "amluto.lang-da",
-   "hash": "sha256:e87c9db59f9f4df1d472f83a62bfd283de4a6fecc5846728a5679968ed129ae1",
+   "hash": "sha256:7490dc836ac13bafe704434bce1863fc8802fad0a85ecfe824e114e24738f543",
    "id": "amluto.lang-da",
    "items": 0,
    "kind": "language",
@@ -31891,16 +31891,16 @@
    "licence": "MIT",
    "name": "Dansk",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "German texts for Home 3D.",
    "folder": "amluto.lang-de",
-   "hash": "sha256:28e4a5172036d5e8ad6dc2a738f09a3b98b35469a5b13b69b8e29bde86ae8567",
+   "hash": "sha256:a539250db89d621c2d1ebe00f6ef550e44d87d364b3807e551374c2e3f52fb9f",
    "id": "amluto.lang-de",
    "items": 0,
    "kind": "language",
@@ -31908,16 +31908,16 @@
    "licence": "MIT",
    "name": "Deutsch",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Spanish texts for Home 3D.",
    "folder": "amluto.lang-es",
-   "hash": "sha256:36837e4d06932e612c0db6c3114250b5e4065fdd79283cb5790e7e513c1b3033",
+   "hash": "sha256:416b18089759273d9c2e6c9b321af1341eb502f0d5eaf16c657c1a0135aeb1c0",
    "id": "amluto.lang-es",
    "items": 0,
    "kind": "language",
@@ -31925,16 +31925,16 @@
    "licence": "MIT",
    "name": "Español",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Finnish texts for Home 3D.",
    "folder": "amluto.lang-fi",
-   "hash": "sha256:c6b4b1a382e8aa813e23c4344cc3eac203cc7be679e00159fb601dfce723f4a4",
+   "hash": "sha256:27830ec0e0099972a257c1d05e8910d7fd083c5d807c911c29f037255dae1a9f",
    "id": "amluto.lang-fi",
    "items": 0,
    "kind": "language",
@@ -31942,16 +31942,16 @@
    "licence": "MIT",
    "name": "Suomi",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "French texts for Home 3D.",
    "folder": "amluto.lang-fr",
-   "hash": "sha256:5a4f5d36817e5c05c754c0cad86cc0f9d9cceef8284685c86a356a927e85a63e",
+   "hash": "sha256:19382170fd3fd56542f6a53403afa3a22f851c48c4a8621cffd45c810fe98df6",
    "id": "amluto.lang-fr",
    "items": 0,
    "kind": "language",
@@ -31959,16 +31959,16 @@
    "licence": "MIT",
    "name": "Français",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Hungarian texts for Home 3D.",
    "folder": "amluto.lang-hu",
-   "hash": "sha256:7c58c844d190754cee3c758f4965b91c698572cac67ac0566a03e22c9362175a",
+   "hash": "sha256:32fbdeceb8c5b1e34812f7b35b828dc42276945c79380d38fa15d3efec17e917",
    "id": "amluto.lang-hu",
    "items": 0,
    "kind": "language",
@@ -31976,16 +31976,16 @@
    "licence": "MIT",
    "name": "Magyar",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Italian texts for Home 3D.",
    "folder": "amluto.lang-it",
-   "hash": "sha256:c02c59a2549ef34f0f5ee7b8adfdded0d0d99323810d17e15fb73123ff851ff2",
+   "hash": "sha256:b4757489d0f274f09584f587ddf0496eced2cfb1ec91c48201975f9523e137c4",
    "id": "amluto.lang-it",
    "items": 0,
    "kind": "language",
@@ -31993,16 +31993,16 @@
    "licence": "MIT",
    "name": "Italiano",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Norwegian Bokmål texts for Home 3D.",
    "folder": "amluto.lang-nb",
-   "hash": "sha256:01fe971da048127ee70625ac8bf6675b55295cfd97e5bd2b783d47c6ab697d71",
+   "hash": "sha256:72ecd655202639aa0ff73829818a66c627251cd6d55ea874ab8e1d5b7fc7f32e",
    "id": "amluto.lang-nb",
    "items": 0,
    "kind": "language",
@@ -32010,16 +32010,16 @@
    "licence": "MIT",
    "name": "Norsk bokmål",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Dutch texts for Home 3D.",
    "folder": "amluto.lang-nl",
-   "hash": "sha256:a9779dec227dcba6c62adf20ce478fae7862bd19a3650a6bd2e90c1c186b402e",
+   "hash": "sha256:e2bf47c807f7422798551b6568c92353aa6694e578cac2928e6c5c41e448c9c6",
    "id": "amluto.lang-nl",
    "items": 0,
    "kind": "language",
@@ -32027,16 +32027,16 @@
    "licence": "MIT",
    "name": "Nederlands",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Norwegian Nynorsk texts for Home 3D.",
    "folder": "amluto.lang-nn",
-   "hash": "sha256:713a00de9b062785b4dec9c175c2f4a3b3df507ae9514f74ba1bad7dcf5ad702",
+   "hash": "sha256:5fd32b44eb275b5741dbd3a4718aadac04797aa9570471bc6c1f54acdfd9e761",
    "id": "amluto.lang-nn",
    "items": 0,
    "kind": "language",
@@ -32044,16 +32044,16 @@
    "licence": "MIT",
    "name": "Norsk nynorsk",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Polish texts for Home 3D.",
    "folder": "amluto.lang-pl",
-   "hash": "sha256:7492120d0e5b0db2177f0881ade402d26577c2eed4639bf4f1ea55fec9fb334e",
+   "hash": "sha256:3f0c2e54c5fca5a1a7f6a89b74d898753b6026efb383f5ff44ea31d193feae5d",
    "id": "amluto.lang-pl",
    "items": 0,
    "kind": "language",
@@ -32061,16 +32061,16 @@
    "licence": "MIT",
    "name": "Polski",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Portuguese texts for Home 3D.",
    "folder": "amluto.lang-pt",
-   "hash": "sha256:784bf8bbad5168f817172380d47ff210065efb4d0bbafd5037683acecde8a5e9",
+   "hash": "sha256:8197a71f05885b0a10d9cbe3453eae4f1eefef05f74563a98b20554b0dc57fb3",
    "id": "amluto.lang-pt",
    "items": 0,
    "kind": "language",
@@ -32078,16 +32078,16 @@
    "licence": "MIT",
    "name": "Português",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Romanian texts for Home 3D.",
    "folder": "amluto.lang-ro",
-   "hash": "sha256:4b3977896bdbe2f76a30934917375e8b5c74b6ac2d534004f3187935fe920da7",
+   "hash": "sha256:15c46550e01b7b1d8ebc87cb661a3bad52838f13d8c495b085722c08eaa5eacd",
    "id": "amluto.lang-ro",
    "items": 0,
    "kind": "language",
@@ -32095,16 +32095,16 @@
    "licence": "MIT",
    "name": "Română",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Slovenian texts for Home 3D.",
    "folder": "amluto.lang-sl",
-   "hash": "sha256:7560367f40a1350a8f151be804afb867e189bc6ac1c7d81d05ad4c555b50ec1f",
+   "hash": "sha256:cef652d4288f973b127af6544270384ca4408c1014a4d37c2e11c5cdf329a7b6",
    "id": "amluto.lang-sl",
    "items": 0,
    "kind": "language",
@@ -32112,16 +32112,16 @@
    "licence": "MIT",
    "name": "Slovenščina",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Swedish texts for Home 3D.",
    "folder": "amluto.lang-sv",
-   "hash": "sha256:948f9254a4eaaafe9bee5fa2510b6cab99bd5f7222fa3dddc7a2cab64a236f76",
+   "hash": "sha256:790b26135d078b965714e98fd01a4fb0812f8577e0424c508cce0e968ae26e29",
    "id": "amluto.lang-sv",
    "items": 0,
    "kind": "language",
@@ -32129,16 +32129,16 @@
    "licence": "MIT",
    "name": "Svenska",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Simplified Chinese texts for Home 3D.",
    "folder": "amluto.lang-zh",
-   "hash": "sha256:eea0de70e50a5c7e289b110bd10503d63dbbcd06452e9fb2df75aec0a51be68d",
+   "hash": "sha256:79b5dac4d1f76ceac0e89653fb9f80bece7e024bac3ca0e61937d7e18fe25806",
    "id": "amluto.lang-zh",
    "items": 0,
    "kind": "language",
@@ -32146,16 +32146,16 @@
    "licence": "MIT",
    "name": "中文（简体）",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
-   "commit": "b2fc8d081b753eadc214645ff1ff6289337e7ede",
+   "commit": "708aed10ef27a9cd3f551f55d9a578136813d52f",
    "description": "Traditional Chinese texts for Home 3D.",
    "folder": "amluto.lang-zh-hant",
-   "hash": "sha256:4886781715f25a8bc481f9e71ffb74a157ff9104a8dd385604fd43288f8a277e",
+   "hash": "sha256:3d0f9865f0838aefb87ca22bc0bfb58b5117a13eedcafb0bb8782e04d524fc6f",
    "id": "amluto.lang-zh-hant",
    "items": 0,
    "kind": "language",
@@ -32163,10 +32163,10 @@
    "licence": "MIT",
    "name": "中文（繁體）",
    "publisher": "Amluto Solutions",
-   "release": 34,
-   "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now.",
+   "release": 35,
+   "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6211
+   "texts": 6221
   },
   {
    "categories": {
