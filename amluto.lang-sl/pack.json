@@ -7,7 +7,7 @@
   "name": "Slovenščina",
   "publisher": "Amluto Solutions",
   "licence": "MIT",
-  "release": 33,
+  "release": 34,
   "description": "Slovenian texts for Home 3D.",
-  "release_note": "The newest texts of Home 3D 2.6.0: tiles on a part of a wall, small panes in a door, colours in every style."
+  "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now."
 }
