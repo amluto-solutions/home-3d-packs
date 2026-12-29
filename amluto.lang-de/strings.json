@@ -6209,5 +6209,15 @@
  "part_risers": "Setzstufen",
  "part_handrail": "Handlauf",
  "st_frame_color": "Fenster- und Türrahmen",
- "st_frame_color_hint": "Für alle Fenster- und Türrahmen, in jedem Stil. Ein Fenster oder eine Tür kann im Editor eine eigene haben."
+ "st_frame_color_hint": "Für alle Fenster- und Türrahmen, in jedem Stil. Ein Fenster oder eine Tür kann im Editor eine eigene haben.",
+ "top_panes_height": "Höhe der oberen Scheiben (m)",
+ "window_dressing": "Dekoration am Fenster",
+ "dressing_venetian": "Jalousie",
+ "dressing_curtains": "Vorhänge",
+ "dressing_half": "Halb",
+ "dressing_colour_hint": "Deine Farbe erscheint in jedem Stil. Leer: Originalfarbe.",
+ "note_new_size": "Neue Größe: {size}",
+ "note_plan_unlocked": "Räume und Wände sind entsperrt",
+ "spot_opening": "Hängt vor einem Fenster oder einer Tür",
+ "note_deleted_with": "Gelöscht: {name} und was darauf stand ({n})"
 }

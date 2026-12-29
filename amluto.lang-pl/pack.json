@@ -7,7 +7,7 @@
   "name": "Polski",
   "publisher": "Amluto Solutions",
   "licence": "MIT",
-  "release": 34,
+  "release": 35,
   "description": "Polish texts for Home 3D.",
-  "release_note": "The newest texts of Home 3D 2.6.1: three hints about colours are exact now."
+  "release_note": "The newest texts of Home 3D 2.7.0: decoration at windows and new messages in the 3D editor."
 }

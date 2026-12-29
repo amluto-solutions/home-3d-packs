@@ -6209,5 +6209,15 @@
  "hint_place_house_touch": "Toque num sítio da casa para colocar {name} aí",
  "place_armed_house": "{name}: clique num sítio da casa.",
  "lib_swap": "Trocar: {name}",
- "spot_hole": "Fica por cima de um buraco no chão"
+ "spot_hole": "Fica por cima de um buraco no chão",
+ "top_panes_height": "Altura dos vidros de cima (m)",
+ "window_dressing": "Decoração da janela",
+ "dressing_venetian": "Estore veneziano",
+ "dressing_curtains": "Cortinas",
+ "dressing_half": "A meio",
+ "dressing_colour_hint": "A sua cor aparece em todos os estilos. Vazio: a cor original.",
+ "note_new_size": "Novo tamanho: {size}",
+ "note_plan_unlocked": "Divisões e paredes estão desbloqueadas",
+ "spot_opening": "Está à frente de uma janela ou porta",
+ "note_deleted_with": "Eliminados: {name} e o que estava em cima ({n})"
 }

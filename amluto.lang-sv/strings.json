@@ -6209,5 +6209,15 @@
  "hint_place_house_touch": "Tryck på en plats i huset för att placera {name} där",
  "place_armed_house": "{name}: klicka på en plats i huset.",
  "lib_swap": "Byt: {name}",
- "spot_hole": "Står över ett hål i golvet"
+ "spot_hole": "Står över ett hål i golvet",
+ "top_panes_height": "Höjd på rutorna upptill (m)",
+ "window_dressing": "Dekoration vid fönstret",
+ "dressing_venetian": "Persienn",
+ "dressing_curtains": "Gardiner",
+ "dressing_half": "Halvt",
+ "dressing_colour_hint": "Din färg visas i alla stilar. Tomt: ursprungsfärgen.",
+ "note_new_size": "Ny storlek: {size}",
+ "note_plan_unlocked": "Rum och väggar är upplåsta",
+ "spot_opening": "Hänger framför ett fönster eller en dörr",
+ "note_deleted_with": "Borttaget: {name} och det som stod på den ({n})"
 }

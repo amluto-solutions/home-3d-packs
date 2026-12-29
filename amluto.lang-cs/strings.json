@@ -6209,5 +6209,15 @@
  "hint_place_house_touch": "Klepni na místo v domě a umísti sem {name}",
  "place_armed_house": "{name}: klikni na místo v domě.",
  "lib_swap": "Vyměnit: {name}",
- "spot_hole": "Stojí nad dírou v podlaze"
+ "spot_hole": "Stojí nad dírou v podlaze",
+ "top_panes_height": "Výška horních tabulek (m)",
+ "window_dressing": "Dekorace u okna",
+ "dressing_venetian": "Žaluzie",
+ "dressing_curtains": "Závěsy",
+ "dressing_half": "Napůl",
+ "dressing_colour_hint": "Vaše barva se zobrazí v každém stylu. Prázdné: původní barva.",
+ "note_new_size": "Nová velikost: {size}",
+ "note_plan_unlocked": "Místnosti a zdi jsou odemčené",
+ "spot_opening": "Visí přes okno nebo dveře",
+ "note_deleted_with": "Smazáno: {name} a co na něm stálo ({n})"
 }

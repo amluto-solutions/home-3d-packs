@@ -6209,5 +6209,15 @@
  "hint_place_house_touch": "Stuknij miejsce w domu, aby umieścić tam {name}",
  "place_armed_house": "{name}: kliknij miejsce w domu.",
  "lib_swap": "Zamień: {name}",
- "spot_hole": "Stoi nad dziurą w podłodze"
+ "spot_hole": "Stoi nad dziurą w podłodze",
+ "top_panes_height": "Wysokość górnych szyb (m)",
+ "window_dressing": "Dekoracja okna",
+ "dressing_venetian": "Żaluzja",
+ "dressing_curtains": "Zasłony",
+ "dressing_half": "W połowie",
+ "dressing_colour_hint": "Twój kolor pojawia się w każdym stylu. Puste: oryginalny kolor.",
+ "note_new_size": "Nowy rozmiar: {size}",
+ "note_plan_unlocked": "Pokoje i ściany są odblokowane",
+ "spot_opening": "Zasłania okno lub drzwi",
+ "note_deleted_with": "Usunięto: {name} i to, co na nim stało ({n})"
 }

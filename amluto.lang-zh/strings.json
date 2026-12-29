@@ -6209,5 +6209,15 @@
  "hint_place_house_touch": "点按房屋中的位置即可放置 {name}",
  "place_armed_house": "{name}：点击房屋中要放置的位置。",
  "lib_swap": "替换：{name}",
- "spot_hole": "位于地板孔洞上方"
+ "spot_hole": "位于地板孔洞上方",
+ "top_panes_height": "顶部窗格高度 (m)",
+ "window_dressing": "窗户装饰",
+ "dressing_venetian": "百叶帘",
+ "dressing_curtains": "窗帘",
+ "dressing_half": "一半",
+ "dressing_colour_hint": "您的颜色会在所有样式中显示。留空则使用原来的颜色。",
+ "note_new_size": "新尺寸：{size}",
+ "note_plan_unlocked": "房间和墙体已解锁",
+ "spot_opening": "挡住了窗户或门",
+ "note_deleted_with": "已删除：{name} 及其上的物件（{n}）"
 }

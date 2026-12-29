@@ -6209,5 +6209,15 @@
  "part_risers": "Contrahuellas",
  "part_handrail": "Pasamanos",
  "st_frame_color": "Marcos de ventanas y puertas",
- "st_frame_color_hint": "Para todos los marcos de ventanas y puertas, en todos los estilos. Cada ventana o puerta puede tener el suyo en el editor."
+ "st_frame_color_hint": "Para todos los marcos de ventanas y puertas, en todos los estilos. Cada ventana o puerta puede tener el suyo en el editor.",
+ "top_panes_height": "Altura de los cristales superiores (m)",
+ "window_dressing": "Decoración de la ventana",
+ "dressing_venetian": "Persiana veneciana",
+ "dressing_curtains": "Cortinas",
+ "dressing_half": "A medias",
+ "dressing_colour_hint": "Tu color se muestra en todos los estilos. Vacío: el color original.",
+ "note_new_size": "Nuevo tamaño: {size}",
+ "note_plan_unlocked": "Las habitaciones y los muros están desbloqueados",
+ "spot_opening": "Cuelga delante de una ventana o puerta",
+ "note_deleted_with": "Eliminado: {name} y lo que había encima ({n})"
 }

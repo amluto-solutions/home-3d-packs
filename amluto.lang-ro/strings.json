@@ -6209,5 +6209,15 @@
  "hint_place_house_touch": "Atinge un loc din casă ca să pui acolo {name}",
  "place_armed_house": "{name}: fă clic pe un loc din casă.",
  "lib_swap": "Schimbă: {name}",
- "spot_hole": "Stă deasupra unei găuri din podea"
+ "spot_hole": "Stă deasupra unei găuri din podea",
+ "top_panes_height": "Înălțimea geamurilor de sus (m)",
+ "window_dressing": "Decor la fereastră",
+ "dressing_venetian": "Jaluzea venețiană",
+ "dressing_curtains": "Perdele",
+ "dressing_half": "Pe jumătate",
+ "dressing_colour_hint": "Culoarea ta apare în orice stil. Gol: culoarea originală.",
+ "note_new_size": "Dimensiune nouă: {size}",
+ "note_plan_unlocked": "Camerele și pereții sunt deblocate",
+ "spot_opening": "Atârnă peste o fereastră sau o ușă",
+ "note_deleted_with": "Șterse: {name} și ce era deasupra ({n})"
 }

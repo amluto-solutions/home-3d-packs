@@ -6209,5 +6209,15 @@
  "hint_place_house_touch": "Trykk ein stad i huset for å plassere {name} der",
  "place_armed_house": "{name}: klikk ein stad i huset.",
  "lib_swap": "Byt: {name}",
- "spot_hole": "Står over eit hol i golvet"
+ "spot_hole": "Står over eit hol i golvet",
+ "top_panes_height": "Høgd på ruter øvst (m)",
+ "window_dressing": "Dekor ved vindauget",
+ "dressing_venetian": "Venetiansk persienne",
+ "dressing_curtains": "Gardinar",
+ "dressing_half": "Halvt",
+ "dressing_colour_hint": "Fargen din vert vist i alle stilar. Tomt: opphavleg farge.",
+ "note_new_size": "Ny storleik: {size}",
+ "note_plan_unlocked": "Rom og veggar er låste opp",
+ "spot_opening": "Heng framfor eit vindauge eller ei dør",
+ "note_deleted_with": "Sletta: {name} og det som stod på den ({n})"
 }

@@ -6209,5 +6209,15 @@
  "part_risers": "Stootborden",
  "part_handrail": "Leuning",
  "st_frame_color": "Kozijnen van ramen en deuren",
- "st_frame_color_hint": "Voor alle kozijnen, in elke stijl. Een raam of deur kan in de editor een eigen kleur hebben."
+ "st_frame_color_hint": "Voor alle kozijnen, in elke stijl. Een raam of deur kan in de editor een eigen kleur hebben.",
+ "top_panes_height": "Hoogte van de bovenste ruitjes (m)",
+ "window_dressing": "Decoratie bij het raam",
+ "dressing_venetian": "Lamellenjaloezie",
+ "dressing_curtains": "Gordijnen",
+ "dressing_half": "Half",
+ "dressing_colour_hint": "Je kleur wordt in elke stijl getoond. Leeg: de originele kleur.",
+ "note_new_size": "Nieuw formaat: {size}",
+ "note_plan_unlocked": "Kamers en muren zijn ontgrendeld",
+ "spot_opening": "Hangt voor een raam of deur",
+ "note_deleted_with": "Verwijderd: {name} en wat erop stond ({n})"
 }

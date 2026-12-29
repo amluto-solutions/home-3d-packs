@@ -6209,5 +6209,15 @@
  "hint_place_house_touch": "Koppints a házban egy helyre, hogy ide helyezd: {name}",
  "place_armed_house": "{name}: kattints a házban egy helyre.",
  "lib_swap": "Csere: {name}",
- "spot_hole": "A padlón lévő nyílás fölött áll"
+ "spot_hole": "A padlón lévő nyílás fölött áll",
+ "top_panes_height": "A felső üvegek magassága (m)",
+ "window_dressing": "Ablak díszítése",
+ "dressing_venetian": "Reluxa",
+ "dressing_curtains": "Függöny",
+ "dressing_half": "Félig",
+ "dressing_colour_hint": "A színed minden stílusban megjelenik. Üres: eredeti szín.",
+ "note_new_size": "Új méret: {size}",
+ "note_plan_unlocked": "A helyiségek és a falak zárolása feloldva",
+ "spot_opening": "Ablak vagy ajtó elé lóg",
+ "note_deleted_with": "Törölve: {name} és a rajta lévő elemek ({n})"
 }

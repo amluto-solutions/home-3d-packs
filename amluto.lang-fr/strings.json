@@ -6209,5 +6209,15 @@
  "part_risers": "Contremarches",
  "part_handrail": "Main courante",
  "st_frame_color": "Cadres de fenêtres et de portes",
- "st_frame_color_hint": "Pour tous les cadres de fenêtres et de portes, dans tous les styles. Une fenêtre ou une porte peut avoir la sienne dans l'éditeur."
+ "st_frame_color_hint": "Pour tous les cadres de fenêtres et de portes, dans tous les styles. Une fenêtre ou une porte peut avoir la sienne dans l'éditeur.",
+ "top_panes_height": "Hauteur des vitres du haut (m)",
+ "window_dressing": "Décoration de la fenêtre",
+ "dressing_venetian": "Store vénitien",
+ "dressing_curtains": "Rideaux",
+ "dressing_half": "À moitié",
+ "dressing_colour_hint": "Votre couleur s'affiche dans chaque style. Vide : la couleur d'origine.",
+ "note_new_size": "Nouvelle taille : {size}",
+ "note_plan_unlocked": "Les pièces et les murs sont déverrouillés",
+ "spot_opening": "Chevauche une fenêtre ou une porte",
+ "note_deleted_with": "Supprimés : {name} et ce qui était posé dessus ({n})"
 }

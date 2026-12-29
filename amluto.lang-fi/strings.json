@@ -6209,5 +6209,15 @@
  "hint_place_house_touch": "Napauta kohtaa talossa sijoittaaksesi {name} sinne",
  "place_armed_house": "{name}: napsauta kohtaa talossa.",
  "lib_swap": "Vaihda: {name}",
- "spot_hole": "Seisoo lattiassa olevan aukon päällä"
+ "spot_hole": "Seisoo lattiassa olevan aukon päällä",
+ "top_panes_height": "Yläruutujen korkeus (m)",
+ "window_dressing": "Ikkunan sisustus",
+ "dressing_venetian": "Sälekaihdin",
+ "dressing_curtains": "Verhot",
+ "dressing_half": "Puoliksi",
+ "dressing_colour_hint": "Värisi näkyy kaikissa tyyleissä. Tyhjä: alkuperäinen väri.",
+ "note_new_size": "Uusi koko: {size}",
+ "note_plan_unlocked": "Huoneet ja seinät on avattu lukituksesta",
+ "spot_opening": "Roikkuu ikkunan tai oven edessä",
+ "note_deleted_with": "Poistettu: {name} ja sen päällä ollut ({n})"
 }

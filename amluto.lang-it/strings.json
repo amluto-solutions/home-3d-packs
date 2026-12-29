@@ -6209,5 +6209,15 @@
  "hint_place_house_touch": "Tocca un punto della casa per posizionare lì {name}",
  "place_armed_house": "{name}: clicca un punto della casa.",
  "lib_swap": "Scambia: {name}",
- "spot_hole": "Si trova sopra un buco nel pavimento"
+ "spot_hole": "Si trova sopra un buco nel pavimento",
+ "top_panes_height": "Altezza dei riquadri in alto (m)",
+ "window_dressing": "Decorazione alla finestra",
+ "dressing_venetian": "Veneziana",
+ "dressing_curtains": "Tende",
+ "dressing_half": "A metà",
+ "dressing_colour_hint": "Il tuo colore appare in ogni stile. Vuoto: il colore originale.",
+ "note_new_size": "Nuova dimensione: {size}",
+ "note_plan_unlocked": "Stanze e muri sono sbloccati",
+ "spot_opening": "Si sovrappone a una finestra o a una porta",
+ "note_deleted_with": "Eliminati: {name} e ciò che c'era sopra ({n})"
 }

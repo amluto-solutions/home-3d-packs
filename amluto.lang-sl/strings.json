@@ -6209,5 +6209,15 @@
  "hint_place_house_touch": "Tapni mesto v hiši, da tam postaviš {name}",
  "place_armed_house": "{name}: klikni mesto v hiši.",
  "lib_swap": "Zamenjaj: {name}",
- "spot_hole": "Stoji nad luknjo v tleh"
+ "spot_hole": "Stoji nad luknjo v tleh",
+ "top_panes_height": "Višina zgornjih šip (m)",
+ "window_dressing": "Okrasje okna",
+ "dressing_venetian": "Lamelna žaluzija",
+ "dressing_curtains": "Zavese",
+ "dressing_half": "Napol",
+ "dressing_colour_hint": "Vaša barva se prikaže v vseh slogih. Prazno: prvotna barva.",
+ "note_new_size": "Nova velikost: {size}",
+ "note_plan_unlocked": "Sobe in stene so odklenjene",
+ "spot_opening": "Visi čez okno ali vrata",
+ "note_deleted_with": "Izbrisano: {name} in kar je stalo na njem ({n})"
 }
