@@ -9,6 +9,6 @@
   "variant": {"en": "Round 160"},
   "mount": "surface",
   "parts": [
-    {"shape": "lathe", "x": 0, "z": 0, "w": 1, "d": 1, "y": 0, "h": 1, "color": "#f4f1ea", "profile": [[0, 0], [1, 0], [1, 1], [0, 1]]}
+    {"shape": "lathe", "x": 0, "z": 0, "w": 1, "d": 1, "y": 0, "h": 1, "color": "#f4f1ea", "finish": "fabric", "profile": [[0, 0], [1, 0], [1, 1], [0, 1]]}
   ]
 }

@@ -1,124 +1,28 @@
 {
   "id": "rattan_glass_coffee_table_small",
-  "name": {
-    "en": "Small rattan coffee table, glass top, black legs"
-  },
-  "size": [
-    0.6,
-    0.4,
-    0.4
-  ],
+  "name": {"en": "Small rattan coffee table, glass top, black legs"},
+  "size": [0.6, 0.4, 0.4],
   "group": "outdoor",
-  "room": [
-    "garden",
-    "conservatory",
-    "living"
-  ],
-  "tags": [
-    "rattan",
-    "wicker",
-    "coffee table",
-    "glass top",
-    "small table",
-    "patio",
-    "black legs",
-    "garden set"
-  ],
+  "room": ["garden", "conservatory", "living"],
+  "tags": ["rattan", "wicker", "coffee table", "glass top", "small table", "patio", "black legs", "garden set"],
   "family": "rattan_set_black_legs",
-  "variant": {
-    "en": "Coffee table"
-  },
+  "variant": {"en": "Coffee table"},
   "surface": true,
   "colors": {"wood": "#c8a46e"},
   "parts": [
-    {
-      "shape": "box",
-      "x": -0.45,
-      "z": -0.425,
-      "w": 0.0417,
-      "d": 0.0625,
-      "y": 0.0,
-      "h": 0.95,
-      "color": "dark",
-      "fix": "wd"
-    },
-    {
-      "shape": "box",
-      "x": -0.45,
-      "z": 0.425,
-      "w": 0.0417,
-      "d": 0.0625,
-      "y": 0.0,
-      "h": 0.95,
-      "color": "dark",
-      "fix": "wd"
-    },
-    {
-      "shape": "box",
-      "x": 0.45,
-      "z": -0.425,
-      "w": 0.0417,
-      "d": 0.0625,
-      "y": 0.0,
-      "h": 0.95,
-      "color": "dark",
-      "fix": "wd"
-    },
-    {
-      "shape": "box",
-      "x": 0.45,
-      "z": 0.425,
-      "w": 0.0417,
-      "d": 0.0625,
-      "y": 0.0,
-      "h": 0.95,
-      "color": "dark",
-      "fix": "wd"
-    },
-    {
-      "shape": "rbox",
-      "x": 0.0,
-      "z": 0.0,
-      "w": 0.9667,
-      "d": 0.95,
-      "y": 0.675,
-      "h": 0.275,
-      "color": "wood",
-      "round": 0.2,
-      "fix": "h"
-    },
-    {
-      "shape": "box",
-      "x": 0.0,
-      "z": 0.0,
-      "w": 1.0,
-      "d": 1.0,
-      "y": 0.95,
-      "h": 0.0375,
-      "color": "dark",
-      "fix": "h"
-    },
-    {
-      "shape": "box",
-      "x": 0.0,
-      "z": 0.0,
-      "w": 0.9667,
-      "d": 0.95,
-      "y": 0.9825,
-      "h": 0.0175,
-      "color": "glass",
-      "fix": "h"
-    },
-    {
-      "shape": "box",
-      "x": 0.0,
-      "z": 0.0,
-      "w": 0.9,
-      "d": 0.85,
-      "y": 0.15,
-      "h": 0.03,
-      "color": "dark",
-      "fix": "h"
-    }
+    {"shape": "box", "x": -0.475, "z": -0.4625, "w": 0.0417, "d": 0.0625, "y": 0.0, "h": 0.9625, "color": "dark", "fix": "wd"},
+    {"shape": "box", "x": -0.475, "z": 0.4625, "w": 0.0417, "d": 0.0625, "y": 0.0, "h": 0.9625, "color": "dark", "fix": "wd"},
+    {"shape": "box", "x": 0.475, "z": -0.4625, "w": 0.0417, "d": 0.0625, "y": 0.0, "h": 0.9625, "color": "dark", "fix": "wd"},
+    {"shape": "box", "x": 0.475, "z": 0.4625, "w": 0.0417, "d": 0.0625, "y": 0.0, "h": 0.9625, "color": "dark", "fix": "wd"},
+    {"shape": "box", "x": 0.0, "z": -0.465, "w": 0.9083, "d": 0.05, "y": 0.7125, "h": 0.25, "color": "wood", "fix": "dh"},
+    {"shape": "box", "x": -0.4767, "z": 0.0, "w": 0.0333, "d": 0.8625, "y": 0.7125, "h": 0.25, "color": "wood", "fix": "wh"},
+    {"shape": "box", "x": 0.0, "z": -0.4688, "w": 1, "d": 0.0625, "y": 0.9575, "h": 0.0425, "color": "dark", "fix": "dh"},
+    {"shape": "box", "x": -0.4792, "z": 0.0, "w": 0.0417, "d": 0.875, "y": 0.9575, "h": 0.0425, "color": "dark", "fix": "wh"},
+    {"shape": "box", "x": 0.0, "z": 0.465, "w": 0.9083, "d": 0.05, "y": 0.7125, "h": 0.25, "color": "wood", "fix": "dh"},
+    {"shape": "box", "x": 0.4767, "z": 0.0, "w": 0.0333, "d": 0.8625, "y": 0.7125, "h": 0.25, "color": "wood", "fix": "wh"},
+    {"shape": "box", "x": 0.0, "z": 0.4688, "w": 1, "d": 0.0625, "y": 0.9575, "h": 0.0425, "color": "dark", "fix": "dh"},
+    {"shape": "box", "x": 0.4792, "z": 0.0, "w": 0.0417, "d": 0.875, "y": 0.9575, "h": 0.0425, "color": "dark", "fix": "wh"},
+    {"shape": "box", "x": 0.0, "z": 0.0, "w": 0.9167, "d": 0.875, "y": 0.97, "h": 0.02, "color": "glass", "fix": "h"},
+    {"shape": "box", "x": 0.0, "z": 0.0, "w": 0.925, "d": 0.8875, "y": 0.25, "h": 0.055, "color": "wood", "top": "wood", "fix": "h"}
   ]
 }

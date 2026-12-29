@@ -5,7 +5,7 @@
   "name": "Household & building",
   "publisher": "Amluto Solutions",
   "licence": "MIT",
-  "release": 13,
+  "release": 14,
   "description": "Household items, architecture (stairs, fireplaces and other building features) and pet gear, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
-  "release_note": "Release 13: towels and washing supplies for a shelf, two coats on the hall tree, a wicker laundry basket. Release 12: no more loose parts: the wheelchair, step ladders and clothes airers."
+  "release_note": "Release 14: suitcases, cardboard boxes, one or a whole stack, and a coat stand with coats."
 }

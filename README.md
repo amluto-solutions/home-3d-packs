@@ -1,6 +1,6 @@
 # Home 3D packs
 
-4,030 free items, 14 styles and 18 languages in 45 packs for
+4,052 free items, 14 styles and 18 languages in 45 packs for
 [Home 3D](https://github.com/amluto-solutions/home-3d), the 3D plan of your house in Home Assistant.
 
 **[See every pack and install it on packs.home3d.amluto.com](https://packs.home3d.amluto.com)**
@@ -39,13 +39,13 @@ You need Home 3D 2.0 or newer. To install by hand, copy the link in the Files co
 | [UniFi](https://packs.home3d.amluto.com/packs/amluto.unifi) | 196 | No | [`amluto.unifi`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.unifi) |
 | [Valentine's Day](https://packs.home3d.amluto.com/packs/amluto.valentine) | 23 | No | [`amluto.valentine`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.valentine) |
 | [Bedroom & kids](https://packs.home3d.amluto.com/packs/amluto.bedroom) | 95 | Yes | [`amluto.bedroom`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.bedroom) |
-| [Decor & plants](https://packs.home3d.amluto.com/packs/amluto.decor) | 193 | Yes | [`amluto.decor`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.decor) |
-| [Garden & outdoor](https://packs.home3d.amluto.com/packs/amluto.outdoor) | 441 | Yes | [`amluto.outdoor`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor) |
-| [Household & building](https://packs.home3d.amluto.com/packs/amluto.household) | 171 | Yes | [`amluto.household`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.household) |
+| [Decor & plants](https://packs.home3d.amluto.com/packs/amluto.decor) | 200 | Yes | [`amluto.decor`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.decor) |
+| [Garden & outdoor](https://packs.home3d.amluto.com/packs/amluto.outdoor) | 444 | Yes | [`amluto.outdoor`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor) |
+| [Household & building](https://packs.home3d.amluto.com/packs/amluto.household) | 178 | Yes | [`amluto.household`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.household) |
 | [IT & network](https://packs.home3d.amluto.com/packs/amluto.it) | 126 | Yes | [`amluto.it`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.it) |
-| [Kitchen & bath](https://packs.home3d.amluto.com/packs/amluto.kitchen-bath) | 264 | Yes | [`amluto.kitchen-bath`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.kitchen-bath) |
-| [Living](https://packs.home3d.amluto.com/packs/amluto.living) | 261 | Yes | [`amluto.living`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.living) |
-| [Office & tech](https://packs.home3d.amluto.com/packs/amluto.office) | 109 | Yes | [`amluto.office`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.office) |
+| [Kitchen & bath](https://packs.home3d.amluto.com/packs/amluto.kitchen-bath) | 265 | Yes | [`amluto.kitchen-bath`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.kitchen-bath) |
+| [Living](https://packs.home3d.amluto.com/packs/amluto.living) | 265 | Yes | [`amluto.living`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.living) |
+| [Office & tech](https://packs.home3d.amluto.com/packs/amluto.office) | 111 | Yes | [`amluto.office`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.office) |
 | [Smart-home devices](https://packs.home3d.amluto.com/packs/amluto.devices) | 238 | Yes | [`amluto.devices`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.devices) |
 
 ## Styles

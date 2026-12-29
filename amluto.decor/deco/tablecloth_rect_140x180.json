@@ -9,6 +9,6 @@
   "variant": {"en": "Rectangular 140 × 180"},
   "mount": "surface",
   "parts": [
-    {"shape": "box", "x": 0, "z": 0, "w": 1, "d": 1, "y": 0, "h": 1, "color": "#f4f1ea"}
+    {"shape": "box", "x": 0, "z": 0, "w": 1, "d": 1, "y": 0, "h": 1, "color": "#f4f1ea", "finish": "fabric"}
   ]
 }

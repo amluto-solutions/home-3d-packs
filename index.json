@@ -6544,7 +6544,7 @@
    "categories": {
     "candle": 9,
     "cushion": 6,
-    "deco": 107,
+    "deco": 114,
     "frame": 18,
     "plant": 37,
     "throw": 4,
@@ -6553,7 +6553,7 @@
    },
    "description": "Decoration, frames, candles, vases, trays, cushions, throws and plants, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
    "id": "amluto.decor",
-   "items": 193,
+   "items": 200,
    "kind": "furniture",
    "licence": "MIT",
    "name": "Decor & plants",
@@ -8581,8 +8581,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 11,
-   "release_note": "Release 11: every canvas has a picture of its own and a wooden back, and none flickers. Release 10: no more loose parts: palms, vase flowers and hanging baskets.",
+   "release": 12,
+   "release_note": "Release 12: oval, arched and chain-hung mirrors, a mantel clock, a door wreath for the whole year and tablecloths that hang down; the flat tablecloths and the runner take a colour.",
    "source": "official",
    "thumbnail": "plant_monstera_large",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.decor"
@@ -27737,17 +27737,17 @@
     "architecture": 35,
     "bath": 5,
     "bed": 1,
-    "household": 68,
+    "household": 72,
     "pets": 48,
     "seating": 4,
     "stairs": 1,
-    "storage": 4,
+    "storage": 5,
     "table": 1,
     "tech": 6
    },
    "description": "Household items, architecture (stairs, fireplaces and other building features) and pet gear, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
    "id": "amluto.household",
-   "items": 173,
+   "items": 178,
    "kind": "furniture",
    "licence": "MIT",
    "name": "Household & building",
@@ -29248,8 +29248,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 13,
-   "release_note": "Release 13: towels and washing supplies for a shelf, two coats on the hall tree, a wicker laundry basket. Release 12: no more loose parts: the wheelchair, step ladders and clothes airers.",
+   "release": 14,
+   "release_note": "Release 14: suitcases, cardboard boxes, one or a whole stack, and a coat stand with coats.",
    "source": "official",
    "thumbnail": "cat_tree_tall",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.household"
@@ -30638,11 +30638,11 @@
    "categories": {
     "appliance": 104,
     "bath": 67,
-    "kitchen": 93
+    "kitchen": 94
    },
    "description": "Kitchen units, appliances and bathroom fittings, modelled for Home 3D from simple shapes. Appliances can be linked to a switch and a power sensor. Ships with the app and works offline.",
    "id": "amluto.kitchen-bath",
-   "items": 264,
+   "items": 265,
    "kind": "furniture",
    "licence": "MIT",
    "name": "Kitchen & bath",
@@ -31829,8 +31829,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 11,
-   "release_note": "Release 11: the robot vacuum is one round piece when it drives (#882). Release 10: no more loose parts: basins, taps, air fryers and the wine rack.",
+   "release": 12,
+   "release_note": "Release 12: an inset sink with a drainer and a tap, to lay on a worktop.",
    "source": "official",
    "thumbnail": "bath_roll_top_1700",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.kitchen-bath"
@@ -32110,13 +32110,13 @@
     "heating": 16,
     "lamp": 69,
     "media": 96,
-    "seating": 31,
+    "seating": 32,
     "sofa": 24,
-    "table": 25
+    "table": 28
    },
    "description": "Sofas, seating, tables, lamps and media furniture for the living room, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
    "id": "amluto.living",
-   "items": 261,
+   "items": 265,
    "kind": "furniture",
    "licence": "MIT",
    "name": "Living",
@@ -33492,8 +33492,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 13,
-   "release_note": "Release 13: no more loose parts: office chairs, lamps and the piano stool. Release 12: a round dining table and an upright piano (#739).",
+   "release": 14,
+   "release_note": "Release 14: oval dining tables, a plain oval coffee table and a wooden saddle stool; the rattan pendants take a colour.",
    "source": "official",
    "thumbnail": "chesterfield_sofa_3_seater",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.living"
@@ -34010,12 +34010,13 @@
    "categories": {
     "lamp": 2,
     "media": 28,
-    "office": 51,
+    "office": 52,
+    "seating": 1,
     "tech": 28
    },
    "description": "Desks, office furniture, computers, cameras and other tech, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
    "id": "amluto.office",
-   "items": 109,
+   "items": 111,
    "kind": "furniture",
    "licence": "MIT",
    "name": "Office & tech",
@@ -34263,173 +34264,762 @@
      "watts": 400
     },
     {
-     "electric": false,
-     "family": "corner_desk",
+     "electric": true,
      "group": "office",
      "hole": false,
-     "id": "corner_desk_140x120",
-     "mount": "floor",
+     "id": "cash_register",
+     "mount": "surface",
      "name": {
-      "en": "Corner desk 140 × 120 cm, return right"
+      "en": "Cash register"
      },
      "parts": [
       {
-       "color": "wood",
-       "d": 0.5,
+       "color": "#4a4e55",
+       "d": 0.9488,
        "edges": false,
-       "fix": "h",
+       "finish": "accent",
        "glow": false,
-       "h": 0.0338,
+       "h": 0.2833,
        "screen": false,
        "shape": "box",
        "w": 1.0,
        "x": 0.0,
-       "y": 0.9662,
-       "z": -0.25
-      },
-      {
-       "color": "wood",
-       "d": 0.5,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.0338,
-       "screen": false,
-       "shape": "box",
-       "w": 0.3571,
-       "x": 0.3214,
-       "y": 0.9662,
-       "z": 0.25
-      },
-      {
-       "color": "metal",
-       "d": 0.0417,
-       "edges": false,
-       "fix": "wd",
-       "glow": false,
-       "h": 0.9662,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0357,
-       "x": -0.4786,
        "y": 0.0,
-       "z": -0.475
+       "z": 0.0
       },
       {
-       "color": "metal",
-       "d": 0.0417,
+       "color": "#5b6068",
+       "d": 0.0233,
        "edges": false,
-       "fix": "wd",
+       "finish": "accent",
        "glow": false,
-       "h": 0.9662,
+       "h": 0.2333,
        "screen": false,
        "shape": "box",
-       "w": 0.0357,
-       "x": 0.4786,
-       "y": 0.0,
-       "z": -0.475
-      },
-      {
-       "color": "metal",
-       "d": 0.0417,
-       "edges": false,
-       "fix": "wd",
-       "glow": false,
-       "h": 0.9662,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0357,
-       "x": 0.4786,
-       "y": 0.0,
-       "z": 0.475
-      },
-      {
-       "color": "metal",
-       "d": 0.0417,
-       "edges": false,
-       "fix": "wd",
-       "glow": false,
-       "h": 0.9662,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0357,
-       "x": 0.1643,
-       "y": 0.0,
-       "z": 0.475
-      },
-      {
-       "color": "metal",
-       "d": 0.0417,
-       "edges": false,
-       "fix": "wd",
-       "glow": false,
-       "h": 0.9662,
-       "screen": false,
-       "shape": "box",
-       "w": 0.0357,
-       "x": -0.4786,
-       "y": 0.0,
-       "z": -0.025
-      },
-      {
-       "color": "metal",
-       "d": 0.0167,
-       "edges": false,
-       "fix": "h",
-       "glow": false,
-       "h": 0.1081,
-       "screen": false,
-       "shape": "box",
-       "w": 0.9143,
+       "w": 0.97,
        "x": 0.0,
-       "y": 0.8581,
-       "z": -0.4833
+       "y": 0.0333,
+       "z": 0.4744
+      },
+      {
+       "color": "#2b2d31",
+       "d": 0.0279,
+       "edges": false,
+       "fix": "wdh",
+       "glow": false,
+       "h": 0.0444,
+       "round": 0.4,
+       "screen": false,
+       "shape": "rbox",
+       "w": 0.3,
+       "x": 0.0,
+       "y": 0.1722,
+       "z": 0.486
+      },
+      {
+       "axis": "z",
+       "color": "#c4c8cd",
+       "d": 0.0186,
+       "edges": false,
+       "fix": "wdh",
+       "glow": false,
+       "h": 0.0556,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.05,
+       "x": 0.35,
+       "y": 0.125,
+       "z": 0.486
+      },
+      {
+       "axis": "x",
+       "color": "#d9d5ca",
+       "d": 0.8721,
+       "edges": false,
+       "finish": "body",
+       "glow": false,
+       "h": 0.4111,
+       "pts": [
+        [
+         0.5,
+         -0.5
+        ],
+        [
+         0.5,
+         -0.3176
+        ],
+        [
+         0.46,
+         -0.277
+        ],
+        [
+         -0.0867,
+         0.1959
+        ],
+        [
+         -0.14,
+         0.5
+        ],
+        [
+         -0.5,
+         0.5
+        ],
+        [
+         -0.5,
+         -0.5
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.925,
+       "x": 0.0,
+       "y": 0.2833,
+       "z": -0.0058
+      },
+      {
+       "color": "#f7f6f1",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0656,
+       "tx": -0.1125,
+       "tz": 0.3177,
+       "w": 0.08,
+       "x": -0.1125,
+       "y": 0.3845,
+       "z": 0.3177
+      },
+      {
+       "color": "#f7f6f1",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0656,
+       "tx": -0.0125,
+       "tz": 0.3177,
+       "w": 0.08,
+       "x": -0.0125,
+       "y": 0.3845,
+       "z": 0.3177
+      },
+      {
+       "color": "#f7f6f1",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0656,
+       "tx": 0.0875,
+       "tz": 0.3177,
+       "w": 0.08,
+       "x": 0.0875,
+       "y": 0.3845,
+       "z": 0.3177
+      },
+      {
+       "color": "#f7f6f1",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0656,
+       "tx": -0.1125,
+       "tz": 0.2316,
+       "w": 0.08,
+       "x": -0.1125,
+       "y": 0.4196,
+       "z": 0.2316
+      },
+      {
+       "color": "#f7f6f1",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0656,
+       "tx": -0.0125,
+       "tz": 0.2316,
+       "w": 0.08,
+       "x": -0.0125,
+       "y": 0.4196,
+       "z": 0.2316
+      },
+      {
+       "color": "#f7f6f1",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0656,
+       "tx": 0.0875,
+       "tz": 0.2316,
+       "w": 0.08,
+       "x": 0.0875,
+       "y": 0.4196,
+       "z": 0.2316
+      },
+      {
+       "color": "#f7f6f1",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0656,
+       "tx": -0.1125,
+       "tz": 0.1456,
+       "w": 0.08,
+       "x": -0.1125,
+       "y": 0.4546,
+       "z": 0.1456
+      },
+      {
+       "color": "#f7f6f1",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0656,
+       "tx": -0.0125,
+       "tz": 0.1456,
+       "w": 0.08,
+       "x": -0.0125,
+       "y": 0.4546,
+       "z": 0.1456
+      },
+      {
+       "color": "#f7f6f1",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0656,
+       "tx": 0.0875,
+       "tz": 0.1456,
+       "w": 0.08,
+       "x": 0.0875,
+       "y": 0.4546,
+       "z": 0.1456
+      },
+      {
+       "color": "#f7f6f1",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0656,
+       "tx": -0.1125,
+       "tz": 0.0595,
+       "w": 0.08,
+       "x": -0.1125,
+       "y": 0.4897,
+       "z": 0.0595
+      },
+      {
+       "color": "#f7f6f1",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0656,
+       "tx": -0.0125,
+       "tz": 0.0595,
+       "w": 0.08,
+       "x": -0.0125,
+       "y": 0.4897,
+       "z": 0.0595
+      },
+      {
+       "color": "#f7f6f1",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0656,
+       "tx": 0.0875,
+       "tz": 0.0595,
+       "w": 0.08,
+       "x": 0.0875,
+       "y": 0.4897,
+       "z": 0.0595
+      },
+      {
+       "color": "#6f97b8",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0738,
+       "tx": 0.225,
+       "tz": 0.3177,
+       "w": 0.09,
+       "x": 0.225,
+       "y": 0.3845,
+       "z": 0.3177
+      },
+      {
+       "color": "#6f97b8",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0738,
+       "tx": 0.225,
+       "tz": 0.2316,
+       "w": 0.09,
+       "x": 0.225,
+       "y": 0.4196,
+       "z": 0.2316
+      },
+      {
+       "color": "#d8a24a",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.1025,
+       "tx": 0.355,
+       "tz": 0.2316,
+       "w": 0.125,
+       "x": 0.355,
+       "y": 0.4196,
+       "z": 0.2316
+      },
+      {
+       "color": "#6f97b8",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0738,
+       "tx": 0.225,
+       "tz": 0.1456,
+       "w": 0.09,
+       "x": 0.225,
+       "y": 0.4546,
+       "z": 0.1456
+      },
+      {
+       "color": "#d8a24a",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.1025,
+       "tx": 0.355,
+       "tz": 0.1456,
+       "w": 0.125,
+       "x": 0.355,
+       "y": 0.4546,
+       "z": 0.1456
+      },
+      {
+       "color": "#6f97b8",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.0738,
+       "tx": 0.225,
+       "tz": 0.0595,
+       "w": 0.09,
+       "x": 0.225,
+       "y": 0.4897,
+       "z": 0.0595
+      },
+      {
+       "color": "#c14b40",
+       "d": 0.0651,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0521,
+       "tw": 0.1025,
+       "tx": 0.355,
+       "tz": 0.0595,
+       "w": 0.125,
+       "x": 0.355,
+       "y": 0.4897,
+       "z": 0.0595
+      },
+      {
+       "color": "#5d9a62",
+       "d": 0.0744,
+       "edges": false,
+       "glow": false,
+       "h": 0.05,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0595,
+       "tw": 0.1025,
+       "tx": 0.355,
+       "tz": 0.3177,
+       "w": 0.125,
+       "x": 0.355,
+       "y": 0.3845,
+       "z": 0.3177
+      },
+      {
+       "color": "#4a4e55",
+       "d": 0.3023,
+       "edges": false,
+       "finish": "accent",
+       "glow": false,
+       "h": 0.2083,
+       "round": 0.2,
+       "screen": false,
+       "shape": "rbox",
+       "w": 0.225,
+       "x": -0.3125,
+       "y": 0.4722,
+       "z": -0.0698
+      },
+      {
+       "color": "#ffffff",
+       "d": 0.007,
+       "edges": false,
+       "glow": false,
+       "h": 0.2361,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.007,
+       "tw": 0.155,
+       "tx": -0.3125,
+       "tz": -0.1744,
+       "w": 0.155,
+       "x": -0.3125,
+       "y": 0.6528,
+       "z": -0.0814
+      },
+      {
+       "color": "#7b7f86",
+       "d": 0.0116,
+       "edges": false,
+       "glow": false,
+       "h": 0.0111,
+       "screen": false,
+       "shape": "box",
+       "w": 0.1,
+       "x": -0.325,
+       "y": 0.7278,
+       "z": -0.1047
+      },
+      {
+       "color": "#7b7f86",
+       "d": 0.0116,
+       "edges": false,
+       "glow": false,
+       "h": 0.0111,
+       "screen": false,
+       "shape": "box",
+       "w": 0.08,
+       "x": -0.315,
+       "y": 0.7778,
+       "z": -0.1244
+      },
+      {
+       "color": "#7b7f86",
+       "d": 0.0116,
+       "edges": false,
+       "glow": false,
+       "h": 0.0111,
+       "screen": false,
+       "shape": "box",
+       "w": 0.06,
+       "x": -0.305,
+       "y": 0.8278,
+       "z": -0.1442
+      },
+      {
+       "axis": "x",
+       "color": "#d9d5ca",
+       "d": 0.186,
+       "edges": false,
+       "finish": "body",
+       "glow": false,
+       "h": 0.2139,
+       "pts": [
+        [
+         0.5,
+         -0.5
+        ],
+        [
+         0.1875,
+         0.5
+        ],
+        [
+         -0.5,
+         0.5
+        ],
+        [
+         -0.5,
+         -0.5
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.575,
+       "x": 0.1375,
+       "y": 0.6889,
+       "z": -0.2558
+      },
+      {
+       "axis": "x",
+       "color": "#1f2b26",
+       "d": 0.0535,
+       "edges": false,
+       "glow": false,
+       "h": 0.15,
+       "pts": [
+        [
+         0.5,
+         -0.5
+        ],
+        [
+         -0.3261,
+         0.5
+        ],
+        [
+         -0.5,
+         0.5
+        ],
+        [
+         0.3261,
+         -0.5
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.4875,
+       "x": 0.1375,
+       "y": 0.7278,
+       "z": -0.1884
+      },
+      {
+       "axis": "x",
+       "color": "#7df0a8",
+       "d": 0.0349,
+       "edges": false,
+       "glow": false,
+       "h": 0.0889,
+       "pts": [
+        [
+         0.5,
+         -0.5
+        ],
+        [
+         -0.3,
+         0.5
+        ],
+        [
+         -0.5,
+         0.5
+        ],
+        [
+         0.3,
+         -0.5
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.0525,
+       "x": 0.1175,
+       "y": 0.7611,
+       "z": -0.1837
+      },
+      {
+       "axis": "x",
+       "color": "#7df0a8",
+       "d": 0.0349,
+       "edges": false,
+       "glow": false,
+       "h": 0.0889,
+       "pts": [
+        [
+         0.5,
+         -0.5
+        ],
+        [
+         -0.3,
+         0.5
+        ],
+        [
+         -0.5,
+         0.5
+        ],
+        [
+         0.3,
+         -0.5
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.021,
+       "x": 0.1875,
+       "y": 0.7611,
+       "z": -0.1837
+      },
+      {
+       "axis": "x",
+       "color": "#7df0a8",
+       "d": 0.0349,
+       "edges": false,
+       "glow": false,
+       "h": 0.0889,
+       "pts": [
+        [
+         0.5,
+         -0.5
+        ],
+        [
+         -0.3,
+         0.5
+        ],
+        [
+         -0.5,
+         0.5
+        ],
+        [
+         0.3,
+         -0.5
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.0525,
+       "x": 0.2525,
+       "y": 0.7611,
+       "z": -0.1837
+      },
+      {
+       "axis": "x",
+       "color": "#7df0a8",
+       "d": 0.0349,
+       "edges": false,
+       "glow": false,
+       "h": 0.0889,
+       "pts": [
+        [
+         0.5,
+         -0.5
+        ],
+        [
+         -0.3,
+         0.5
+        ],
+        [
+         -0.5,
+         0.5
+        ],
+        [
+         0.3,
+         -0.5
+        ]
+       ],
+       "screen": false,
+       "shape": "poly",
+       "w": 0.0525,
+       "x": 0.34,
+       "y": 0.7611,
+       "z": -0.1837
       }
      ],
+     "role_names": {
+      "accent": "second",
+      "body": "main"
+     },
      "room": [
       "office",
-      "bedroom",
-      "kids",
-      "hobby"
+      "kitchen",
+      "hobby",
+      "games",
+      "kids"
      ],
      "size": [
-      1.4,
-      1.2,
-      0.74
+      0.4,
+      0.43,
+      0.36
      ],
-     "surface": true,
+     "surface": false,
      "symbol": [
       {
-       "d": 0.5,
-       "fill": false,
+       "d": 1.0,
+       "fill": true,
        "shape": "rect",
        "w": 1.0,
        "x": 0.0,
-       "z": -0.25
-      },
-      {
-       "d": 0.5,
-       "fill": false,
-       "shape": "rect",
-       "w": 0.3571,
-       "x": 0.3214,
-       "z": 0.25
+       "z": 0.0
       }
      ],
      "tags": [
-      "desk",
-      "workstation",
-      "computer desk",
-      "study desk",
-      "home office",
-      "l-desk",
-      "l-shaped desk",
-      "corner desk",
-      "gaming desk"
+      "cash register",
+      "till",
+      "shop till",
+      "cash till",
+      "cash desk",
+      "checkout",
+      "pos",
+      "shop",
+      "cash drawer",
+      "bar till"
      ],
-     "variant": {
-      "en": "140 × 120 right"
-     },
      "vehicle": false,
      "wall_y": 1.0
     },
@@ -34869,11 +35459,438 @@
      "vehicle": false,
      "wall_y": 1.0,
      "watts": 12
+    },
+    {
+     "colors": {
+      "fabric": "#3a3f46"
+     },
+     "electric": false,
+     "group": "seating",
+     "hole": false,
+     "id": "saddle_stool_castors",
+     "mount": "floor",
+     "name": {
+      "en": "Saddle stool on castors"
+     },
+     "parts": [
+      {
+       "color": "#c4c8cd",
+       "d": 0.0643,
+       "edges": false,
+       "finish": "metal",
+       "glow": false,
+       "h": 0.0594,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0893,
+       "tw": 0.0893,
+       "tx": 0.0,
+       "tz": 0.0357,
+       "w": 0.0643,
+       "x": 0.0,
+       "y": 0.0969,
+       "z": 0.4196
+      },
+      {
+       "axis": "x",
+       "color": "#2b2d31",
+       "d": 0.0982,
+       "edges": false,
+       "fix": "wdh",
+       "glow": false,
+       "h": 0.0859,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0893,
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.4286
+      },
+      {
+       "color": "#2b2d31",
+       "d": 0.0286,
+       "edges": false,
+       "glow": false,
+       "h": 0.0469,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0286,
+       "x": 0.0,
+       "y": 0.0703,
+       "z": 0.4286
+      },
+      {
+       "color": "#c4c8cd",
+       "d": 0.0643,
+       "edges": false,
+       "finish": "metal",
+       "glow": false,
+       "h": 0.0594,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0893,
+       "tw": 0.0893,
+       "tx": -0.034,
+       "tz": 0.011,
+       "w": 0.0643,
+       "x": -0.3991,
+       "y": 0.0969,
+       "z": 0.1297
+      },
+      {
+       "axis": "z",
+       "color": "#2b2d31",
+       "d": 0.0982,
+       "edges": false,
+       "fix": "wdh",
+       "glow": false,
+       "h": 0.0859,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0893,
+       "x": -0.4076,
+       "y": 0.0,
+       "z": 0.1324
+      },
+      {
+       "color": "#2b2d31",
+       "d": 0.0286,
+       "edges": false,
+       "glow": false,
+       "h": 0.0469,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0286,
+       "x": -0.4076,
+       "y": 0.0703,
+       "z": 0.1324
+      },
+      {
+       "color": "#c4c8cd",
+       "d": 0.0643,
+       "edges": false,
+       "finish": "metal",
+       "glow": false,
+       "h": 0.0594,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0893,
+       "tw": 0.0893,
+       "tx": -0.021,
+       "tz": -0.0289,
+       "w": 0.0643,
+       "x": -0.2467,
+       "y": 0.0969,
+       "z": -0.3395
+      },
+      {
+       "axis": "x",
+       "color": "#2b2d31",
+       "d": 0.0982,
+       "edges": false,
+       "fix": "wdh",
+       "glow": false,
+       "h": 0.0859,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0893,
+       "x": -0.2519,
+       "y": 0.0,
+       "z": -0.3467
+      },
+      {
+       "color": "#2b2d31",
+       "d": 0.0286,
+       "edges": false,
+       "glow": false,
+       "h": 0.0469,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0286,
+       "x": -0.2519,
+       "y": 0.0703,
+       "z": -0.3467
+      },
+      {
+       "color": "#c4c8cd",
+       "d": 0.0643,
+       "edges": false,
+       "finish": "metal",
+       "glow": false,
+       "h": 0.0594,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0893,
+       "tw": 0.0893,
+       "tx": 0.021,
+       "tz": -0.0289,
+       "w": 0.0643,
+       "x": 0.2467,
+       "y": 0.0969,
+       "z": -0.3395
+      },
+      {
+       "axis": "x",
+       "color": "#2b2d31",
+       "d": 0.0982,
+       "edges": false,
+       "fix": "wdh",
+       "glow": false,
+       "h": 0.0859,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0893,
+       "x": 0.2519,
+       "y": 0.0,
+       "z": -0.3467
+      },
+      {
+       "color": "#2b2d31",
+       "d": 0.0286,
+       "edges": false,
+       "glow": false,
+       "h": 0.0469,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0286,
+       "x": 0.2519,
+       "y": 0.0703,
+       "z": -0.3467
+      },
+      {
+       "color": "#c4c8cd",
+       "d": 0.0643,
+       "edges": false,
+       "finish": "metal",
+       "glow": false,
+       "h": 0.0594,
+       "screen": false,
+       "shape": "loft",
+       "td": 0.0893,
+       "tw": 0.0893,
+       "tx": 0.034,
+       "tz": 0.011,
+       "w": 0.0643,
+       "x": 0.3991,
+       "y": 0.0969,
+       "z": 0.1297
+      },
+      {
+       "axis": "z",
+       "color": "#2b2d31",
+       "d": 0.0982,
+       "edges": false,
+       "fix": "wdh",
+       "glow": false,
+       "h": 0.0859,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0893,
+       "x": 0.4076,
+       "y": 0.0,
+       "z": 0.1324
+      },
+      {
+       "color": "#2b2d31",
+       "d": 0.0286,
+       "edges": false,
+       "glow": false,
+       "h": 0.0469,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0286,
+       "x": 0.4076,
+       "y": 0.0703,
+       "z": 0.1324
+      },
+      {
+       "color": "#c4c8cd",
+       "d": 0.125,
+       "edges": false,
+       "finish": "metal",
+       "glow": false,
+       "h": 0.0781,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.125,
+       "x": 0.0,
+       "y": 0.1094,
+       "z": 0.0
+      },
+      {
+       "color": "#2b2d31",
+       "d": 0.0893,
+       "edges": false,
+       "glow": false,
+       "h": 0.3125,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.0893,
+       "x": 0.0,
+       "y": 0.1562,
+       "z": 0.0
+      },
+      {
+       "color": "#c4c8cd",
+       "d": 0.05,
+       "edges": false,
+       "glow": false,
+       "h": 0.3125,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.05,
+       "x": 0.0,
+       "y": 0.4531,
+       "z": 0.0
+      },
+      {
+       "color": "#2b2d31",
+       "d": 0.3571,
+       "edges": false,
+       "glow": false,
+       "h": 0.0344,
+       "screen": false,
+       "shape": "box",
+       "w": 0.2679,
+       "x": 0.0,
+       "y": 0.7344,
+       "z": 0.0
+      },
+      {
+       "axis": "x",
+       "color": "#2b2d31",
+       "d": 0.0214,
+       "edges": false,
+       "glow": false,
+       "h": 0.0187,
+       "screen": false,
+       "shape": "cyl",
+       "w": 0.2857,
+       "x": 0.25,
+       "y": 0.7437,
+       "z": 0.0357
+      },
+      {
+       "color": "fabric",
+       "d": 0.75,
+       "edges": false,
+       "glow": false,
+       "h": 0.2578,
+       "plan": [
+        [
+         0.0,
+         0.6
+        ],
+        [
+         0.12,
+         0.94
+        ],
+        [
+         0.35,
+         1.0
+        ],
+        [
+         0.6,
+         0.76
+        ],
+        [
+         0.85,
+         0.5
+        ],
+        [
+         1.0,
+         0.34
+        ]
+       ],
+       "round": 0.42,
+       "screen": false,
+       "shape": "shell",
+       "side": [
+        [
+         0.0,
+         0.3,
+         0.8
+        ],
+        [
+         0.07,
+         0.12,
+         1.0
+        ],
+        [
+         0.25,
+         0.0,
+         0.88
+        ],
+        [
+         0.55,
+         0.0,
+         0.7
+        ],
+        [
+         0.82,
+         0.05,
+         0.74
+        ],
+        [
+         0.95,
+         0.12,
+         0.72
+        ],
+        [
+         1.0,
+         0.25,
+         0.55
+        ]
+       ],
+       "taper": 0.5,
+       "w": 0.75,
+       "x": 0.0,
+       "y": 0.7422,
+       "z": 0.0
+      }
+     ],
+     "role_names": {
+      "fabric": "seat",
+      "metal": "base"
+     },
+     "room": [
+      "office",
+      "study",
+      "hobby",
+      "workshop"
+     ],
+     "size": [
+      0.56,
+      0.56,
+      0.64
+     ],
+     "surface": false,
+     "symbol": [
+      {
+       "r": 0.42,
+       "shape": "circle",
+       "x": 0.0,
+       "z": 0.0
+      }
+     ],
+     "tags": [
+      "saddle stool",
+      "saddle chair",
+      "work stool",
+      "salon stool",
+      "swivel stool",
+      "ergonomic stool",
+      "desk stool",
+      "castors",
+      "wheels"
+     ],
+     "vehicle": false,
+     "wall_y": 1.0
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 9,
-   "release_note": "Release 9: no more loose parts: the racing cockpit, whiteboard, monitor arms and desks.",
+   "release": 10,
+   "release_note": "Release 10: a saddle stool on castors and a cash register.",
    "source": "official",
    "thumbnail": "printer_laser_aio",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.office"
@@ -34882,14 +35899,14 @@
    "categories": {
     "heating": 2,
     "kids": 3,
-    "outdoor": 168,
+    "outdoor": 170,
     "pets": 1,
     "sport": 27,
     "vehicle": 241
    },
    "description": "Garden furniture, outdoor items, sport kit and vehicles, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
    "id": "amluto.outdoor",
-   "items": 442,
+   "items": 444,
    "kind": "furniture",
    "licence": "MIT",
    "name": "Garden & outdoor",
@@ -37517,8 +38534,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 18,
-   "release_note": "Release 18: a potting bench with a stone top and shelves, and a new look for the portable pizza oven (#924).",
+   "release": 19,
+   "release_note": "Release 19: a garden arch with climbing roses, a cold frame, and a top of real glass on the small rattan table.",
    "source": "official",
    "thumbnail": "swing_seat_3",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor"
