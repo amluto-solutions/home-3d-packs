@@ -1,6 +1,6 @@
 {
  "format": "home3d-pack-list",
- "made": "2026-12-29T22:32:15Z",
+ "made": "2026-12-30T11:12:15Z",
  "packs": [
   {
    "categories": {
@@ -31863,10 +31863,10 @@
    "thumbnail": "bath_roll_top_1700"
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Czech texts for Home 3D.",
    "folder": "amluto.lang-cs",
-   "hash": "sha256:ab0c5fcc4a30216910ed626ee74fd26f38a19b639365435160b352f9db59fdde",
+   "hash": "sha256:3f98399bd8838f09143774fff71afae865ad10c7f40a2e201bb59093c5ecadba",
    "id": "amluto.lang-cs",
    "items": 0,
    "kind": "language",
@@ -31874,16 +31874,16 @@
    "licence": "MIT",
    "name": "Čeština",
    "publisher": "Amluto Solutions",
-   "release": 37,
-   "release_note": "The texts of the home switcher.",
+   "release": 38,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Danish texts for Home 3D.",
    "folder": "amluto.lang-da",
-   "hash": "sha256:56459cb258a2f540f095785839a701de8f520963caa1cf7c6b2e08bbe3624f11",
+   "hash": "sha256:2e26ad55828d2edf3d88a2379e56d88d7f887aefd98ce6a8ed84950fee7b9e41",
    "id": "amluto.lang-da",
    "items": 0,
    "kind": "language",
@@ -31891,16 +31891,16 @@
    "licence": "MIT",
    "name": "Dansk",
    "publisher": "Amluto Solutions",
-   "release": 36,
-   "release_note": "The texts of the home switcher.",
+   "release": 37,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "German texts for Home 3D.",
    "folder": "amluto.lang-de",
-   "hash": "sha256:de5e8259fe38fb873c4d2da882563e68d2240b1102e012353ad5fab797db5316",
+   "hash": "sha256:2ed5f3ae15e6591a130a8a9cb62a4acf40f418c0cf1ca909de7a8798dd71679b",
    "id": "amluto.lang-de",
    "items": 0,
    "kind": "language",
@@ -31908,16 +31908,16 @@
    "licence": "MIT",
    "name": "Deutsch",
    "publisher": "Amluto Solutions",
-   "release": 36,
-   "release_note": "The texts of the home switcher.",
+   "release": 37,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Spanish texts for Home 3D.",
    "folder": "amluto.lang-es",
-   "hash": "sha256:8557e8c7452084cbb9ab510ad1a08ab238c84412e0aeec1690b7555a2de94693",
+   "hash": "sha256:c370eadf424daaf2f9101fb39bfaede60aa492e591dc8ac891c7d310a8c6ba5f",
    "id": "amluto.lang-es",
    "items": 0,
    "kind": "language",
@@ -31925,16 +31925,16 @@
    "licence": "MIT",
    "name": "Español",
    "publisher": "Amluto Solutions",
-   "release": 37,
-   "release_note": "The texts of the home switcher.",
+   "release": 38,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Finnish texts for Home 3D.",
    "folder": "amluto.lang-fi",
-   "hash": "sha256:a811cd29fe5e0245bbf3c937408d763875e9859e03324e0db1ec3a2e3484a538",
+   "hash": "sha256:39115cf3e848c0e3baa723cb62a6535aa1943f5a83158d59cccb2ecdf1bce12b",
    "id": "amluto.lang-fi",
    "items": 0,
    "kind": "language",
@@ -31942,16 +31942,16 @@
    "licence": "MIT",
    "name": "Suomi",
    "publisher": "Amluto Solutions",
-   "release": 37,
-   "release_note": "The texts of the home switcher.",
+   "release": 38,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "French texts for Home 3D.",
    "folder": "amluto.lang-fr",
-   "hash": "sha256:84a37642998c951721600aa032119479e25f7b28f9fd2aafbe806c7c6274deb4",
+   "hash": "sha256:5df4fe8eff203f289cc672764b271ae7f35d546527a8a1ba37b65b87219cd08c",
    "id": "amluto.lang-fr",
    "items": 0,
    "kind": "language",
@@ -31959,16 +31959,16 @@
    "licence": "MIT",
    "name": "Français",
    "publisher": "Amluto Solutions",
-   "release": 37,
-   "release_note": "The texts of the home switcher.",
+   "release": 38,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Hungarian texts for Home 3D.",
    "folder": "amluto.lang-hu",
-   "hash": "sha256:48a358dae1cb82bb855465c10539f3e9aa19a4b7e2d31f4286fe6c6ddbec15e6",
+   "hash": "sha256:3217016d8511213f8741645df2d2d96ff49254e6bb4f55548c61645d36c6c769",
    "id": "amluto.lang-hu",
    "items": 0,
    "kind": "language",
@@ -31976,16 +31976,16 @@
    "licence": "MIT",
    "name": "Magyar",
    "publisher": "Amluto Solutions",
-   "release": 37,
-   "release_note": "The texts of the home switcher.",
+   "release": 38,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Italian texts for Home 3D.",
    "folder": "amluto.lang-it",
-   "hash": "sha256:1d5ec579940575ff088128fc8c7bf34ada338a08f1174eb7db73b9a6cb2058d3",
+   "hash": "sha256:1af59b72fcc8e7ad11bf30fb0307f08417a22f2b363cfe86b7a10368c6d658af",
    "id": "amluto.lang-it",
    "items": 0,
    "kind": "language",
@@ -31993,16 +31993,16 @@
    "licence": "MIT",
    "name": "Italiano",
    "publisher": "Amluto Solutions",
-   "release": 37,
-   "release_note": "The texts of the home switcher.",
+   "release": 38,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Norwegian Bokmål texts for Home 3D.",
    "folder": "amluto.lang-nb",
-   "hash": "sha256:a699b2f5d182b15d61a0b947f063e8f079bdb953eb90ac97aeb5a1e9862c7266",
+   "hash": "sha256:50c1011decad0c217c4d640d881c1164ca6300fbd72c183c4f2626a0730d0e6c",
    "id": "amluto.lang-nb",
    "items": 0,
    "kind": "language",
@@ -32010,16 +32010,16 @@
    "licence": "MIT",
    "name": "Norsk bokmål",
    "publisher": "Amluto Solutions",
-   "release": 37,
-   "release_note": "The texts of the home switcher.",
+   "release": 38,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Dutch texts for Home 3D.",
    "folder": "amluto.lang-nl",
-   "hash": "sha256:ea31444acabdee8fc6dd7ffe1b84ef332120ffc6ef25112a15843c51371cc0d1",
+   "hash": "sha256:62134d1e61ab4d1865482fce4670db9038e84cc8d3fda111f90c827643c1dd02",
    "id": "amluto.lang-nl",
    "items": 0,
    "kind": "language",
@@ -32027,16 +32027,16 @@
    "licence": "MIT",
    "name": "Nederlands",
    "publisher": "Amluto Solutions",
-   "release": 37,
-   "release_note": "The texts of the home switcher.",
+   "release": 38,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Norwegian Nynorsk texts for Home 3D.",
    "folder": "amluto.lang-nn",
-   "hash": "sha256:666ab8bfce28252e977835ca3dbe10ecc7e6715e10bc4faabf4d71ae4794fc41",
+   "hash": "sha256:587970e7d34714e641da03aa8f10b689c57a6e6f53a3d0b475c29d2f97a13ece",
    "id": "amluto.lang-nn",
    "items": 0,
    "kind": "language",
@@ -32044,16 +32044,16 @@
    "licence": "MIT",
    "name": "Norsk nynorsk",
    "publisher": "Amluto Solutions",
-   "release": 36,
-   "release_note": "The texts of the home switcher.",
+   "release": 37,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Polish texts for Home 3D.",
    "folder": "amluto.lang-pl",
-   "hash": "sha256:dbac3fb5e97ac02e143328e8aa60cceb423c1e8f0900c3a9a463bdb2f4c0a9ef",
+   "hash": "sha256:1c36e8233362ea004db087dbda1f6bab2e3ce891df2b8158c4216639a57c68e2",
    "id": "amluto.lang-pl",
    "items": 0,
    "kind": "language",
@@ -32061,16 +32061,16 @@
    "licence": "MIT",
    "name": "Polski",
    "publisher": "Amluto Solutions",
-   "release": 37,
-   "release_note": "The texts of the home switcher.",
+   "release": 38,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Portuguese texts for Home 3D.",
    "folder": "amluto.lang-pt",
-   "hash": "sha256:364e9b59bed12cc3eef8cae761371dc003519d2a2739611b40af7533757c52fd",
+   "hash": "sha256:1f8badeb1e5e8616f17ed28e5451f6399f6a32b1d86e5843e14f64df10b0becf",
    "id": "amluto.lang-pt",
    "items": 0,
    "kind": "language",
@@ -32078,16 +32078,16 @@
    "licence": "MIT",
    "name": "Português",
    "publisher": "Amluto Solutions",
-   "release": 37,
-   "release_note": "The texts of the home switcher.",
+   "release": 38,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Romanian texts for Home 3D.",
    "folder": "amluto.lang-ro",
-   "hash": "sha256:6a43dffc8a0c479f85e2872e8d54a13f3d095106257739866a93f20497baf3ea",
+   "hash": "sha256:1c1861ef27e5e8e632d573e3547b9bb3bc175330a8219b066b24cd3205e4359b",
    "id": "amluto.lang-ro",
    "items": 0,
    "kind": "language",
@@ -32095,16 +32095,16 @@
    "licence": "MIT",
    "name": "Română",
    "publisher": "Amluto Solutions",
-   "release": 37,
-   "release_note": "The texts of the home switcher.",
+   "release": 38,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Slovenian texts for Home 3D.",
    "folder": "amluto.lang-sl",
-   "hash": "sha256:05e160408cd6b55ba7038bb568438da37264c0000aa5566534a8c7b48b88291f",
+   "hash": "sha256:83668ad39167dd9a8bce060019e596be9393871abc37b993b4496db96ea0f5e2",
    "id": "amluto.lang-sl",
    "items": 0,
    "kind": "language",
@@ -32112,16 +32112,16 @@
    "licence": "MIT",
    "name": "Slovenščina",
    "publisher": "Amluto Solutions",
-   "release": 37,
-   "release_note": "The texts of the home switcher.",
+   "release": 38,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Swedish texts for Home 3D.",
    "folder": "amluto.lang-sv",
-   "hash": "sha256:804f22076a200f3a02f7e9af3a946447178a5c16a8a647b00940d4f245cb3bd5",
+   "hash": "sha256:42742f5e487ce275d12133cff9dd57a9e2479cd9e0f86c1507a488a308cb80dd",
    "id": "amluto.lang-sv",
    "items": 0,
    "kind": "language",
@@ -32129,16 +32129,16 @@
    "licence": "MIT",
    "name": "Svenska",
    "publisher": "Amluto Solutions",
-   "release": 36,
-   "release_note": "The texts of the home switcher.",
+   "release": 37,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Simplified Chinese texts for Home 3D.",
    "folder": "amluto.lang-zh",
-   "hash": "sha256:d9f6c1580914c1a3bd14bb20690e4838b1231bcf680aa35d9ce400c1351c8fdc",
+   "hash": "sha256:c696089528f1ac44c3fb04116324c5a475529f01b1a0dad8e83a5b81b3722a74",
    "id": "amluto.lang-zh",
    "items": 0,
    "kind": "language",
@@ -32146,16 +32146,16 @@
    "licence": "MIT",
    "name": "中文（简体）",
    "publisher": "Amluto Solutions",
-   "release": 37,
-   "release_note": "The texts of the home switcher.",
+   "release": 38,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
-   "commit": "6ff3f20d0f81ae4b1814696cceed734336ef1c10",
+   "commit": "e588f1d246f383b41aa0932bf9503d9b19448a0c",
    "description": "Traditional Chinese texts for Home 3D.",
    "folder": "amluto.lang-zh-hant",
-   "hash": "sha256:bad10b34660fd77026414c4ff0baf39717d131be985bb933691f5ba44faf8157",
+   "hash": "sha256:6a6edbbab404920adcbad4e8a591627160139bad13ed082004c40921918caf83",
    "id": "amluto.lang-zh-hant",
    "items": 0,
    "kind": "language",
@@ -32163,10 +32163,10 @@
    "licence": "MIT",
    "name": "中文（繁體）",
    "publisher": "Amluto Solutions",
-   "release": 37,
-   "release_note": "The texts of the home switcher.",
+   "release": 38,
+   "release_note": "The texts of the import from NeonPlan 3D.",
    "repo": "amluto-solutions/home-3d-packs",
-   "texts": 6226
+   "texts": 6237
   },
   {
    "categories": {
