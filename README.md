@@ -1,6 +1,6 @@
 # Home 3D packs
 
-4,052 free items, 14 styles and 18 languages in 45 packs for
+4,152 free items, 14 styles and 18 languages in 49 packs for
 [Home 3D](https://github.com/amluto-solutions/home-3d), the 3D plan of your house in Home Assistant.
 
 **[See every pack and install it on packs.home3d.amluto.com](https://packs.home3d.amluto.com)**
@@ -21,11 +21,12 @@ You need Home 3D 2.0 or newer. To install by hand, copy the link in the Files co
 
 ## Furniture
 
-9 of the 22 come with Home 3D.
+9 of the 26 come with Home 3D.
 
 | Pack | Items | Comes with Home 3D | Files |
 |---|---:|:---:|---|
 | [Celebrations & home bar](https://packs.home3d.amluto.com/packs/amluto.celebrations) | 46 | No | [`amluto.celebrations`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.celebrations) |
+| [Christmas lights](https://packs.home3d.amluto.com/packs/amluto.lights-christmas) | 25 | No | [`amluto.lights-christmas`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lights-christmas) |
 | [Easter](https://packs.home3d.amluto.com/packs/amluto.easter) | 23 | No | [`amluto.easter`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.easter) |
 | [Festive & Christmas](https://packs.home3d.amluto.com/packs/amluto.festive) | 148 | No | [`amluto.festive`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.festive) |
 | [Games & sport](https://packs.home3d.amluto.com/packs/amluto.games) | 96 | No | [`amluto.games`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.games) |
@@ -35,7 +36,10 @@ You need Home 3D 2.0 or newer. To install by hand, copy the link in the Files co
 | [Halloween](https://packs.home3d.amluto.com/packs/amluto.halloween) | 29 | No | [`amluto.halloween`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.halloween) |
 | [Hobby & fitness](https://packs.home3d.amluto.com/packs/amluto.hobby) | 104 | No | [`amluto.hobby`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.hobby) |
 | [IKEA UK range](https://packs.home3d.amluto.com/packs/amluto.ikea-uk) | 553 | No | [`amluto.ikea-uk`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.ikea-uk) |
+| [LED strips & neon](https://packs.home3d.amluto.com/packs/amluto.lights-strips) | 25 | No | [`amluto.lights-strips`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lights-strips) |
 | [Makers](https://packs.home3d.amluto.com/packs/amluto.makers) | 147 | No | [`amluto.makers`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.makers) |
+| [Modern indoor lights](https://packs.home3d.amluto.com/packs/amluto.lights-modern) | 30 | No | [`amluto.lights-modern`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lights-modern) |
+| [Outdoor lights](https://packs.home3d.amluto.com/packs/amluto.lights-outdoor) | 20 | No | [`amluto.lights-outdoor`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lights-outdoor) |
 | [UniFi](https://packs.home3d.amluto.com/packs/amluto.unifi) | 196 | No | [`amluto.unifi`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.unifi) |
 | [Valentine's Day](https://packs.home3d.amluto.com/packs/amluto.valentine) | 23 | No | [`amluto.valentine`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.valentine) |
 | [Bedroom & kids](https://packs.home3d.amluto.com/packs/amluto.bedroom) | 95 | Yes | [`amluto.bedroom`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.bedroom) |
