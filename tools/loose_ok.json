@@ -2,6 +2,8 @@
   "items": {
     "amluto.bedroom/toy_storage_bins": {"loose": 6, "why": "the bins slide in with a gap"},
     "amluto.celebrations/valentine_candles_petals": {"loose": 3, "why": "flames above their wicks, in glasses"},
+    "amluto.decor/tablecloth_rect_hanging_160": {"loose": 1, "why": "the table under it is an item of its own"},
+    "amluto.decor/tablecloth_round_hanging_120": {"loose": 1, "why": "the table under it is an item of its own"},
     "amluto.festive/curtain_lights_window_colour": {"loose": 6, "why": "light strings hang free in front of the window"},
     "amluto.festive/curtain_lights_window_warm": {"loose": 6, "why": "light strings hang free in front of the window"},
     "amluto.festive/snow_globe": {"loose": 6, "why": "snowflakes in the glass"},
