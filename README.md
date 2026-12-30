@@ -3,7 +3,7 @@
 4,052 free items, 14 styles and 18 languages in 45 packs for
 [Home 3D](https://github.com/amluto-solutions/home-3d), the 3D plan of your house in Home Assistant.
 
-**[See every pack and install it on packs.home3d.amluto.com](https://packs.home3d.amluto.com)** · **[☕ Buy us a coffee](https://ko-fi.com/amluto)**
+**[See every pack and install it on packs.home3d.amluto.com](https://packs.home3d.amluto.com)**
 
 | [Games & sport](https://packs.home3d.amluto.com/packs/amluto.games) | [Hobby & fitness](https://packs.home3d.amluto.com/packs/amluto.hobby) | [Festive & Christmas](https://packs.home3d.amluto.com/packs/amluto.festive) |
 |:---:|:---:|:---:|
@@ -106,6 +106,8 @@ Assistant checks the files again when you install. [How safety works](https://pa
 
 [Tell us in the Home 3D repository](https://github.com/amluto-solutions/home-3d/issues/new/choose). The
 folders here are made from the packs there, so a change made here is lost with the next release.
+
+The packs are free. If you find them useful, you're welcome to [buy us a coffee](https://ko-fi.com/amluto). No need to, but thank you if you do.
 
 ## Licence
 
