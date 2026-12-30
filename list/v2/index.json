@@ -51362,6 +51362,18 @@
    ]
   },
   {
+   "id": "lights",
+   "name": {
+    "en": "Lights"
+   },
+   "packs": [
+    "amluto.lights-strips",
+    "amluto.lights-modern",
+    "amluto.lights-outdoor",
+    "amluto.lights-christmas"
+   ]
+  },
+  {
    "id": "hobbies",
    "name": {
     "en": "Hobbies"
