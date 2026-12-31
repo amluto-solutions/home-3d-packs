@@ -1,6 +1,6 @@
 {
  "format": "home3d-pack-list",
- "made": "2026-12-31T09:29:28Z",
+ "made": "2026-12-31T09:54:59Z",
  "packs": [
   {
    "categories": {
@@ -23809,10 +23809,10 @@
     "outdoor": 91,
     "plant": 44
    },
-   "commit": "d302fe5ee58fdabab243d79209b74add639bfe9f",
+   "commit": "70942517e92cf9ae3c0c6675205da04a68dbcdeb",
    "description": "Raised beds and planters, fruit, vegetables and herbs, greenhouses and a whole orchard with its picking gear.",
    "folder": "amluto.garden-kitchen",
-   "hash": "sha256:b72e0a75cd807c3242ca6a7380f8233701102b22044cfbf2262f4c6e0799f5e3",
+   "hash": "sha256:2f6feb3690e8cd1098c10286478c3090425145e538a0c2ef6776feb885f9ee23",
    "id": "amluto.garden-kitchen",
    "items": 135,
    "kind": "furniture",
@@ -31988,7 +31988,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 1,
+   "release": 2,
+   "release_note": "Release 2: the kale patch is lighter to draw.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "balcony_corner_planter_fan_trellis"
   },
@@ -54551,10 +54552,10 @@
     "outdoor": 75,
     "plant": 491
    },
-   "commit": "d302fe5ee58fdabab243d79209b74add639bfe9f",
+   "commit": "70942517e92cf9ae3c0c6675205da04a68dbcdeb",
    "description": "Grass in several lengths, soils and mulches, raised beds and 140 garden plants: flowers, shrubs, climbers, trees and hedges.",
    "folder": "amluto.outdoor-plants",
-   "hash": "sha256:b4e03da26a3966ac49e455a74e0e569c9a7b1091faf4dc8d530996de7ef7a2bb",
+   "hash": "sha256:1315da609925a4138564355251b9b61b11817cdcde4111a9047e55324cf00872",
    "id": "amluto.outdoor-plants",
    "items": 566,
    "kind": "furniture",
@@ -55426,8 +55427,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 7,
-   "release_note": "Release 7: 90 more plants: flowers, shrubs, climbers, trees, hedges and topiary.",
+   "release": 8,
+   "release_note": "Release 8: seven plants are lighter to draw. Release 7: 90 more plants: flowers, shrubs, climbers, trees, hedges and topiary.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "foxglove_pink_large"
   },
