@@ -1,6 +1,6 @@
 # Home 3D packs
 
-4,561 free items, 14 styles and 18 languages in 53 packs for
+4,953 free items, 14 styles and 18 languages in 56 packs for
 [Home 3D](https://github.com/amluto-solutions/home-3d), the 3D plan of your house in Home Assistant.
 
 **[See every pack and install it on packs.home3d.amluto.com](https://packs.home3d.amluto.com)**
@@ -21,13 +21,16 @@ You need Home 3D 2.0 or newer. To install by hand, copy the link in the Files co
 
 ## Furniture
 
-9 of the 30 come with Home 3D.
+9 of the 33 come with Home 3D.
 
 | Pack | Items | Comes with Home 3D | Files |
 |---|---:|:---:|---|
 | [Celebrations & home bar](https://packs.home3d.amluto.com/packs/amluto.celebrations) | 46 | No | [`amluto.celebrations`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.celebrations) |
 | [Christmas lights](https://packs.home3d.amluto.com/packs/amluto.lights-christmas) | 25 | No | [`amluto.lights-christmas`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lights-christmas) |
+| [Curtains, blinds & shutters](https://packs.home3d.amluto.com/packs/amluto.windows) | 95 | No | [`amluto.windows`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.windows) |
 | [Easter](https://packs.home3d.amluto.com/packs/amluto.easter) | 23 | No | [`amluto.easter`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.easter) |
+| [Electrical](https://packs.home3d.amluto.com/packs/amluto.electrical) | 168 | No | [`amluto.electrical`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.electrical) |
+| [European home](https://packs.home3d.amluto.com/packs/amluto.european-home) | 129 | No | [`amluto.european-home`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.european-home) |
 | [Festive & Christmas](https://packs.home3d.amluto.com/packs/amluto.festive) | 148 | No | [`amluto.festive`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.festive) |
 | [Games & sport](https://packs.home3d.amluto.com/packs/amluto.games) | 96 | No | [`amluto.games`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.games) |
 | [Garage & workshop](https://packs.home3d.amluto.com/packs/amluto.workshop) | 27 | No | [`amluto.workshop`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.workshop) |
