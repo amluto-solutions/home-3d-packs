@@ -31970,7 +31970,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 1,
+   "release": 2,
+   "release_note": "Release 2: the kale patch is lighter to draw.",
    "source": "official",
    "thumbnail": "balcony_corner_planter_fan_trellis",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.garden-kitchen"
@@ -55334,8 +55335,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 7,
-   "release_note": "Release 7: 90 more plants: flowers, shrubs, climbers, trees, hedges and topiary.",
+   "release": 8,
+   "release_note": "Release 8: seven plants are lighter to draw. Release 7: 90 more plants: flowers, shrubs, climbers, trees, hedges and topiary.",
    "source": "official",
    "thumbnail": "foxglove_pink_large",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor-plants"
