@@ -53970,7 +53970,7 @@
     "plant": 13,
     "seating": 22,
     "sofa": 29,
-    "storage": 126,
+    "storage": 130,
     "table": 35,
     "throw": 3,
     "tray": 2,
@@ -53978,7 +53978,7 @@
    },
    "description": "IKEA UK bestsellers in their sizes, modelled for Home 3D from simple shapes. Search by the readable name or the IKEA name. Not made or endorsed by IKEA.",
    "id": "amluto.ikea-uk",
-   "items": 553,
+   "items": 557,
    "kind": "furniture",
    "licence": "MIT",
    "name": "IKEA UK range",
@@ -55030,8 +55030,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 13,
-   "release_note": "Release 13: the drawer of the two ALEX desks stays in one piece when open. Release 12: no more loose parts: chair stars, stools, lamps, trolleys and plants.",
+   "release": 14,
+   "release_note": "Release 14: the KALLAX 4x1, 3x2, 4x2 and 4x3, lying on their side.",
    "source": "official",
    "thumbnail": "poang_armchair",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.ikea-uk"
