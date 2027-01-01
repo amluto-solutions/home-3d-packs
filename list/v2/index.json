@@ -1,6 +1,6 @@
 {
  "format": "home3d-pack-list",
- "made": "2026-12-31T10:50:01Z",
+ "made": "2027-01-01T15:25:57Z",
  "packs": [
   {
    "categories": {
@@ -54003,18 +54003,18 @@
     "plant": 13,
     "seating": 22,
     "sofa": 29,
-    "storage": 126,
+    "storage": 130,
     "table": 35,
     "throw": 3,
     "tray": 2,
     "vase": 4
    },
-   "commit": "3a3c76335fac1d20971fe8887be83c0c739129a9",
+   "commit": "98be5e2405af1791ff67afb3188811a1954625ad",
    "description": "IKEA UK bestsellers in their sizes, modelled for Home 3D from simple shapes. Search by the readable name or the IKEA name. Not made or endorsed by IKEA.",
    "folder": "amluto.ikea-uk",
-   "hash": "sha256:ce8db38ed8826f26d5eef91da404f2ac621f4a926baa18fc387a8f76b5f96d22",
+   "hash": "sha256:26814eddb1f5aae5bf3827be86004e2b1bbad5e4e0b7594caf288f9e2cd1dc9e",
    "id": "amluto.ikea-uk",
-   "items": 553,
+   "items": 557,
    "kind": "furniture",
    "licence": "MIT",
    "name": "IKEA UK range",
@@ -55066,8 +55066,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 13,
-   "release_note": "Release 13: the drawer of the two ALEX desks stays in one piece when open. Release 12: no more loose parts: chair stars, stools, lamps, trolleys and plants.",
+   "release": 14,
+   "release_note": "Release 14: the KALLAX 4x1, 3x2, 4x2 and 4x3, lying on their side.",
    "repo": "amluto-solutions/home-3d-packs",
    "thumbnail": "poang_armchair"
   },
