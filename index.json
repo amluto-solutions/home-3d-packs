@@ -5,12 +5,12 @@
    "categories": {
     "bed": 28,
     "kids": 30,
-    "storage": 36,
+    "storage": 38,
     "table": 1
    },
    "description": "Beds, kids' furniture and storage for bedrooms and nurseries, modelled for Home 3D from simple shapes. Ships with the app and works offline.",
    "id": "amluto.bedroom",
-   "items": 95,
+   "items": 97,
    "kind": "furniture",
    "licence": "MIT",
    "name": "Bedroom & kids",
@@ -2398,8 +2398,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 12,
-   "release_note": "Release 12: the cube shelves and the shelf with toy bins have a back. Release 11: no more loose parts: the pram, pushchair and slide beds.",
+   "release": 13,
+   "release_note": "Release 13: the cube shelf 4 × 1 and 4 × 2, lying on their side.",
    "source": "official",
    "thumbnail": "dolls_house_georgian",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.bedroom"
@@ -6534,8 +6534,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 4,
-   "release_note": "Release 4: no more loose parts: the balloon arch, cake candles and rose bouquet. Release 3: the cloth of the party table takes a colour of your own (#677).",
+   "release": 5,
+   "release_note": "Release 5: the light strip at the foot of the home bar shows.",
    "source": "official",
    "thumbnail": "bar_cart",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.celebrations"
@@ -53954,31 +53954,33 @@
   {
    "categories": {
     "appliance": 8,
-    "bath": 16,
-    "bed": 34,
-    "candle": 10,
-    "cushion": 4,
-    "deco": 56,
+    "bath": 59,
+    "bed": 71,
+    "candle": 14,
+    "cushion": 7,
+    "deco": 64,
     "frame": 15,
-    "household": 2,
-    "kids": 35,
-    "kitchen": 26,
-    "lamp": 65,
-    "media": 15,
-    "office": 25,
-    "outdoor": 8,
-    "plant": 13,
-    "seating": 22,
-    "sofa": 29,
-    "storage": 130,
-    "table": 35,
+    "household": 12,
+    "kids": 59,
+    "kitchen": 45,
+    "lamp": 82,
+    "media": 26,
+    "office": 46,
+    "outdoor": 22,
+    "pets": 1,
+    "plant": 42,
+    "seating": 47,
+    "sofa": 50,
+    "storage": 229,
+    "table": 50,
+    "tech": 1,
     "throw": 3,
     "tray": 2,
-    "vase": 4
+    "vase": 11
    },
    "description": "IKEA UK bestsellers in their sizes, modelled for Home 3D from simple shapes. Search by the readable name or the IKEA name. Not made or endorsed by IKEA.",
    "id": "amluto.ikea-uk",
-   "items": 557,
+   "items": 966,
    "kind": "furniture",
    "licence": "MIT",
    "name": "IKEA UK range",
@@ -54397,6 +54399,79 @@
      "wall_y": 1.0
     },
     {
+     "colors": {
+      "accent": "#e3e2de",
+      "cushion": "#d3d2ce",
+      "fabric": "#f1f0ec",
+      "metal": "#a9abae",
+      "white": "#f4f3f0"
+     },
+     "electric": false,
+     "family": "abygda_foam_mattress",
+     "group": "bed",
+     "hole": false,
+     "id": "abygda_foam_mattress_00481508",
+     "ikea": "ÅBYGDA",
+     "mount": "floor",
+     "name": {
+      "en": "Foam mattress 135x190x16 cm"
+     },
+     "parts": [
+      {
+       "color": "fabric",
+       "d": 1.0,
+       "edges": false,
+       "glow": false,
+       "h": 0.88,
+       "round": 0.14,
+       "screen": false,
+       "shape": "rbox",
+       "w": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      {
+       "color": "white",
+       "d": 0.9989,
+       "edges": false,
+       "glow": false,
+       "h": 0.18,
+       "round": 0.45,
+       "screen": false,
+       "shape": "rbox",
+       "w": 0.9985,
+       "x": 0.0,
+       "y": 0.82,
+       "z": 0.0
+      }
+     ],
+     "room": [
+      "bedroom",
+      "kids",
+      "dressing"
+     ],
+     "size": [
+      1.35,
+      1.9,
+      0.16
+     ],
+     "surface": true,
+     "tags": [
+      "mattress",
+      "foam",
+      "bed",
+      "firm",
+      "white",
+      "standard double"
+     ],
+     "variant": {
+      "en": "135x190x16 cm"
+     },
+     "vehicle": false,
+     "wall_y": 1.0
+    },
+    {
      "electric": false,
      "group": "deco",
      "hole": false,
@@ -54689,349 +54764,199 @@
     },
     {
      "electric": false,
-     "family": "blahaj_soft_toy",
-     "group": "kids",
+     "family": "braviken_washbasin",
+     "group": "bath",
      "hole": false,
-     "id": "blahaj_shark_100",
-     "ikea": "BLÅHAJ",
-     "mount": "floor",
+     "id": "braviken_washbasin_30135446",
+     "ikea": "BRÅVIKEN",
+     "mount": "surface",
      "name": {
-      "en": "Soft toy shark 100 cm"
+      "en": "Wide rim washbasin 100x48x10 cm"
      },
      "parts": [
-      {
-       "color": "fabric",
-       "d": 0.9444,
-       "edges": false,
-       "glow": false,
-       "h": 0.9824,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.62,
-       "x": 0.08,
-       "y": 0.0176,
-       "z": 0.0
-      },
-      {
-       "color": "fabric",
-       "d": 0.7778,
-       "edges": false,
-       "glow": false,
-       "h": 0.7719,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.36,
-       "x": 0.32,
-       "y": 0.0526,
-       "z": 0.0
-      },
-      {
-       "color": "fabric",
-       "d": 0.5556,
-       "edges": false,
-       "glow": false,
-       "h": 0.5965,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.4,
-       "x": -0.2,
-       "y": 0.0877,
-       "z": 0.0
-      },
       {
        "color": "white",
-       "d": 0.7222,
-       "edges": false,
-       "glow": false,
-       "h": 0.3508,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.5,
-       "x": 0.09,
-       "y": 0.0,
-       "z": 0.0278
-      },
-      {
-       "color": "fabric",
-       "d": 0.0833,
-       "edges": false,
-       "glow": false,
-       "h": 0.9123,
-       "screen": false,
-       "shape": "loft",
-       "td": 0.0556,
-       "tw": 0.1,
-       "tx": -0.48,
-       "tz": 0.0,
-       "w": 0.1,
-       "x": -0.43,
-       "y": 0.0176,
-       "z": 0.0
-      },
-      {
-       "color": "fabric",
-       "d": 0.0833,
-       "edges": false,
-       "glow": false,
-       "h": 0.3508,
-       "screen": false,
-       "shape": "loft",
-       "td": 0.0278,
-       "tw": 0.03,
-       "tx": -0.05,
-       "tz": 0.0,
-       "w": 0.16,
-       "x": 0.0,
-       "y": 0.6492,
-       "z": 0.0
-      },
-      {
-       "color": "fabric",
-       "d": 0.2778,
-       "edges": false,
-       "glow": false,
-       "h": 0.1053,
-       "screen": false,
-       "shape": "loft",
-       "td": 0.1111,
-       "tw": 0.05,
-       "tx": 0.06,
-       "tz": -0.4835,
-       "w": 0.14,
-       "x": 0.14,
-       "y": 0.0662,
-       "z": -0.3724
-      },
-      {
-       "color": "fabric",
-       "d": 0.2778,
-       "edges": false,
-       "glow": false,
-       "h": 0.1053,
-       "screen": false,
-       "shape": "loft",
-       "td": 0.1111,
-       "tw": 0.05,
-       "tx": 0.06,
-       "tz": 0.4921,
-       "w": 0.14,
-       "x": 0.14,
-       "y": 0.0407,
-       "z": 0.381
-      },
-      {
-       "color": "dark",
-       "d": 0.0556,
-       "edges": false,
-       "fix": "wdh",
-       "glow": false,
-       "h": 0.0877,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.025,
-       "x": 0.42,
-       "y": 0.3334,
-       "z": 0.2222
-      },
-      {
-       "color": "dark",
-       "d": 0.0556,
-       "edges": false,
-       "fix": "wdh",
-       "glow": false,
-       "h": 0.0877,
-       "screen": false,
-       "shape": "sphere",
-       "w": 0.025,
-       "x": 0.42,
-       "y": 0.3334,
-       "z": -0.2222
-      }
-     ],
-     "room": [
-      "kids",
-      "bedroom",
-      "living"
-     ],
-     "size": [
-      1.0,
-      0.36,
-      0.3
-     ],
-     "surface": false,
-     "tags": [
-      "BLAHAJ",
-      "shark",
-      "soft toy",
-      "plush",
-      "cuddly toy",
-      "stuffed animal",
-      "grey",
-      "blue",
-      "large"
-     ],
-     "variant": {
-      "en": "100 cm"
-     },
-     "vehicle": false,
-     "wall_y": 1.0
-    },
-    {
-     "electric": false,
-     "family": "borgeby_table",
-     "group": "table",
-     "hole": false,
-     "id": "borgeby_coffee_table_70",
-     "ikea": "BORGEBY",
-     "mount": "floor",
-     "name": {
-      "en": "Round coffee table 70 cm"
-     },
-     "parts": [
-      {
-       "color": "wood",
        "d": 1.0,
        "edges": false,
-       "fix": "h",
        "glow": false,
-       "h": 0.0444,
+       "h": 0.2,
        "screen": false,
-       "shape": "cyl",
+       "shape": "box",
        "w": 1.0,
        "x": 0.0,
-       "y": 0.9556,
+       "y": 0.0,
        "z": 0.0
       },
       {
-       "color": "wood",
+       "axis": "y",
+       "color": "white",
        "d": 1.0,
        "edges": false,
-       "fix": "h",
        "glow": false,
-       "h": 0.0556,
-       "profile": [
+       "h": 0.79,
+       "pts": [
         [
-         0.97,
-         0.0
+         -0.5,
+         -0.5
         ],
         [
-         1.0,
-         0.0
+         0.5,
+         -0.5
         ],
         [
-         1.0,
-         1.0
+         0.5,
+         0.5
         ],
         [
-         0.97,
-         1.0
+         -0.5,
+         0.5
+        ],
+        [
+         -0.5,
+         -0.4998
+        ],
+        [
+         -0.3902,
+         -0.1504
+        ],
+        [
+         -0.4429,
+         0.0004
+        ],
+        [
+         -0.4429,
+         0.1871
+        ],
+        [
+         -0.3902,
+         0.3381
+        ],
+        [
+         -0.305,
+         0.3958
+        ],
+        [
+         0.305,
+         0.3958
+        ],
+        [
+         0.3902,
+         0.3381
+        ],
+        [
+         0.4429,
+         0.1871
+        ],
+        [
+         0.4429,
+         0.0004
+        ],
+        [
+         0.3902,
+         -0.1506
+        ],
+        [
+         0.305,
+         -0.2083
+        ],
+        [
+         -0.305,
+         -0.2083
+        ],
+        [
+         -0.3902,
+         -0.1506
         ]
        ],
        "screen": false,
-       "shape": "lathe",
+       "shape": "poly",
        "w": 1.0,
        "x": 0.0,
-       "y": 0.9,
+       "y": 0.2,
        "z": 0.0
       },
       {
-       "color": "wood",
-       "d": 0.8857,
+       "color": "metal",
+       "d": 0.125,
        "edges": false,
-       "fix": "h",
        "glow": false,
        "h": 0.04,
        "screen": false,
        "shape": "cyl",
-       "w": 0.8857,
+       "w": 0.06,
        "x": 0.0,
-       "y": 0.1333,
-       "z": 0.0
+       "y": 0.2,
+       "z": 0.0938
       },
       {
-       "color": "wood",
-       "d": 0.0429,
+       "axis": "z",
+       "color": "metal",
+       "d": 0.0083,
        "edges": false,
-       "fix": "wd",
        "glow": false,
-       "h": 0.9556,
+       "h": 0.22,
        "screen": false,
        "shape": "cyl",
-       "w": 0.0429,
-       "x": 0.2929,
-       "y": 0.0,
-       "z": 0.2929
+       "w": 0.022,
+       "x": 0.0,
+       "y": 0.59,
+       "z": -0.2062
       },
       {
-       "color": "wood",
-       "d": 0.0429,
+       "color": "dark",
+       "d": 0.075,
        "edges": false,
-       "fix": "wd",
        "glow": false,
-       "h": 0.9556,
+       "h": 0.015,
        "screen": false,
        "shape": "cyl",
-       "w": 0.0429,
-       "x": -0.2929,
-       "y": 0.0,
-       "z": 0.2929
+       "w": 0.036,
+       "x": -0.25,
+       "y": 0.985,
+       "z": -0.3646
       },
       {
-       "color": "wood",
-       "d": 0.0429,
+       "color": "dark",
+       "d": 0.075,
        "edges": false,
-       "fix": "wd",
        "glow": false,
-       "h": 0.9556,
+       "h": 0.015,
        "screen": false,
        "shape": "cyl",
-       "w": 0.0429,
-       "x": -0.2929,
-       "y": 0.0,
-       "z": -0.2929
-      },
-      {
-       "color": "wood",
-       "d": 0.0429,
-       "edges": false,
-       "fix": "wd",
-       "glow": false,
-       "h": 0.9556,
-       "screen": false,
-       "shape": "cyl",
-       "w": 0.0429,
-       "x": 0.2929,
-       "y": 0.0,
-       "z": -0.2929
+       "w": 0.036,
+       "x": 0.25,
+       "y": 0.985,
+       "z": -0.3646
       }
      ],
      "room": [
-      "living",
-      "bedroom"
+      "bath",
+      "ensuite"
      ],
      "size": [
-      0.7,
-      0.7,
-      0.45
+      1.0,
+      0.48,
+      0.1
      ],
-     "surface": true,
+     "surface": false,
      "tags": [
-      "coffee table",
-      "round",
-      "shelf",
-      "birch veneer",
-      "black"
+      "archive",
+      "sink",
+      "basin",
+      "vanity",
+      "trough",
+      "white"
      ],
      "variant": {
-      "en": "Coffee table 70"
+      "en": "100x48x10 cm"
      },
      "vehicle": false,
      "wall_y": 1.0
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 14,
-   "release_note": "Release 14: the KALLAX 4x1, 3x2, 4x2 and 4x3, lying on their side.",
+   "release": 15,
+   "release_note": "Release 15: More IKEA UK furniture and accessories, including upright and horizontal cube storage, working drawers and lamps.",
    "source": "official",
    "thumbnail": "poang_armchair",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.ikea-uk"
@@ -56526,8 +56451,8 @@
     }
    ],
    "publisher": "Amluto Solutions",
-   "release": 12,
-   "release_note": "Release 12: an inset sink with a drainer and a tap, to lay on a worktop.",
+   "release": 13,
+   "release_note": "Release 13: the grill of the gas cooker with an eye-level grill glows through its glass.",
    "source": "official",
    "thumbnail": "bath_roll_top_1700",
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.kitchen-bath"
@@ -56541,10 +56466,10 @@
    "licence": "MIT",
    "name": "Čeština",
    "publisher": "Amluto Solutions",
-   "release": 40,
+   "release": 41,
    "release_note": "The switch of what hangs at a window: it takes the window's size.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6242,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-cs"
   },
   {
@@ -56556,10 +56481,10 @@
    "licence": "MIT",
    "name": "Dansk",
    "publisher": "Amluto Solutions",
-   "release": 39,
+   "release": 40,
    "release_note": "The switch of what hangs at a window: it takes the window's size.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6242,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-da"
   },
   {
@@ -56571,10 +56496,10 @@
    "licence": "MIT",
    "name": "Deutsch",
    "publisher": "Amluto Solutions",
-   "release": 39,
-   "release_note": "The switch of what hangs at a window: it takes the window's size.",
+   "release": 43,
+   "release_note": "The texts of the new kinds of doors, windows and garage doors.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6342,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-de"
   },
   {
@@ -56586,10 +56511,10 @@
    "licence": "MIT",
    "name": "Español",
    "publisher": "Amluto Solutions",
-   "release": 40,
-   "release_note": "The switch of what hangs at a window: it takes the window's size.",
+   "release": 44,
+   "release_note": "The texts of the new kinds of doors, windows and garage doors.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6342,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-es"
   },
   {
@@ -56601,10 +56526,10 @@
    "licence": "MIT",
    "name": "Suomi",
    "publisher": "Amluto Solutions",
-   "release": 40,
+   "release": 41,
    "release_note": "The switch of what hangs at a window: it takes the window's size.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6242,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-fi"
   },
   {
@@ -56616,10 +56541,10 @@
    "licence": "MIT",
    "name": "Français",
    "publisher": "Amluto Solutions",
-   "release": 40,
-   "release_note": "The switch of what hangs at a window: it takes the window's size.",
+   "release": 44,
+   "release_note": "The texts of the new kinds of doors, windows and garage doors.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6342,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-fr"
   },
   {
@@ -56631,10 +56556,10 @@
    "licence": "MIT",
    "name": "Magyar",
    "publisher": "Amluto Solutions",
-   "release": 40,
+   "release": 41,
    "release_note": "The switch of what hangs at a window: it takes the window's size.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6242,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-hu"
   },
   {
@@ -56646,10 +56571,10 @@
    "licence": "MIT",
    "name": "Italiano",
    "publisher": "Amluto Solutions",
-   "release": 40,
+   "release": 41,
    "release_note": "The switch of what hangs at a window: it takes the window's size.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6242,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-it"
   },
   {
@@ -56661,10 +56586,10 @@
    "licence": "MIT",
    "name": "Norsk bokmål",
    "publisher": "Amluto Solutions",
-   "release": 40,
+   "release": 41,
    "release_note": "The switch of what hangs at a window: it takes the window's size.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6242,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-nb"
   },
   {
@@ -56676,10 +56601,10 @@
    "licence": "MIT",
    "name": "Nederlands",
    "publisher": "Amluto Solutions",
-   "release": 40,
-   "release_note": "The switch of what hangs at a window: it takes the window's size.",
+   "release": 44,
+   "release_note": "The texts of the new kinds of doors, windows and garage doors.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6342,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-nl"
   },
   {
@@ -56691,10 +56616,10 @@
    "licence": "MIT",
    "name": "Norsk nynorsk",
    "publisher": "Amluto Solutions",
-   "release": 39,
+   "release": 40,
    "release_note": "The switch of what hangs at a window: it takes the window's size.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6242,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-nn"
   },
   {
@@ -56706,10 +56631,10 @@
    "licence": "MIT",
    "name": "Polski",
    "publisher": "Amluto Solutions",
-   "release": 40,
+   "release": 41,
    "release_note": "The switch of what hangs at a window: it takes the window's size.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6242,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-pl"
   },
   {
@@ -56721,10 +56646,10 @@
    "licence": "MIT",
    "name": "Português",
    "publisher": "Amluto Solutions",
-   "release": 40,
+   "release": 41,
    "release_note": "The switch of what hangs at a window: it takes the window's size.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6242,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-pt"
   },
   {
@@ -56736,10 +56661,10 @@
    "licence": "MIT",
    "name": "Română",
    "publisher": "Amluto Solutions",
-   "release": 40,
+   "release": 41,
    "release_note": "The switch of what hangs at a window: it takes the window's size.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6242,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-ro"
   },
   {
@@ -56751,10 +56676,10 @@
    "licence": "MIT",
    "name": "Slovenščina",
    "publisher": "Amluto Solutions",
-   "release": 40,
+   "release": 41,
    "release_note": "The switch of what hangs at a window: it takes the window's size.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6242,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-sl"
   },
   {
@@ -56766,10 +56691,10 @@
    "licence": "MIT",
    "name": "Svenska",
    "publisher": "Amluto Solutions",
-   "release": 39,
+   "release": 40,
    "release_note": "The switch of what hangs at a window: it takes the window's size.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6242,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-sv"
   },
   {
@@ -56781,10 +56706,10 @@
    "licence": "MIT",
    "name": "中文（简体）",
    "publisher": "Amluto Solutions",
-   "release": 40,
+   "release": 41,
    "release_note": "The switch of what hangs at a window: it takes the window's size.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6242,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-zh"
   },
   {
@@ -56796,10 +56721,10 @@
    "licence": "MIT",
    "name": "中文（繁體）",
    "publisher": "Amluto Solutions",
-   "release": 40,
+   "release": 41,
    "release_note": "The switch of what hangs at a window: it takes the window's size.",
    "source": "official",
-   "texts": 6245,
+   "texts": 6242,
    "url": "https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lang-zh-hant"
   },
   {

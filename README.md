@@ -1,6 +1,6 @@
 # Home 3D packs
 
-4,957 free items, 14 styles and 18 languages in 56 packs for
+5,368 free items, 14 styles and 18 languages in 56 packs for
 [Home 3D](https://github.com/amluto-solutions/home-3d), the 3D plan of your house in Home Assistant.
 
 **[See every pack and install it on packs.home3d.amluto.com](https://packs.home3d.amluto.com)**
@@ -40,7 +40,7 @@ You need Home 3D 2.0 or newer. To install by hand, copy the link in the Files co
 | [Garden tools & watering](https://packs.home3d.amluto.com/packs/amluto.garden-tools) | 60 | No | [`amluto.garden-tools`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.garden-tools) |
 | [Halloween](https://packs.home3d.amluto.com/packs/amluto.halloween) | 29 | No | [`amluto.halloween`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.halloween) |
 | [Hobby & fitness](https://packs.home3d.amluto.com/packs/amluto.hobby) | 104 | No | [`amluto.hobby`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.hobby) |
-| [IKEA UK range](https://packs.home3d.amluto.com/packs/amluto.ikea-uk) | 557 | No | [`amluto.ikea-uk`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.ikea-uk) |
+| [IKEA UK range](https://packs.home3d.amluto.com/packs/amluto.ikea-uk) | 966 | No | [`amluto.ikea-uk`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.ikea-uk) |
 | [Kitchen garden & orchard](https://packs.home3d.amluto.com/packs/amluto.garden-kitchen) | 135 | No | [`amluto.garden-kitchen`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.garden-kitchen) |
 | [LED strips & neon](https://packs.home3d.amluto.com/packs/amluto.lights-strips) | 25 | No | [`amluto.lights-strips`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.lights-strips) |
 | [Makers](https://packs.home3d.amluto.com/packs/amluto.makers) | 147 | No | [`amluto.makers`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.makers) |
@@ -49,7 +49,7 @@ You need Home 3D 2.0 or newer. To install by hand, copy the link in the Files co
 | [Pools & ponds](https://packs.home3d.amluto.com/packs/amluto.garden-water) | 57 | No | [`amluto.garden-water`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.garden-water) |
 | [UniFi](https://packs.home3d.amluto.com/packs/amluto.unifi) | 196 | No | [`amluto.unifi`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.unifi) |
 | [Valentine's Day](https://packs.home3d.amluto.com/packs/amluto.valentine) | 23 | No | [`amluto.valentine`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.valentine) |
-| [Bedroom & kids](https://packs.home3d.amluto.com/packs/amluto.bedroom) | 95 | Yes | [`amluto.bedroom`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.bedroom) |
+| [Bedroom & kids](https://packs.home3d.amluto.com/packs/amluto.bedroom) | 97 | Yes | [`amluto.bedroom`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.bedroom) |
 | [Decor & plants](https://packs.home3d.amluto.com/packs/amluto.decor) | 200 | Yes | [`amluto.decor`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.decor) |
 | [Garden & outdoor](https://packs.home3d.amluto.com/packs/amluto.outdoor) | 444 | Yes | [`amluto.outdoor`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.outdoor) |
 | [Household & building](https://packs.home3d.amluto.com/packs/amluto.household) | 178 | Yes | [`amluto.household`](https://github.com/amluto-solutions/home-3d-packs/tree/main/amluto.household) |
